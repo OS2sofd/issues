@@ -13,8 +13,8 @@ permissions:
   issues: write
 
 concurrency:
-  group: notifikation-klar-til-bestilling
-  cancel-in-progress: false
+  group: os2sofd-repository-update
+  queue: max
 
 jobs:
   notificer:
@@ -23,6 +23,9 @@ jobs:
     steps:
       - name: Hent repository
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Kontroller status og send notifikation
         shell: pwsh
@@ -49,4 +52,5 @@ jobs:
 
           git add data/notifikation-klar-til-bestilling.json
           git commit -m "chore: opdater notifikationsstatus"
-          git push
+          git pull --rebase origin main
+          git push origin main
