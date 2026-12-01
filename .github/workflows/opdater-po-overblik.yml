@@ -10,8 +10,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: po-overblik
-  cancel-in-progress: true
+  group: os2sofd-repository-update
+  queue: max
 
 jobs:
   opdater:
@@ -20,6 +20,9 @@ jobs:
     steps:
       - name: Hent repository
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Generer PO-overblik og historik
         shell: pwsh
@@ -43,4 +46,5 @@ jobs:
 
           git add docs/po-overblik.md data/po-overblik-history.json
           git commit -m "chore: opdater PO-overblik og historik"
-          git push
+          git pull --rebase origin main
+          git push origin main
