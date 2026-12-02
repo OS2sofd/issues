@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "initialized": true,
-  "updatedAt": "2026-12-01T09:42:50.1676009+00:00",
+  "updatedAt": "2026-12-02T04:25:25.7058486+00:00",
   "issues": {
     "issue-53": {
       "number": 53,
@@ -418,10 +418,10 @@
       "number": 36,
       "title": "Auto-opdatere enheder i FK Organisation ved nye KLE emner",
       "url": "https://github.com/OS2sofd/issues/issues/36",
-      "status": "Klar til prioritering",
+      "status": "Bestilt hos leverandør",
       "notificationSent": true,
       "notificationSentAt": "existing-comment",
-      "lastObserved": "2026-09-21T13:42:34.2529436+00:00"
+      "lastObserved": "2026-12-02T04:25:21.3557793+00:00"
     },
     "issue-37": {
       "number": 37,
@@ -719,19 +719,19 @@
       "number": 90,
       "title": "At kunde (kommune) selv kan konfigurere i UI, i Brugertjek, hvilke data attributter der skal være synlige ved opslag i brugertjek",
       "url": "https://github.com/OS2sofd/issues/issues/90",
-      "status": "Klar til prioritering",
+      "status": "Bestilt hos leverandør",
       "notificationSent": false,
       "notificationSentAt": null,
-      "lastObserved": "2026-09-25T17:08:32.1657642+00:00"
+      "lastObserved": "2026-12-02T04:25:21.3557793+00:00"
     },
     "issue-91": {
       "number": 91,
       "title": "Opslag i MitID Erhverv ved for at se om bruger har et aktivt tildelt MitID Erhverv",
       "url": "https://github.com/OS2sofd/issues/issues/91",
-      "status": "Klar til prioritering",
+      "status": "Bestilt hos leverandør",
       "notificationSent": true,
       "notificationSentAt": "existing-comment",
-      "lastObserved": "2026-09-21T13:42:34.2529436+00:00"
+      "lastObserved": "2026-12-02T04:25:21.3557793+00:00"
     },
     "issue-92": {
       "number": 92,
@@ -864,10 +864,10 @@
       "number": 112,
       "title": "Migrering til Datafordeleren til CPR opslag",
       "url": "https://github.com/OS2sofd/issues/issues/112",
-      "status": "Klar til prioritering",
+      "status": "Bestilt hos leverandør",
       "notificationSent": true,
       "notificationSentAt": "existing-comment",
-      "lastObserved": "2026-09-21T13:42:34.2529436+00:00"
+      "lastObserved": "2026-12-02T04:25:21.3557793+00:00"
     },
     "issue-113": {
       "number": 113,
@@ -1186,10 +1186,10 @@
       "number": 153,
       "title": "Ændringsønske OS2sofd, at kunne have en bruger deaktiveret mellem ansættelser der ikke er sammenhængende",
       "url": "https://github.com/OS2sofd/issues/issues/153",
-      "status": "Afventer løsningsbeskrivelse",
+      "status": "Bestilt hos leverandør",
       "notificationSent": false,
       "notificationSentAt": null,
-      "lastObserved": "2026-12-01T09:42:46.0299515+00:00"
+      "lastObserved": "2026-12-02T04:25:21.3557793+00:00"
     },
     "issue-154": {
       "number": 154,
@@ -1208,6 +1208,24 @@
       "notificationSent": false,
       "notificationSentAt": null,
       "lastObserved": "2026-12-01T09:42:46.0299515+00:00"
+    },
+    "issue-156": {
+      "number": 156,
+      "title": "Brugertjek: Adgang til OS2Skoledata",
+      "url": "https://github.com/OS2sofd/issues/issues/156",
+      "status": "Nye ændringsønsker",
+      "notificationSent": false,
+      "notificationSentAt": null,
+      "lastObserved": "2026-12-02T04:25:21.3557793+00:00"
+    },
+    "issue-157": {
+      "number": 157,
+      "title": "Opdatering til Spring Boot 4.2 (årlig frameworkopdatering)",
+      "url": "https://github.com/OS2sofd/issues/issues/157",
+      "status": "Bestilt hos leverandør",
+      "notificationSent": false,
+      "notificationSentAt": null,
+      "lastObserved": "2026-12-02T04:25:21.3557793+00:00"
     }
   }
 }
