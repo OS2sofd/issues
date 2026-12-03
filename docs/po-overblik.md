@@ -1,6 +1,6 @@
 # PO-overblik – OS2sofd
 
-Senest genereret: **02-12-2026 19:04**  
+Senest genereret: **03-12-2026 23:02**  
 Aktuel release: **4. kvartal 2026**
 
 > **Formål:** Første skærm viser kun det, der kræver PO-handling eller bør påvirke en beslutning nu. Alle detaljer og analysedata findes foldet sammen længere nede.
@@ -27,14 +27,14 @@ Aktuel release: **4. kvartal 2026**
 
 ### Flow
 
-- 🔴 **Største aktuelle kø:** 35 issues i **Afventer løsningsbeskrivelse** (36.5 % af de aktive).
+- 🔴 **Største aktuelle kø:** 37 issues i **Afventer løsningsbeskrivelse** (38.1 % af de aktive).
 - 🟡 **23 issues** er klar til prioritering.
-- ℹ️ **96 aktive ændringsønsker** i alt.
+- ℹ️ **97 aktive ændringsønsker** i alt.
 
 ### Backlog-sundhed
 
-- **30** aktive issues er over 6 måneder gamle.
-- **19** ligger mellem 4,5 og 6 måneder.
+- **31** aktive issues er over 6 måneder gamle.
+- **18** ligger mellem 4,5 og 6 måneder.
 - Alder er et strategisk signal og løftes ikke alene til PO-fokus.
 
 ---
@@ -88,79 +88,79 @@ Alt nedenfor er fortsat tilgængeligt, men er foldet sammen som standard.
 
 | Signal | Issue | Status | Prioritet | Alder | PO-opmærksomhed |
 | --- | --- | --- | --- | ---: | --- |
-| 🔴 ⚠️ | [#51 – Migrér CVR-integration fra Datafordeler REST til GraphQL](https://github.com/OS2sofd/issues/issues/51) | Igangværende opgaver | Kritisk | 216 dage / 7.1 mdr. | Kritisk-prioritet uden registreret opdatering i 83 dage; Kommunikation bør vurderes: seneste respons til opretter er 90 dage gammel |
-| 🔴 🟡 ⚠️ | [#62 – Udvidelse af Opus-integrationen med mulighed for at overføre flere brugerkontotyper](https://github.com/OS2sofd/issues/issues/62) | Løsninger i test | Høj | 183 dage / 6 mdr. | Høj-prioritet uden registreret opdatering i 41 dage; Løsninger i test uden registreret opdatering i 41 dage; Kommunikation bør vurderes: seneste respons til opretter er 41 dage gammel |
-| 🔴 🟡 ⚠️ | [#108 – Ændringsønske: Fremtidige ændringer: Organisationsændringer og- håndtering fødes i OS2sofd og matches efterfølgende med LOSid i KMD LOS integration mod sofd.](https://github.com/OS2sofd/issues/issues/108) | Løsninger i test | Høj | 111 dage / 3.6 mdr. | Høj-prioritet uden registreret opdatering i 30 dage; Løsninger i test uden registreret opdatering i 30 dage; Kommunikation bør vurderes: seneste respons til opretter er 30 dage gammel |
-| 🔴 🟡 ⚠️ | [#112 – Migrering til Datafordeleren til CPR opslag](https://github.com/OS2sofd/issues/issues/112) | Bestilt hos leverandør | Høj | 104 dage / 3.4 mdr. | Høj-prioritet uden registreret opdatering i 68 dage; Bestilt hos leverandør, men mangler assignee; Kommunikation bør vurderes: seneste respons til opretter er 68 dage gammel |
-| 🔴 ⚠️ | [#76 – Ny pladsholder og pladsholder funktion til mailskabelonen ”Digital post til medarbejder ved oprettelse af AD konto”](https://github.com/OS2sofd/issues/issues/76) | Klar til prioritering | Mellem | 163 dage / 5.4 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen; Kommunikation bør vurderes: seneste respons til opretter er 68 dage gammel |
-| 🔴 | [#121 – Ændringsønske - Udfordring ved flere mobilnumre til samme person](https://github.com/OS2sofd/issues/issues/121) | Klar til prioritering | Mellem | 76 dage / 2.5 mdr. | PO-review kræver afklaring før prioritering |
-| 🔴 | [#122 – Mulighed for at angive leder på institutioner](https://github.com/OS2sofd/issues/issues/122) | Klar til prioritering | Mellem | 72 dage / 2.4 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
-| 🔴 | [#144 – OS2vikar: direkte KMD Nexus integration](https://github.com/OS2sofd/issues/issues/144) | Klar til prioritering | Mellem | 30 dage / 1 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
-| 🔴 | [#155 – OS2vikar - mulighed for at opmærke lokale arbejdstitler med OS2rollekatalog roller](https://github.com/OS2sofd/issues/issues/155) | Klar til prioritering | Mellem | 1 dage / 0 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
-| 🔴 | [#18 – Brugertjek: Uddybelse af Entra licenser](https://github.com/OS2sofd/issues/issues/18) | Klar til prioritering | Lav | 257 dage / 8.4 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
-| 🔴 | [#28 – Brugertjek: Kontrol af lønsystem konto](https://github.com/OS2sofd/issues/issues/28) | Klar til prioritering | Lav | 256 dage / 8.4 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
-| 🔴 | [#29 – Brugertjek: Mulighed for genveje og dybe links](https://github.com/OS2sofd/issues/issues/29) | Klar til prioritering | Lav | 256 dage / 8.4 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
-| 🔴 | [#26 – Brugertjek: Robot-flag for robotter](https://github.com/OS2sofd/issues/issues/26) | Klar til prioritering | Lav | 256 dage / 8.4 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
-| 🔴 | [#34 – ÆndringsønskeMulighed for at sende sms fra Vikarmodulet](https://github.com/OS2sofd/issues/issues/34) | Klar til prioritering | Lav | 251 dage / 8.2 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
-| 🔴 ⚠️ | [#32 – Import af SOFD enheder til OS2Vikar modulet](https://github.com/OS2sofd/issues/issues/32) | Klar til prioritering | Lav | 251 dage / 8.2 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen; Kommunikation bør vurderes: seneste respons til opretter er 68 dage gammel |
-| 🔴 | [#64 – Brugertjek : oplysninger om sidste kodeordsskifte og kodeordsløb i OS2faktor fanen](https://github.com/OS2sofd/issues/issues/64) | Klar til prioritering | Lav | 175 dage / 5.7 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
-| 🔴 | [#125 – Brugertjek: Fastfrys søg knappen](https://github.com/OS2sofd/issues/issues/125) | Klar til prioritering | Lav | 69 dage / 2.3 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
-| 🔴 ⚠️ | [#105 – OS2sofd ILM: Flytning af ILM-oprettede konsulenter](https://github.com/OS2sofd/issues/issues/105) | Klar til prioritering | – | 112 dage / 3.7 mdr. | Klar til prioritering, men mangler prioritet; PO-review kræver afklaring før prioritering; Kommunikation bør vurderes: seneste respons til opretter er 68 dage gammel |
-| 🟡 ⚠️ | [#65 – NexusSync - automatisk luk af konti udenfor "nexus organisationen"](https://github.com/OS2sofd/issues/issues/65) | Bestilt hos leverandør | Høj | 175 dage / 5.7 mdr. | Planlagt til 4. kvartal 2026, men endnu ikke igangværende; Kommunikation bør vurderes: seneste respons til opretter er 71 dage gammel |
-| 🟡 | [#109 – Dobbelt hierarki: Lønhierarki og den administrative organisation. Oprettelse af det administrative hierarki foretages pba. LOS-koblinger og strukturerede valideringer.Ændringsønske](https://github.com/OS2sofd/issues/issues/109) | Bestilt hos leverandør | Høj | 111 dage / 3.6 mdr. | Planlagt til 4. kvartal 2026, men endnu ikke igangværende |
-| 🟡 ⚠️ | [#21 – SOFD indlæsning fra lønsystem: Mulighed for selv at administrere indlæsningsfiltre](https://github.com/OS2sofd/issues/issues/21) | Løsninger i test | Mellem | 257 dage / 8.4 mdr. | Løsninger i test uden registreret opdatering i 65 dage; Kommunikation bør vurderes: seneste respons til opretter er 65 dage gammel |
-| 🟡 ⚠️ | [#11 – Tilføj information om en AD konto er i brug + understøtte LocalExtensions i Mail skabeloner](https://github.com/OS2sofd/issues/issues/11) | Bestilt hos leverandør | Mellem | 257 dage / 8.4 mdr. | Planlagt til 4. kvartal 2026, men endnu ikke igangværende; Kommunikation bør vurderes: seneste respons til opretter er 68 dage gammel |
-| 🟡 ⚠️ | [#13 – SofdCoreADReplicator - Handlinger ved grupper](https://github.com/OS2sofd/issues/issues/13) | Bestilt hos leverandør | Mellem | 257 dage / 8.4 mdr. | Planlagt til 4. kvartal 2026, men endnu ikke igangværende; Kommunikation bør vurderes: seneste respons til opretter er 68 dage gammel |
-| 🟡 ⚠️ | [#9 – Person tilhørsforhold - Tilføj markering af primært tilhørsforhold](https://github.com/OS2sofd/issues/issues/9) | Løsninger i test | Mellem | 257 dage / 8.4 mdr. | Løsninger i test uden registreret opdatering i 41 dage; Kommunikation bør vurderes: seneste respons til opretter er 41 dage gammel |
-| 🟡 ⚠️ | [#19 – SOFD GUI: Bloker oprettelse af manuelle tilhørsforhold af typen "Medarbejder" når man kører med sync fra et lønsystem](https://github.com/OS2sofd/issues/issues/19) | Løsninger i test | Mellem | 257 dage / 8.4 mdr. | Løsninger i test uden registreret opdatering i 68 dage; Kommunikation bør vurderes: seneste respons til opretter er 68 dage gammel |
-| 🟡 | [#27 – Oprettelse af KSP/CICS konti på baggrund af rolletildelinger](https://github.com/OS2sofd/issues/issues/27) | Bestilt hos leverandør | Mellem | 256 dage / 8.4 mdr. | Planlagt til 4. kvartal 2026, men endnu ikke igangværende |
-| 🟡 ⚠️ | [#36 – Auto-opdatere enheder i FK Organisation ved nye KLE emner](https://github.com/OS2sofd/issues/issues/36) | Bestilt hos leverandør | Mellem | 251 dage / 8.2 mdr. | Bestilt hos leverandør, men mangler assignee; Kommunikation bør vurderes: seneste respons til opretter er 71 dage gammel |
-| 🟡 ⚠️ | [#35 – Forslag til rettelser i OS2SOFD Ledermodul](https://github.com/OS2sofd/issues/issues/35) | Afventer løsningsbeskrivelse | Mellem | 251 dage / 8.2 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 90 dage; Kommunikation bør vurderes: seneste respons til opretter er 90 dage gammel |
-| 🟡 ⚠️ | [#55 – Lederside - Forbedring af GUI for Pausemarkering ift. endusers](https://github.com/OS2sofd/issues/issues/55) | Afventer løsningsbeskrivelse | Mellem | 203 dage / 6.7 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 90 dage; Kommunikation bør vurderes: seneste respons til opretter er 90 dage gammel |
-| 🟡 ⚠️ | [#98 – OS2sofd Telefoni-modul - Ønsker til forbedringer](https://github.com/OS2sofd/issues/issues/98) | Afventer løsningsbeskrivelse | Mellem | 134 dage / 4.4 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 90 dage; Kommunikation bør vurderes: seneste respons til opretter er 90 dage gammel |
-| 🟡 | [#130 – Krav til kode for lokale SOFD brugerkonti](https://github.com/OS2sofd/issues/issues/130) | Afventer løsningsbeskrivelse | Mellem | 62 dage / 2 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 54 dage |
-| 🟡 ⚠️ | [#48 – Stoppet medarbejder slettes i Lederportalen/Tillidserhverv](https://github.com/OS2sofd/issues/issues/48) | Afventer løsningsbeskrivelse | Lav | 233 dage / 7.7 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 90 dage; Kommunikation bør vurderes: seneste respons til opretter er 90 dage gammel |
-| 🟡 ⚠️ | [#52 – Automatisk dannede flow-diagrammer til OS2sofd](https://github.com/OS2sofd/issues/issues/52) | Afventer løsningsbeskrivelse | Lav | 211 dage / 6.9 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 90 dage; Kommunikation bør vurderes: seneste respons til opretter er 90 dage gammel |
-| 🟡 ⚠️ | [#60 – SMS/Kodeordspåmindelse: understøttelse af flere kodeordspolitikker](https://github.com/OS2sofd/issues/issues/60) | Afventer løsningsbeskrivelse | Lav | 190 dage / 6.2 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 90 dage; Kommunikation bør vurderes: seneste respons til opretter er 90 dage gammel |
-| 🟡 ⚠️ | [#67 – Kommunikationsmodul - Udviklingsønsker til email og log](https://github.com/OS2sofd/issues/issues/67) | Afventer løsningsbeskrivelse | Lav | 175 dage / 5.7 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 90 dage; Kommunikation bør vurderes: seneste respons til opretter er 90 dage gammel |
-| 🟡 ⚠️ | [#70 – Mulighed for at redigere og flytte kolonner i oversigtsbillederne](https://github.com/OS2sofd/issues/issues/70) | Afventer løsningsbeskrivelse | Lav | 175 dage / 5.7 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 90 dage; Kommunikation bør vurderes: seneste respons til opretter er 90 dage gammel |
-| 🟡 ⚠️ | [#69 – Mulighed for at fravælge advis ved kontooprettelse](https://github.com/OS2sofd/issues/issues/69) | Afventer løsningsbeskrivelse | Lav | 175 dage / 5.7 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 90 dage; Kommunikation bør vurderes: seneste respons til opretter er 90 dage gammel |
-| 🟡 ⚠️ | [#71 – Videreudvikling af SMS modul](https://github.com/OS2sofd/issues/issues/71) | Afventer løsningsbeskrivelse | Lav | 175 dage / 5.7 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 90 dage; Kommunikation bør vurderes: seneste respons til opretter er 90 dage gammel |
-| 🟡 ⚠️ | [#66 – Mulighed for at redigere allerede oprettet arbejdssted](https://github.com/OS2sofd/issues/issues/66) | Afventer løsningsbeskrivelse | Lav | 175 dage / 5.7 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 90 dage; Kommunikation bør vurderes: seneste respons til opretter er 90 dage gammel |
-| 🟡 ⚠️ | [#75 – Kommunikationsmodul i OS2sofd SMS/Email](https://github.com/OS2sofd/issues/issues/75) | Afventer løsningsbeskrivelse | Lav | 167 dage / 5.5 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 90 dage; Kommunikation bør vurderes: seneste respons til opretter er 90 dage gammel |
-| 🟡 ⚠️ | [#91 – Opslag i MitID Erhverv ved for at se om bruger har et aktivt tildelt MitID Erhverv](https://github.com/OS2sofd/issues/issues/91) | Bestilt hos leverandør | Lav | 153 dage / 5 mdr. | Planlagt til 4. kvartal 2026, men endnu ikke igangværende; Kommunikation bør vurderes: seneste respons til opretter er 65 dage gammel |
-| 🟡 ⚠️ | [#90 – At kunde (kommune) selv kan konfigurere i UI, i Brugertjek, hvilke data attributter der skal være synlige ved opslag i brugertjek](https://github.com/OS2sofd/issues/issues/90) | Bestilt hos leverandør | Lav | 153 dage / 5 mdr. | Planlagt til 4. kvartal 2026, men endnu ikke igangværende; Kommunikation bør vurderes: seneste respons til opretter er 68 dage gammel |
-| 🟡 ⚠️ | [#99 – Understøtte ny Skole/SFO opmærkning til KOMBIT](https://github.com/OS2sofd/issues/issues/99) | Afventer løsningsbeskrivelse | Lav | 126 dage / 4.1 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 90 dage; Kommunikation bør vurderes: seneste respons til opretter er 90 dage gammel |
-| 🟡 ⚠️ | [#111 – UI forbedringer til stillingskatalog](https://github.com/OS2sofd/issues/issues/111) | Afventer løsningsbeskrivelse | Lav | 107 dage / 3.5 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 90 dage; Kommunikation bør vurderes: seneste respons til opretter er 90 dage gammel |
-| 🟡 | [#127 – Overførsel af autorisationskode til FK Organisation](https://github.com/OS2sofd/issues/issues/127) | Afventer løsningsbeskrivelse | Lav | 65 dage / 2.1 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 54 dage |
-| 🟡 | [#128 – Mulighed for at komponere egen tekst som kan vises ved henholdsvis oprettelse af ny bruger og ny enhed i SOFD](https://github.com/OS2sofd/issues/issues/128) | Afventer løsningsbeskrivelse | Lav | 63 dage / 2.1 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 54 dage |
-| 🟡 | [#129 – Muligt at ændre arbejdssted](https://github.com/OS2sofd/issues/issues/129) | Afventer løsningsbeskrivelse | Lav | 62 dage / 2 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 54 dage |
-| 🟡 ⚠️ | [#101 – OS2sofd ILM: Tildeling af leder via Virksomhed](https://github.com/OS2sofd/issues/issues/101) | Igangværende opgaver | – | 112 dage / 3.7 mdr. | Igangværende opgaver, men mangler assignee; Kommunikation bør vurderes: seneste respons til opretter er 72 dage gammel |
-| 🟡 | [#131 – Omlægge til nye webservices på OPUS Medarbejderservice](https://github.com/OS2sofd/issues/issues/131) | Bestilt hos leverandør | – | 57 dage / 1.9 mdr. | Planlagt til 4. kvartal 2026, men endnu ikke igangværende |
-| 🟡 | [#146 – ILM - Opsætte stop dato som ikke obligatorisk](https://github.com/OS2sofd/issues/issues/146) | Bestilt hos leverandør | – | 23 dage / 0.8 mdr. | Bestilt hos leverandør, men mangler assignee; Planlagt til 4. kvartal 2026, men endnu ikke igangværende |
-| 🟡 | [#153 – Ændringsønske OS2sofd, at kunne have en bruger deaktiveret mellem ansættelser der ikke er sammenhængende](https://github.com/OS2sofd/issues/issues/153) | Bestilt hos leverandør | – | 6 dage / 0.2 mdr. | Planlagt til 4. kvartal 2026, men endnu ikke igangværende |
-| 🟡 | [#157 – Opdatering til Spring Boot 4.2 (årlig frameworkopdatering)](https://github.com/OS2sofd/issues/issues/157) | Bestilt hos leverandør | – | 1 dage / 0 mdr. | Bestilt hos leverandør, men mangler assignee |
-| ⚠️ | [#10 – Udvid SOFDCoreADWritebackAgent til at understøtte forsk. OU'er](https://github.com/OS2sofd/issues/issues/10) | Screening | Mellem | 257 dage / 8.4 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 90 dage gammel |
-| ⚠️ | [#23 – Samlet overblik over diverse opmærkninger/fravalg af enheder](https://github.com/OS2sofd/issues/issues/23) | Screening | Mellem | 257 dage / 8.4 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 68 dage gammel |
-| ⚠️ | [#22 – Brug af AD konto ved opsætning af 'manuelt valgt' leder på enhed](https://github.com/OS2sofd/issues/issues/22) | Screening | Mellem | 257 dage / 8.4 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 72 dage gammel |
-| ⚠️ | [#54 – Udvidet stillingskatalog og kodebaseret regelgrundlag i SOFD (og OS2Rollekatalog)](https://github.com/OS2sofd/issues/issues/54) | Screening | Mellem | 203 dage / 6.7 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 79 dage gammel |
-| ⚠️ | [#73 – OS2sofd Kommunikationsmodul - Ønsker til forbedringer](https://github.com/OS2sofd/issues/issues/73) | Klar til prioritering | Mellem | 167 dage / 5.5 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 68 dage gammel |
-| ⚠️ | [#95 – Mulighed for at deaktivere en konto med udskudt dato](https://github.com/OS2sofd/issues/issues/95) | Screening | Mellem | 146 dage / 4.8 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 78 dage gammel |
-| ⚠️ | [#97 – Vedligehold/rettidige opdateringer af Autorisationskoder](https://github.com/OS2sofd/issues/issues/97) | Klar til prioritering | Mellem | 135 dage / 4.4 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 71 dage gammel |
-| ⚠️ | [#102 – OS2ILM: Mere specifik log](https://github.com/OS2sofd/issues/issues/102) | Screening | Mellem | 112 dage / 3.7 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 71 dage gammel |
-| ⚠️ | [#104 – OS2ILM: Placering af medarbejdere i OU](https://github.com/OS2sofd/issues/issues/104) | Screening | Mellem | 112 dage / 3.7 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 68 dage gammel |
-| ⚠️ | [#15 – Behov for at kunne vise forskelligt displaynavn på ansatte med flere tilhørsforhold/AD-konti](https://github.com/OS2sofd/issues/issues/15) | Klar til prioritering | Lav | 257 dage / 8.4 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 71 dage gammel |
-| ⚠️ | [#24 – Prefix i AD Event Dispatcher](https://github.com/OS2sofd/issues/issues/24) | Klar til prioritering | Lav | 257 dage / 8.4 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 71 dage gammel |
-| ⚠️ | [#30 – OS2sofd - ILM: Vedligeholdelse af Fortrolighedsaftale](https://github.com/OS2sofd/issues/issues/30) | Screening | Lav | 256 dage / 8.4 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 49 dage gammel |
-| ⚠️ | [#37 – Tilknytning af stillinger til enheder i Vikar modulet](https://github.com/OS2sofd/issues/issues/37) | Screening | Lav | 250 dage / 8.2 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 59 dage gammel |
-| ⚠️ | [#72 – Ekstra data på skoleelever](https://github.com/OS2sofd/issues/issues/72) | Screening | Lav | 175 dage / 5.7 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 74 dage gammel |
-| ⚠️ | [#78 – Bjælke for oven og i venstre side, skal fryses fast](https://github.com/OS2sofd/issues/issues/78) | Klar til prioritering | Lav | 159 dage / 5.2 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 71 dage gammel |
-| ⚠️ | [#96 – Vis detaljer om hvem der har bestilt/oprettet en konto undrer ordre-detaljer](https://github.com/OS2sofd/issues/issues/96) | Klar til prioritering | Lav | 139 dage / 4.6 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 71 dage gammel |
-| ⚠️ | [#103 – OS2ILM: Visning af firma og navn](https://github.com/OS2sofd/issues/issues/103) | Screening | Lav | 112 dage / 3.7 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 72 dage gammel |
-| ⚠️ | [#113 – Indlæsning af Mit Erhverv status til OS2Sofd](https://github.com/OS2sofd/issues/issues/113) | Klar til prioritering | Lav | 90 dage / 3 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 71 dage gammel |
-| ⚠️ | [#16 – Navne- og adressebeskyttelse:](https://github.com/OS2sofd/issues/issues/16) | Screening | – | 257 dage / 8.4 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 90 dage gammel |
-| ⚠️ | [#68 – API-udvidelse til undtagelse/pausemarkering](https://github.com/OS2sofd/issues/issues/68) | Screening | – | 175 dage / 5.7 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 74 dage gammel |
-| ⚠️ | [#74 – funktionelle forbedringer](https://github.com/OS2sofd/issues/issues/74) | Screening | – | 167 dage / 5.5 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 90 dage gammel |
+| 🔴 ⚠️ | [#51 – Migrér CVR-integration fra Datafordeler REST til GraphQL](https://github.com/OS2sofd/issues/issues/51) | Igangværende opgaver | Kritisk | 217 dage / 7.1 mdr. | Kritisk-prioritet uden registreret opdatering i 84 dage; Kommunikation bør vurderes: seneste respons til opretter er 91 dage gammel |
+| 🔴 🟡 ⚠️ | [#62 – Udvidelse af Opus-integrationen med mulighed for at overføre flere brugerkontotyper](https://github.com/OS2sofd/issues/issues/62) | Løsninger i test | Høj | 184 dage / 6 mdr. | Høj-prioritet uden registreret opdatering i 42 dage; Løsninger i test uden registreret opdatering i 42 dage; Kommunikation bør vurderes: seneste respons til opretter er 42 dage gammel |
+| 🔴 🟡 ⚠️ | [#108 – Ændringsønske: Fremtidige ændringer: Organisationsændringer og- håndtering fødes i OS2sofd og matches efterfølgende med LOSid i KMD LOS integration mod sofd.](https://github.com/OS2sofd/issues/issues/108) | Løsninger i test | Høj | 112 dage / 3.7 mdr. | Høj-prioritet uden registreret opdatering i 31 dage; Løsninger i test uden registreret opdatering i 31 dage; Kommunikation bør vurderes: seneste respons til opretter er 31 dage gammel |
+| 🔴 🟡 ⚠️ | [#112 – Migrering til Datafordeleren til CPR opslag](https://github.com/OS2sofd/issues/issues/112) | Bestilt hos leverandør | Høj | 105 dage / 3.4 mdr. | Høj-prioritet uden registreret opdatering i 69 dage; Bestilt hos leverandør, men mangler assignee; Kommunikation bør vurderes: seneste respons til opretter er 69 dage gammel |
+| 🔴 ⚠️ | [#76 – Ny pladsholder og pladsholder funktion til mailskabelonen ”Digital post til medarbejder ved oprettelse af AD konto”](https://github.com/OS2sofd/issues/issues/76) | Klar til prioritering | Mellem | 164 dage / 5.4 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen; Kommunikation bør vurderes: seneste respons til opretter er 69 dage gammel |
+| 🔴 | [#121 – Ændringsønske - Udfordring ved flere mobilnumre til samme person](https://github.com/OS2sofd/issues/issues/121) | Klar til prioritering | Mellem | 77 dage / 2.5 mdr. | PO-review kræver afklaring før prioritering |
+| 🔴 | [#122 – Mulighed for at angive leder på institutioner](https://github.com/OS2sofd/issues/issues/122) | Klar til prioritering | Mellem | 73 dage / 2.4 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
+| 🔴 | [#144 – OS2vikar: direkte KMD Nexus integration](https://github.com/OS2sofd/issues/issues/144) | Klar til prioritering | Mellem | 31 dage / 1 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
+| 🔴 | [#155 – OS2vikar - mulighed for at opmærke lokale arbejdstitler med OS2rollekatalog roller](https://github.com/OS2sofd/issues/issues/155) | Klar til prioritering | Mellem | 2 dage / 0.1 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
+| 🔴 | [#18 – Brugertjek: Uddybelse af Entra licenser](https://github.com/OS2sofd/issues/issues/18) | Klar til prioritering | Lav | 258 dage / 8.5 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
+| 🔴 | [#29 – Brugertjek: Mulighed for genveje og dybe links](https://github.com/OS2sofd/issues/issues/29) | Klar til prioritering | Lav | 257 dage / 8.4 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
+| 🔴 | [#28 – Brugertjek: Kontrol af lønsystem konto](https://github.com/OS2sofd/issues/issues/28) | Klar til prioritering | Lav | 257 dage / 8.4 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
+| 🔴 | [#26 – Brugertjek: Robot-flag for robotter](https://github.com/OS2sofd/issues/issues/26) | Klar til prioritering | Lav | 257 dage / 8.4 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
+| 🔴 ⚠️ | [#32 – Import af SOFD enheder til OS2Vikar modulet](https://github.com/OS2sofd/issues/issues/32) | Klar til prioritering | Lav | 252 dage / 8.3 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen; Kommunikation bør vurderes: seneste respons til opretter er 69 dage gammel |
+| 🔴 | [#34 – ÆndringsønskeMulighed for at sende sms fra Vikarmodulet](https://github.com/OS2sofd/issues/issues/34) | Klar til prioritering | Lav | 252 dage / 8.3 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
+| 🔴 | [#64 – Brugertjek : oplysninger om sidste kodeordsskifte og kodeordsløb i OS2faktor fanen](https://github.com/OS2sofd/issues/issues/64) | Klar til prioritering | Lav | 176 dage / 5.8 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
+| 🔴 | [#125 – Brugertjek: Fastfrys søg knappen](https://github.com/OS2sofd/issues/issues/125) | Klar til prioritering | Lav | 70 dage / 2.3 mdr. | Klar til prioritering, men mangler PO-review af løsningsbeskrivelsen |
+| 🔴 ⚠️ | [#105 – OS2sofd ILM: Flytning af ILM-oprettede konsulenter](https://github.com/OS2sofd/issues/issues/105) | Klar til prioritering | – | 113 dage / 3.7 mdr. | Klar til prioritering, men mangler prioritet; PO-review kræver afklaring før prioritering; Kommunikation bør vurderes: seneste respons til opretter er 69 dage gammel |
+| 🟡 ⚠️ | [#65 – NexusSync - automatisk luk af konti udenfor "nexus organisationen"](https://github.com/OS2sofd/issues/issues/65) | Bestilt hos leverandør | Høj | 176 dage / 5.8 mdr. | Planlagt til 4. kvartal 2026, men endnu ikke igangværende; Kommunikation bør vurderes: seneste respons til opretter er 72 dage gammel |
+| 🟡 | [#109 – Dobbelt hierarki: Lønhierarki og den administrative organisation. Oprettelse af det administrative hierarki foretages pba. LOS-koblinger og strukturerede valideringer.Ændringsønske](https://github.com/OS2sofd/issues/issues/109) | Bestilt hos leverandør | Høj | 112 dage / 3.7 mdr. | Planlagt til 4. kvartal 2026, men endnu ikke igangværende |
+| 🟡 ⚠️ | [#21 – SOFD indlæsning fra lønsystem: Mulighed for selv at administrere indlæsningsfiltre](https://github.com/OS2sofd/issues/issues/21) | Løsninger i test | Mellem | 258 dage / 8.5 mdr. | Løsninger i test uden registreret opdatering i 66 dage; Kommunikation bør vurderes: seneste respons til opretter er 66 dage gammel |
+| 🟡 ⚠️ | [#9 – Person tilhørsforhold - Tilføj markering af primært tilhørsforhold](https://github.com/OS2sofd/issues/issues/9) | Løsninger i test | Mellem | 258 dage / 8.5 mdr. | Løsninger i test uden registreret opdatering i 42 dage; Kommunikation bør vurderes: seneste respons til opretter er 42 dage gammel |
+| 🟡 ⚠️ | [#13 – SofdCoreADReplicator - Handlinger ved grupper](https://github.com/OS2sofd/issues/issues/13) | Bestilt hos leverandør | Mellem | 258 dage / 8.5 mdr. | Planlagt til 4. kvartal 2026, men endnu ikke igangværende; Kommunikation bør vurderes: seneste respons til opretter er 69 dage gammel |
+| 🟡 ⚠️ | [#19 – SOFD GUI: Bloker oprettelse af manuelle tilhørsforhold af typen "Medarbejder" når man kører med sync fra et lønsystem](https://github.com/OS2sofd/issues/issues/19) | Løsninger i test | Mellem | 258 dage / 8.5 mdr. | Løsninger i test uden registreret opdatering i 69 dage; Kommunikation bør vurderes: seneste respons til opretter er 69 dage gammel |
+| 🟡 ⚠️ | [#11 – Tilføj information om en AD konto er i brug + understøtte LocalExtensions i Mail skabeloner](https://github.com/OS2sofd/issues/issues/11) | Bestilt hos leverandør | Mellem | 258 dage / 8.5 mdr. | Planlagt til 4. kvartal 2026, men endnu ikke igangværende; Kommunikation bør vurderes: seneste respons til opretter er 69 dage gammel |
+| 🟡 | [#27 – Oprettelse af KSP/CICS konti på baggrund af rolletildelinger](https://github.com/OS2sofd/issues/issues/27) | Bestilt hos leverandør | Mellem | 257 dage / 8.4 mdr. | Planlagt til 4. kvartal 2026, men endnu ikke igangværende |
+| 🟡 ⚠️ | [#35 – Forslag til rettelser i OS2SOFD Ledermodul](https://github.com/OS2sofd/issues/issues/35) | Afventer løsningsbeskrivelse | Mellem | 252 dage / 8.3 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 91 dage; Kommunikation bør vurderes: seneste respons til opretter er 91 dage gammel |
+| 🟡 ⚠️ | [#36 – Auto-opdatere enheder i FK Organisation ved nye KLE emner](https://github.com/OS2sofd/issues/issues/36) | Bestilt hos leverandør | Mellem | 252 dage / 8.3 mdr. | Bestilt hos leverandør, men mangler assignee; Kommunikation bør vurderes: seneste respons til opretter er 72 dage gammel |
+| 🟡 ⚠️ | [#55 – Lederside - Forbedring af GUI for Pausemarkering ift. endusers](https://github.com/OS2sofd/issues/issues/55) | Afventer løsningsbeskrivelse | Mellem | 204 dage / 6.7 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 91 dage; Kommunikation bør vurderes: seneste respons til opretter er 91 dage gammel |
+| 🟡 ⚠️ | [#98 – OS2sofd Telefoni-modul - Ønsker til forbedringer](https://github.com/OS2sofd/issues/issues/98) | Afventer løsningsbeskrivelse | Mellem | 135 dage / 4.4 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 91 dage; Kommunikation bør vurderes: seneste respons til opretter er 91 dage gammel |
+| 🟡 | [#130 – Krav til kode for lokale SOFD brugerkonti](https://github.com/OS2sofd/issues/issues/130) | Afventer løsningsbeskrivelse | Mellem | 63 dage / 2.1 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 55 dage |
+| 🟡 ⚠️ | [#48 – Stoppet medarbejder slettes i Lederportalen/Tillidserhverv](https://github.com/OS2sofd/issues/issues/48) | Afventer løsningsbeskrivelse | Lav | 234 dage / 7.7 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 91 dage; Kommunikation bør vurderes: seneste respons til opretter er 91 dage gammel |
+| 🟡 ⚠️ | [#52 – Automatisk dannede flow-diagrammer til OS2sofd](https://github.com/OS2sofd/issues/issues/52) | Afventer løsningsbeskrivelse | Lav | 212 dage / 7 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 91 dage; Kommunikation bør vurderes: seneste respons til opretter er 91 dage gammel |
+| 🟡 ⚠️ | [#60 – SMS/Kodeordspåmindelse: understøttelse af flere kodeordspolitikker](https://github.com/OS2sofd/issues/issues/60) | Afventer løsningsbeskrivelse | Lav | 191 dage / 6.3 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 91 dage; Kommunikation bør vurderes: seneste respons til opretter er 91 dage gammel |
+| 🟡 ⚠️ | [#67 – Kommunikationsmodul - Udviklingsønsker til email og log](https://github.com/OS2sofd/issues/issues/67) | Afventer løsningsbeskrivelse | Lav | 176 dage / 5.8 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 91 dage; Kommunikation bør vurderes: seneste respons til opretter er 91 dage gammel |
+| 🟡 ⚠️ | [#70 – Mulighed for at redigere og flytte kolonner i oversigtsbillederne](https://github.com/OS2sofd/issues/issues/70) | Afventer løsningsbeskrivelse | Lav | 176 dage / 5.8 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 91 dage; Kommunikation bør vurderes: seneste respons til opretter er 91 dage gammel |
+| 🟡 ⚠️ | [#66 – Mulighed for at redigere allerede oprettet arbejdssted](https://github.com/OS2sofd/issues/issues/66) | Afventer løsningsbeskrivelse | Lav | 176 dage / 5.8 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 91 dage; Kommunikation bør vurderes: seneste respons til opretter er 91 dage gammel |
+| 🟡 ⚠️ | [#69 – Mulighed for at fravælge advis ved kontooprettelse](https://github.com/OS2sofd/issues/issues/69) | Afventer løsningsbeskrivelse | Lav | 176 dage / 5.8 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 91 dage; Kommunikation bør vurderes: seneste respons til opretter er 91 dage gammel |
+| 🟡 ⚠️ | [#71 – Videreudvikling af SMS modul](https://github.com/OS2sofd/issues/issues/71) | Afventer løsningsbeskrivelse | Lav | 176 dage / 5.8 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 91 dage; Kommunikation bør vurderes: seneste respons til opretter er 91 dage gammel |
+| 🟡 ⚠️ | [#75 – Kommunikationsmodul i OS2sofd SMS/Email](https://github.com/OS2sofd/issues/issues/75) | Afventer løsningsbeskrivelse | Lav | 168 dage / 5.5 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 91 dage; Kommunikation bør vurderes: seneste respons til opretter er 91 dage gammel |
+| 🟡 ⚠️ | [#90 – At kunde (kommune) selv kan konfigurere i UI, i Brugertjek, hvilke data attributter der skal være synlige ved opslag i brugertjek](https://github.com/OS2sofd/issues/issues/90) | Bestilt hos leverandør | Lav | 154 dage / 5.1 mdr. | Planlagt til 4. kvartal 2026, men endnu ikke igangværende; Kommunikation bør vurderes: seneste respons til opretter er 69 dage gammel |
+| 🟡 ⚠️ | [#91 – Opslag i MitID Erhverv ved for at se om bruger har et aktivt tildelt MitID Erhverv](https://github.com/OS2sofd/issues/issues/91) | Bestilt hos leverandør | Lav | 154 dage / 5.1 mdr. | Planlagt til 4. kvartal 2026, men endnu ikke igangværende; Kommunikation bør vurderes: seneste respons til opretter er 66 dage gammel |
+| 🟡 ⚠️ | [#99 – Understøtte ny Skole/SFO opmærkning til KOMBIT](https://github.com/OS2sofd/issues/issues/99) | Afventer løsningsbeskrivelse | Lav | 127 dage / 4.2 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 91 dage; Kommunikation bør vurderes: seneste respons til opretter er 91 dage gammel |
+| 🟡 ⚠️ | [#111 – UI forbedringer til stillingskatalog](https://github.com/OS2sofd/issues/issues/111) | Afventer løsningsbeskrivelse | Lav | 108 dage / 3.5 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 91 dage; Kommunikation bør vurderes: seneste respons til opretter er 91 dage gammel |
+| 🟡 | [#127 – Overførsel af autorisationskode til FK Organisation](https://github.com/OS2sofd/issues/issues/127) | Afventer løsningsbeskrivelse | Lav | 66 dage / 2.2 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 55 dage |
+| 🟡 | [#128 – Mulighed for at komponere egen tekst som kan vises ved henholdsvis oprettelse af ny bruger og ny enhed i SOFD](https://github.com/OS2sofd/issues/issues/128) | Afventer løsningsbeskrivelse | Lav | 64 dage / 2.1 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 55 dage |
+| 🟡 | [#129 – Muligt at ændre arbejdssted](https://github.com/OS2sofd/issues/issues/129) | Afventer løsningsbeskrivelse | Lav | 63 dage / 2.1 mdr. | Afventer løsningsbeskrivelse uden registreret opdatering i 55 dage |
+| 🟡 ⚠️ | [#101 – OS2sofd ILM: Tildeling af leder via Virksomhed](https://github.com/OS2sofd/issues/issues/101) | Igangværende opgaver | – | 113 dage / 3.7 mdr. | Igangværende opgaver, men mangler assignee; Kommunikation bør vurderes: seneste respons til opretter er 73 dage gammel |
+| 🟡 | [#131 – Omlægge til nye webservices på OPUS Medarbejderservice](https://github.com/OS2sofd/issues/issues/131) | Bestilt hos leverandør | – | 58 dage / 1.9 mdr. | Planlagt til 4. kvartal 2026, men endnu ikke igangværende |
+| 🟡 | [#146 – ILM - Opsætte stop dato som ikke obligatorisk](https://github.com/OS2sofd/issues/issues/146) | Bestilt hos leverandør | – | 24 dage / 0.8 mdr. | Bestilt hos leverandør, men mangler assignee; Planlagt til 4. kvartal 2026, men endnu ikke igangværende |
+| 🟡 | [#153 – Ændringsønske OS2sofd, at kunne have en bruger deaktiveret mellem ansættelser der ikke er sammenhængende](https://github.com/OS2sofd/issues/issues/153) | Bestilt hos leverandør | – | 7 dage / 0.2 mdr. | Planlagt til 4. kvartal 2026, men endnu ikke igangværende |
+| 🟡 | [#157 – Opdatering til Spring Boot 4.2 (årlig frameworkopdatering)](https://github.com/OS2sofd/issues/issues/157) | Bestilt hos leverandør | – | 2 dage / 0.1 mdr. | Bestilt hos leverandør, men mangler assignee |
+| ⚠️ | [#10 – Udvid SOFDCoreADWritebackAgent til at understøtte forsk. OU'er](https://github.com/OS2sofd/issues/issues/10) | Screening | Mellem | 258 dage / 8.5 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 91 dage gammel |
+| ⚠️ | [#23 – Samlet overblik over diverse opmærkninger/fravalg af enheder](https://github.com/OS2sofd/issues/issues/23) | Screening | Mellem | 258 dage / 8.5 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 69 dage gammel |
+| ⚠️ | [#22 – Brug af AD konto ved opsætning af 'manuelt valgt' leder på enhed](https://github.com/OS2sofd/issues/issues/22) | Screening | Mellem | 258 dage / 8.5 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 73 dage gammel |
+| ⚠️ | [#54 – Udvidet stillingskatalog og kodebaseret regelgrundlag i SOFD (og OS2Rollekatalog)](https://github.com/OS2sofd/issues/issues/54) | Screening | Mellem | 204 dage / 6.7 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 80 dage gammel |
+| ⚠️ | [#73 – OS2sofd Kommunikationsmodul - Ønsker til forbedringer](https://github.com/OS2sofd/issues/issues/73) | Klar til prioritering | Mellem | 168 dage / 5.5 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 69 dage gammel |
+| ⚠️ | [#95 – Mulighed for at deaktivere en konto med udskudt dato](https://github.com/OS2sofd/issues/issues/95) | Screening | Mellem | 147 dage / 4.8 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 79 dage gammel |
+| ⚠️ | [#97 – Vedligehold/rettidige opdateringer af Autorisationskoder](https://github.com/OS2sofd/issues/issues/97) | Klar til prioritering | Mellem | 136 dage / 4.5 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 72 dage gammel |
+| ⚠️ | [#102 – OS2ILM: Mere specifik log](https://github.com/OS2sofd/issues/issues/102) | Screening | Mellem | 113 dage / 3.7 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 72 dage gammel |
+| ⚠️ | [#104 – OS2ILM: Placering af medarbejdere i OU](https://github.com/OS2sofd/issues/issues/104) | Screening | Mellem | 113 dage / 3.7 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 69 dage gammel |
+| ⚠️ | [#24 – Prefix i AD Event Dispatcher](https://github.com/OS2sofd/issues/issues/24) | Klar til prioritering | Lav | 258 dage / 8.5 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 72 dage gammel |
+| ⚠️ | [#15 – Behov for at kunne vise forskelligt displaynavn på ansatte med flere tilhørsforhold/AD-konti](https://github.com/OS2sofd/issues/issues/15) | Klar til prioritering | Lav | 258 dage / 8.5 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 72 dage gammel |
+| ⚠️ | [#30 – OS2sofd - ILM: Vedligeholdelse af Fortrolighedsaftale](https://github.com/OS2sofd/issues/issues/30) | Screening | Lav | 257 dage / 8.4 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 50 dage gammel |
+| ⚠️ | [#37 – Tilknytning af stillinger til enheder i Vikar modulet](https://github.com/OS2sofd/issues/issues/37) | Screening | Lav | 251 dage / 8.2 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 60 dage gammel |
+| ⚠️ | [#72 – Ekstra data på skoleelever](https://github.com/OS2sofd/issues/issues/72) | Screening | Lav | 176 dage / 5.8 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 75 dage gammel |
+| ⚠️ | [#78 – Bjælke for oven og i venstre side, skal fryses fast](https://github.com/OS2sofd/issues/issues/78) | Klar til prioritering | Lav | 160 dage / 5.3 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 72 dage gammel |
+| ⚠️ | [#96 – Vis detaljer om hvem der har bestilt/oprettet en konto undrer ordre-detaljer](https://github.com/OS2sofd/issues/issues/96) | Klar til prioritering | Lav | 140 dage / 4.6 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 72 dage gammel |
+| ⚠️ | [#103 – OS2ILM: Visning af firma og navn](https://github.com/OS2sofd/issues/issues/103) | Screening | Lav | 113 dage / 3.7 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 73 dage gammel |
+| ⚠️ | [#113 – Indlæsning af Mit Erhverv status til OS2Sofd](https://github.com/OS2sofd/issues/issues/113) | Klar til prioritering | Lav | 91 dage / 3 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 72 dage gammel |
+| ⚠️ | [#16 – Navne- og adressebeskyttelse:](https://github.com/OS2sofd/issues/issues/16) | Screening | – | 258 dage / 8.5 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 91 dage gammel |
+| ⚠️ | [#68 – API-udvidelse til undtagelse/pausemarkering](https://github.com/OS2sofd/issues/issues/68) | Screening | – | 176 dage / 5.8 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 75 dage gammel |
+| ⚠️ | [#74 – funktionelle forbedringer](https://github.com/OS2sofd/issues/issues/74) | Screening | – | 168 dage / 5.5 mdr. | Kommunikation bør vurderes: seneste respons til opretter er 91 dage gammel |
 
 </details>
 
@@ -175,18 +175,18 @@ Alt nedenfor er fortsat tilgængeligt, men er foldet sammen som standard.
 
 | Nøgletal | Antal / værdi |
 | --- | ---: |
-| Aktive ændringsønsker | 96 |
+| Aktive ændringsønsker | 97 |
 | Gennemsnitlig alder | 139 dage / 4.6 mdr. |
-| Median alder | 142 dage / 4.7 mdr. |
-| 4,5–6 måneder gamle | 19 |
-| Over 6 måneder | 30 |
+| Median alder | 140 dage / 4.6 mdr. |
+| 4,5–6 måneder gamle | 18 |
+| Over 6 måneder | 31 |
 | Over 12 måneder | 0 |
 | Kommunikation bør vurderes | 52 |
 | Aktive issues med JIRA-reference | 31 |
 
 > ℹ️ **Målegrundlag:** 31 aktive issues har en JIRA-reference. For disse kan GitHub-alderen være lavere end den reelle alder på ændringsønsket.
 
-> 📣 **Generel kommunikation anbefales:** 30 aktive ændringsønsker har en GitHub-alder over 6 måneder. For ønsker med historik før GitHub kan den reelle omløbstid være endnu længere.
+> 📣 **Generel kommunikation anbefales:** 31 aktive ændringsønsker har en GitHub-alder over 6 måneder. For ønsker med historik før GitHub kan den reelle omløbstid være endnu længere.
 
 > 👤 **Individuel kommunikation:** 52 ældre issues bør vurderes konkret i forhold til, om opretter har fået en tilstrækkelig og aktuel status.
 
@@ -194,85 +194,84 @@ Alt nedenfor er fortsat tilgængeligt, men er foldet sammen som standard.
 
 | Issue | Alder | Status | Prioritet | Seneste respons til opretter |
 | --- | ---: | --- | --- | ---: |
-| [#23 – Samlet overblik over diverse opmærkninger/fravalg af enheder](https://github.com/OS2sofd/issues/issues/23) | 257 dage / 8.4 mdr. | Screening | Mellem | 68 dage siden |
-| [#13 – SofdCoreADReplicator - Handlinger ved grupper](https://github.com/OS2sofd/issues/issues/13) | 257 dage / 8.4 mdr. | Bestilt hos leverandør | Mellem | 68 dage siden |
-| [#11 – Tilføj information om en AD konto er i brug + understøtte LocalExtensions i Mail skabeloner](https://github.com/OS2sofd/issues/issues/11) | 257 dage / 8.4 mdr. | Bestilt hos leverandør | Mellem | 68 dage siden |
-| [#16 – Navne- og adressebeskyttelse:](https://github.com/OS2sofd/issues/issues/16) | 257 dage / 8.4 mdr. | Screening | – | 90 dage siden |
-| [#9 – Person tilhørsforhold - Tilføj markering af primært tilhørsforhold](https://github.com/OS2sofd/issues/issues/9) | 257 dage / 8.4 mdr. | Løsninger i test | Mellem | 41 dage siden |
-| [#19 – SOFD GUI: Bloker oprettelse af manuelle tilhørsforhold af typen "Medarbejder" når man kører med sync fra et lønsystem](https://github.com/OS2sofd/issues/issues/19) | 257 dage / 8.4 mdr. | Løsninger i test | Mellem | 68 dage siden |
-| [#21 – SOFD indlæsning fra lønsystem: Mulighed for selv at administrere indlæsningsfiltre](https://github.com/OS2sofd/issues/issues/21) | 257 dage / 8.4 mdr. | Løsninger i test | Mellem | 65 dage siden |
-| [#10 – Udvid SOFDCoreADWritebackAgent til at understøtte forsk. OU'er](https://github.com/OS2sofd/issues/issues/10) | 257 dage / 8.4 mdr. | Screening | Mellem | 90 dage siden |
-| [#22 – Brug af AD konto ved opsætning af 'manuelt valgt' leder på enhed](https://github.com/OS2sofd/issues/issues/22) | 257 dage / 8.4 mdr. | Screening | Mellem | 72 dage siden |
-| [#24 – Prefix i AD Event Dispatcher](https://github.com/OS2sofd/issues/issues/24) | 257 dage / 8.4 mdr. | Klar til prioritering | Lav | 71 dage siden |
-| [#15 – Behov for at kunne vise forskelligt displaynavn på ansatte med flere tilhørsforhold/AD-konti](https://github.com/OS2sofd/issues/issues/15) | 257 dage / 8.4 mdr. | Klar til prioritering | Lav | 71 dage siden |
-| [#30 – OS2sofd - ILM: Vedligeholdelse af Fortrolighedsaftale](https://github.com/OS2sofd/issues/issues/30) | 256 dage / 8.4 mdr. | Screening | Lav | 49 dage siden |
-| [#36 – Auto-opdatere enheder i FK Organisation ved nye KLE emner](https://github.com/OS2sofd/issues/issues/36) | 251 dage / 8.2 mdr. | Bestilt hos leverandør | Mellem | 71 dage siden |
-| [#35 – Forslag til rettelser i OS2SOFD Ledermodul](https://github.com/OS2sofd/issues/issues/35) | 251 dage / 8.2 mdr. | Afventer løsningsbeskrivelse | Mellem | 90 dage siden |
-| [#32 – Import af SOFD enheder til OS2Vikar modulet](https://github.com/OS2sofd/issues/issues/32) | 251 dage / 8.2 mdr. | Klar til prioritering | Lav | 68 dage siden |
-| [#37 – Tilknytning af stillinger til enheder i Vikar modulet](https://github.com/OS2sofd/issues/issues/37) | 250 dage / 8.2 mdr. | Screening | Lav | 59 dage siden |
-| [#48 – Stoppet medarbejder slettes i Lederportalen/Tillidserhverv](https://github.com/OS2sofd/issues/issues/48) | 233 dage / 7.7 mdr. | Afventer løsningsbeskrivelse | Lav | 90 dage siden |
-| [#51 – Migrér CVR-integration fra Datafordeler REST til GraphQL](https://github.com/OS2sofd/issues/issues/51) | 216 dage / 7.1 mdr. | Igangværende opgaver | Kritisk | 90 dage siden |
-| [#52 – Automatisk dannede flow-diagrammer til OS2sofd](https://github.com/OS2sofd/issues/issues/52) | 211 dage / 6.9 mdr. | Afventer løsningsbeskrivelse | Lav | 90 dage siden |
-| [#55 – Lederside - Forbedring af GUI for Pausemarkering ift. endusers](https://github.com/OS2sofd/issues/issues/55) | 203 dage / 6.7 mdr. | Afventer løsningsbeskrivelse | Mellem | 90 dage siden |
-| [#54 – Udvidet stillingskatalog og kodebaseret regelgrundlag i SOFD (og OS2Rollekatalog)](https://github.com/OS2sofd/issues/issues/54) | 203 dage / 6.7 mdr. | Screening | Mellem | 79 dage siden |
-| [#60 – SMS/Kodeordspåmindelse: understøttelse af flere kodeordspolitikker](https://github.com/OS2sofd/issues/issues/60) | 190 dage / 6.2 mdr. | Afventer løsningsbeskrivelse | Lav | 90 dage siden |
-| [#62 – Udvidelse af Opus-integrationen med mulighed for at overføre flere brugerkontotyper](https://github.com/OS2sofd/issues/issues/62) | 183 dage / 6 mdr. | Løsninger i test | Høj | 41 dage siden |
-| [#71 – Videreudvikling af SMS modul](https://github.com/OS2sofd/issues/issues/71) | 175 dage / 5.7 mdr. | Afventer løsningsbeskrivelse | Lav | 90 dage siden |
-| [#72 – Ekstra data på skoleelever](https://github.com/OS2sofd/issues/issues/72) | 175 dage / 5.7 mdr. | Screening | Lav | 74 dage siden |
-| [#70 – Mulighed for at redigere og flytte kolonner i oversigtsbillederne](https://github.com/OS2sofd/issues/issues/70) | 175 dage / 5.7 mdr. | Afventer løsningsbeskrivelse | Lav | 90 dage siden |
-| [#69 – Mulighed for at fravælge advis ved kontooprettelse](https://github.com/OS2sofd/issues/issues/69) | 175 dage / 5.7 mdr. | Afventer løsningsbeskrivelse | Lav | 90 dage siden |
-| [#68 – API-udvidelse til undtagelse/pausemarkering](https://github.com/OS2sofd/issues/issues/68) | 175 dage / 5.7 mdr. | Screening | – | 74 dage siden |
-| [#67 – Kommunikationsmodul - Udviklingsønsker til email og log](https://github.com/OS2sofd/issues/issues/67) | 175 dage / 5.7 mdr. | Afventer løsningsbeskrivelse | Lav | 90 dage siden |
-| [#66 – Mulighed for at redigere allerede oprettet arbejdssted](https://github.com/OS2sofd/issues/issues/66) | 175 dage / 5.7 mdr. | Afventer løsningsbeskrivelse | Lav | 90 dage siden |
-| [#65 – NexusSync - automatisk luk af konti udenfor "nexus organisationen"](https://github.com/OS2sofd/issues/issues/65) | 175 dage / 5.7 mdr. | Bestilt hos leverandør | Høj | 71 dage siden |
-| [#73 – OS2sofd Kommunikationsmodul - Ønsker til forbedringer](https://github.com/OS2sofd/issues/issues/73) | 167 dage / 5.5 mdr. | Klar til prioritering | Mellem | 68 dage siden |
-| [#74 – funktionelle forbedringer](https://github.com/OS2sofd/issues/issues/74) | 167 dage / 5.5 mdr. | Screening | – | 90 dage siden |
-| [#75 – Kommunikationsmodul i OS2sofd SMS/Email](https://github.com/OS2sofd/issues/issues/75) | 167 dage / 5.5 mdr. | Afventer løsningsbeskrivelse | Lav | 90 dage siden |
-| [#76 – Ny pladsholder og pladsholder funktion til mailskabelonen ”Digital post til medarbejder ved oprettelse af AD konto”](https://github.com/OS2sofd/issues/issues/76) | 163 dage / 5.4 mdr. | Klar til prioritering | Mellem | 68 dage siden |
-| [#78 – Bjælke for oven og i venstre side, skal fryses fast](https://github.com/OS2sofd/issues/issues/78) | 159 dage / 5.2 mdr. | Klar til prioritering | Lav | 71 dage siden |
-| [#91 – Opslag i MitID Erhverv ved for at se om bruger har et aktivt tildelt MitID Erhverv](https://github.com/OS2sofd/issues/issues/91) | 153 dage / 5 mdr. | Bestilt hos leverandør | Lav | 65 dage siden |
-| [#90 – At kunde (kommune) selv kan konfigurere i UI, i Brugertjek, hvilke data attributter der skal være synlige ved opslag i brugertjek](https://github.com/OS2sofd/issues/issues/90) | 153 dage / 5 mdr. | Bestilt hos leverandør | Lav | 68 dage siden |
-| [#95 – Mulighed for at deaktivere en konto med udskudt dato](https://github.com/OS2sofd/issues/issues/95) | 146 dage / 4.8 mdr. | Screening | Mellem | 78 dage siden |
-| [#96 – Vis detaljer om hvem der har bestilt/oprettet en konto undrer ordre-detaljer](https://github.com/OS2sofd/issues/issues/96) | 139 dage / 4.6 mdr. | Klar til prioritering | Lav | 71 dage siden |
-| [#97 – Vedligehold/rettidige opdateringer af Autorisationskoder](https://github.com/OS2sofd/issues/issues/97) | 135 dage / 4.4 mdr. | Klar til prioritering | Mellem | 71 dage siden |
-| [#98 – OS2sofd Telefoni-modul - Ønsker til forbedringer](https://github.com/OS2sofd/issues/issues/98) | 134 dage / 4.4 mdr. | Afventer løsningsbeskrivelse | Mellem | 90 dage siden |
-| [#99 – Understøtte ny Skole/SFO opmærkning til KOMBIT](https://github.com/OS2sofd/issues/issues/99) | 126 dage / 4.1 mdr. | Afventer løsningsbeskrivelse | Lav | 90 dage siden |
-| [#104 – OS2ILM: Placering af medarbejdere i OU](https://github.com/OS2sofd/issues/issues/104) | 112 dage / 3.7 mdr. | Screening | Mellem | 68 dage siden |
-| [#102 – OS2ILM: Mere specifik log](https://github.com/OS2sofd/issues/issues/102) | 112 dage / 3.7 mdr. | Screening | Mellem | 71 dage siden |
-| [#101 – OS2sofd ILM: Tildeling af leder via Virksomhed](https://github.com/OS2sofd/issues/issues/101) | 112 dage / 3.7 mdr. | Igangværende opgaver | – | 72 dage siden |
-| [#105 – OS2sofd ILM: Flytning af ILM-oprettede konsulenter](https://github.com/OS2sofd/issues/issues/105) | 112 dage / 3.7 mdr. | Klar til prioritering | – | 68 dage siden |
-| [#103 – OS2ILM: Visning af firma og navn](https://github.com/OS2sofd/issues/issues/103) | 112 dage / 3.7 mdr. | Screening | Lav | 72 dage siden |
-| [#108 – Ændringsønske: Fremtidige ændringer: Organisationsændringer og- håndtering fødes i OS2sofd og matches efterfølgende med LOSid i KMD LOS integration mod sofd.](https://github.com/OS2sofd/issues/issues/108) | 111 dage / 3.6 mdr. | Løsninger i test | Høj | 30 dage siden |
-| [#111 – UI forbedringer til stillingskatalog](https://github.com/OS2sofd/issues/issues/111) | 107 dage / 3.5 mdr. | Afventer løsningsbeskrivelse | Lav | 90 dage siden |
-| [#112 – Migrering til Datafordeleren til CPR opslag](https://github.com/OS2sofd/issues/issues/112) | 104 dage / 3.4 mdr. | Bestilt hos leverandør | Høj | 68 dage siden |
-| [#113 – Indlæsning af Mit Erhverv status til OS2Sofd](https://github.com/OS2sofd/issues/issues/113) | 90 dage / 3 mdr. | Klar til prioritering | Lav | 71 dage siden |
+| [#23 – Samlet overblik over diverse opmærkninger/fravalg af enheder](https://github.com/OS2sofd/issues/issues/23) | 258 dage / 8.5 mdr. | Screening | Mellem | 69 dage siden |
+| [#13 – SofdCoreADReplicator - Handlinger ved grupper](https://github.com/OS2sofd/issues/issues/13) | 258 dage / 8.5 mdr. | Bestilt hos leverandør | Mellem | 69 dage siden |
+| [#11 – Tilføj information om en AD konto er i brug + understøtte LocalExtensions i Mail skabeloner](https://github.com/OS2sofd/issues/issues/11) | 258 dage / 8.5 mdr. | Bestilt hos leverandør | Mellem | 69 dage siden |
+| [#16 – Navne- og adressebeskyttelse:](https://github.com/OS2sofd/issues/issues/16) | 258 dage / 8.5 mdr. | Screening | – | 91 dage siden |
+| [#9 – Person tilhørsforhold - Tilføj markering af primært tilhørsforhold](https://github.com/OS2sofd/issues/issues/9) | 258 dage / 8.5 mdr. | Løsninger i test | Mellem | 42 dage siden |
+| [#19 – SOFD GUI: Bloker oprettelse af manuelle tilhørsforhold af typen "Medarbejder" når man kører med sync fra et lønsystem](https://github.com/OS2sofd/issues/issues/19) | 258 dage / 8.5 mdr. | Løsninger i test | Mellem | 69 dage siden |
+| [#21 – SOFD indlæsning fra lønsystem: Mulighed for selv at administrere indlæsningsfiltre](https://github.com/OS2sofd/issues/issues/21) | 258 dage / 8.5 mdr. | Løsninger i test | Mellem | 66 dage siden |
+| [#10 – Udvid SOFDCoreADWritebackAgent til at understøtte forsk. OU'er](https://github.com/OS2sofd/issues/issues/10) | 258 dage / 8.5 mdr. | Screening | Mellem | 91 dage siden |
+| [#22 – Brug af AD konto ved opsætning af 'manuelt valgt' leder på enhed](https://github.com/OS2sofd/issues/issues/22) | 258 dage / 8.5 mdr. | Screening | Mellem | 73 dage siden |
+| [#24 – Prefix i AD Event Dispatcher](https://github.com/OS2sofd/issues/issues/24) | 258 dage / 8.5 mdr. | Klar til prioritering | Lav | 72 dage siden |
+| [#15 – Behov for at kunne vise forskelligt displaynavn på ansatte med flere tilhørsforhold/AD-konti](https://github.com/OS2sofd/issues/issues/15) | 258 dage / 8.5 mdr. | Klar til prioritering | Lav | 72 dage siden |
+| [#30 – OS2sofd - ILM: Vedligeholdelse af Fortrolighedsaftale](https://github.com/OS2sofd/issues/issues/30) | 257 dage / 8.4 mdr. | Screening | Lav | 50 dage siden |
+| [#36 – Auto-opdatere enheder i FK Organisation ved nye KLE emner](https://github.com/OS2sofd/issues/issues/36) | 252 dage / 8.3 mdr. | Bestilt hos leverandør | Mellem | 72 dage siden |
+| [#35 – Forslag til rettelser i OS2SOFD Ledermodul](https://github.com/OS2sofd/issues/issues/35) | 252 dage / 8.3 mdr. | Afventer løsningsbeskrivelse | Mellem | 91 dage siden |
+| [#32 – Import af SOFD enheder til OS2Vikar modulet](https://github.com/OS2sofd/issues/issues/32) | 252 dage / 8.3 mdr. | Klar til prioritering | Lav | 69 dage siden |
+| [#37 – Tilknytning af stillinger til enheder i Vikar modulet](https://github.com/OS2sofd/issues/issues/37) | 251 dage / 8.2 mdr. | Screening | Lav | 60 dage siden |
+| [#48 – Stoppet medarbejder slettes i Lederportalen/Tillidserhverv](https://github.com/OS2sofd/issues/issues/48) | 234 dage / 7.7 mdr. | Afventer løsningsbeskrivelse | Lav | 91 dage siden |
+| [#51 – Migrér CVR-integration fra Datafordeler REST til GraphQL](https://github.com/OS2sofd/issues/issues/51) | 217 dage / 7.1 mdr. | Igangværende opgaver | Kritisk | 91 dage siden |
+| [#52 – Automatisk dannede flow-diagrammer til OS2sofd](https://github.com/OS2sofd/issues/issues/52) | 212 dage / 7 mdr. | Afventer løsningsbeskrivelse | Lav | 91 dage siden |
+| [#55 – Lederside - Forbedring af GUI for Pausemarkering ift. endusers](https://github.com/OS2sofd/issues/issues/55) | 204 dage / 6.7 mdr. | Afventer løsningsbeskrivelse | Mellem | 91 dage siden |
+| [#54 – Udvidet stillingskatalog og kodebaseret regelgrundlag i SOFD (og OS2Rollekatalog)](https://github.com/OS2sofd/issues/issues/54) | 204 dage / 6.7 mdr. | Screening | Mellem | 80 dage siden |
+| [#60 – SMS/Kodeordspåmindelse: understøttelse af flere kodeordspolitikker](https://github.com/OS2sofd/issues/issues/60) | 191 dage / 6.3 mdr. | Afventer løsningsbeskrivelse | Lav | 91 dage siden |
+| [#62 – Udvidelse af Opus-integrationen med mulighed for at overføre flere brugerkontotyper](https://github.com/OS2sofd/issues/issues/62) | 184 dage / 6 mdr. | Løsninger i test | Høj | 42 dage siden |
+| [#71 – Videreudvikling af SMS modul](https://github.com/OS2sofd/issues/issues/71) | 176 dage / 5.8 mdr. | Afventer løsningsbeskrivelse | Lav | 91 dage siden |
+| [#72 – Ekstra data på skoleelever](https://github.com/OS2sofd/issues/issues/72) | 176 dage / 5.8 mdr. | Screening | Lav | 75 dage siden |
+| [#70 – Mulighed for at redigere og flytte kolonner i oversigtsbillederne](https://github.com/OS2sofd/issues/issues/70) | 176 dage / 5.8 mdr. | Afventer løsningsbeskrivelse | Lav | 91 dage siden |
+| [#69 – Mulighed for at fravælge advis ved kontooprettelse](https://github.com/OS2sofd/issues/issues/69) | 176 dage / 5.8 mdr. | Afventer løsningsbeskrivelse | Lav | 91 dage siden |
+| [#68 – API-udvidelse til undtagelse/pausemarkering](https://github.com/OS2sofd/issues/issues/68) | 176 dage / 5.8 mdr. | Screening | – | 75 dage siden |
+| [#67 – Kommunikationsmodul - Udviklingsønsker til email og log](https://github.com/OS2sofd/issues/issues/67) | 176 dage / 5.8 mdr. | Afventer løsningsbeskrivelse | Lav | 91 dage siden |
+| [#66 – Mulighed for at redigere allerede oprettet arbejdssted](https://github.com/OS2sofd/issues/issues/66) | 176 dage / 5.8 mdr. | Afventer løsningsbeskrivelse | Lav | 91 dage siden |
+| [#65 – NexusSync - automatisk luk af konti udenfor "nexus organisationen"](https://github.com/OS2sofd/issues/issues/65) | 176 dage / 5.8 mdr. | Bestilt hos leverandør | Høj | 72 dage siden |
+| [#73 – OS2sofd Kommunikationsmodul - Ønsker til forbedringer](https://github.com/OS2sofd/issues/issues/73) | 168 dage / 5.5 mdr. | Klar til prioritering | Mellem | 69 dage siden |
+| [#74 – funktionelle forbedringer](https://github.com/OS2sofd/issues/issues/74) | 168 dage / 5.5 mdr. | Screening | – | 91 dage siden |
+| [#75 – Kommunikationsmodul i OS2sofd SMS/Email](https://github.com/OS2sofd/issues/issues/75) | 168 dage / 5.5 mdr. | Afventer løsningsbeskrivelse | Lav | 91 dage siden |
+| [#76 – Ny pladsholder og pladsholder funktion til mailskabelonen ”Digital post til medarbejder ved oprettelse af AD konto”](https://github.com/OS2sofd/issues/issues/76) | 164 dage / 5.4 mdr. | Klar til prioritering | Mellem | 69 dage siden |
+| [#78 – Bjælke for oven og i venstre side, skal fryses fast](https://github.com/OS2sofd/issues/issues/78) | 160 dage / 5.3 mdr. | Klar til prioritering | Lav | 72 dage siden |
+| [#91 – Opslag i MitID Erhverv ved for at se om bruger har et aktivt tildelt MitID Erhverv](https://github.com/OS2sofd/issues/issues/91) | 154 dage / 5.1 mdr. | Bestilt hos leverandør | Lav | 66 dage siden |
+| [#90 – At kunde (kommune) selv kan konfigurere i UI, i Brugertjek, hvilke data attributter der skal være synlige ved opslag i brugertjek](https://github.com/OS2sofd/issues/issues/90) | 154 dage / 5.1 mdr. | Bestilt hos leverandør | Lav | 69 dage siden |
+| [#95 – Mulighed for at deaktivere en konto med udskudt dato](https://github.com/OS2sofd/issues/issues/95) | 147 dage / 4.8 mdr. | Screening | Mellem | 79 dage siden |
+| [#96 – Vis detaljer om hvem der har bestilt/oprettet en konto undrer ordre-detaljer](https://github.com/OS2sofd/issues/issues/96) | 140 dage / 4.6 mdr. | Klar til prioritering | Lav | 72 dage siden |
+| [#97 – Vedligehold/rettidige opdateringer af Autorisationskoder](https://github.com/OS2sofd/issues/issues/97) | 136 dage / 4.5 mdr. | Klar til prioritering | Mellem | 72 dage siden |
+| [#98 – OS2sofd Telefoni-modul - Ønsker til forbedringer](https://github.com/OS2sofd/issues/issues/98) | 135 dage / 4.4 mdr. | Afventer løsningsbeskrivelse | Mellem | 91 dage siden |
+| [#99 – Understøtte ny Skole/SFO opmærkning til KOMBIT](https://github.com/OS2sofd/issues/issues/99) | 127 dage / 4.2 mdr. | Afventer løsningsbeskrivelse | Lav | 91 dage siden |
+| [#104 – OS2ILM: Placering af medarbejdere i OU](https://github.com/OS2sofd/issues/issues/104) | 113 dage / 3.7 mdr. | Screening | Mellem | 69 dage siden |
+| [#102 – OS2ILM: Mere specifik log](https://github.com/OS2sofd/issues/issues/102) | 113 dage / 3.7 mdr. | Screening | Mellem | 72 dage siden |
+| [#101 – OS2sofd ILM: Tildeling af leder via Virksomhed](https://github.com/OS2sofd/issues/issues/101) | 113 dage / 3.7 mdr. | Igangværende opgaver | – | 73 dage siden |
+| [#105 – OS2sofd ILM: Flytning af ILM-oprettede konsulenter](https://github.com/OS2sofd/issues/issues/105) | 113 dage / 3.7 mdr. | Klar til prioritering | – | 69 dage siden |
+| [#103 – OS2ILM: Visning af firma og navn](https://github.com/OS2sofd/issues/issues/103) | 113 dage / 3.7 mdr. | Screening | Lav | 73 dage siden |
+| [#108 – Ændringsønske: Fremtidige ændringer: Organisationsændringer og- håndtering fødes i OS2sofd og matches efterfølgende med LOSid i KMD LOS integration mod sofd.](https://github.com/OS2sofd/issues/issues/108) | 112 dage / 3.7 mdr. | Løsninger i test | Høj | 31 dage siden |
+| [#111 – UI forbedringer til stillingskatalog](https://github.com/OS2sofd/issues/issues/111) | 108 dage / 3.5 mdr. | Afventer løsningsbeskrivelse | Lav | 91 dage siden |
+| [#112 – Migrering til Datafordeleren til CPR opslag](https://github.com/OS2sofd/issues/issues/112) | 105 dage / 3.4 mdr. | Bestilt hos leverandør | Høj | 69 dage siden |
+| [#113 – Indlæsning af Mit Erhverv status til OS2Sofd](https://github.com/OS2sofd/issues/issues/113) | 91 dage / 3 mdr. | Klar til prioritering | Lav | 72 dage siden |
 
 ### Nærmer sig 6-månedersgrænsen
 
 <details>
-<summary>Vis alle 19 issues mellem 4,5 og 6 måneder</summary>
+<summary>Vis alle 18 issues mellem 4,5 og 6 måneder</summary>
 
 | Issue | Alder | Status | Prioritet | Kommune |
 | --- | ---: | --- | --- | --- |
-| [#62 – Udvidelse af Opus-integrationen med mulighed for at overføre flere brugerkontotyper](https://github.com/OS2sofd/issues/issues/62) | 183 dage / 6 mdr. | Løsninger i test | Høj | Egedal |
-| [#64 – Brugertjek : oplysninger om sidste kodeordsskifte og kodeordsløb i OS2faktor fanen](https://github.com/OS2sofd/issues/issues/64) | 175 dage / 5.7 mdr. | Klar til prioritering | Lav | Kalundborg |
-| [#72 – Ekstra data på skoleelever](https://github.com/OS2sofd/issues/issues/72) | 175 dage / 5.7 mdr. | Screening | Lav | Kalundborg |
-| [#70 – Mulighed for at redigere og flytte kolonner i oversigtsbillederne](https://github.com/OS2sofd/issues/issues/70) | 175 dage / 5.7 mdr. | Afventer løsningsbeskrivelse | Lav | Kalundborg |
-| [#69 – Mulighed for at fravælge advis ved kontooprettelse](https://github.com/OS2sofd/issues/issues/69) | 175 dage / 5.7 mdr. | Afventer løsningsbeskrivelse | Lav | Kalundborg |
-| [#68 – API-udvidelse til undtagelse/pausemarkering](https://github.com/OS2sofd/issues/issues/68) | 175 dage / 5.7 mdr. | Screening | – | Kalundborg |
-| [#71 – Videreudvikling af SMS modul](https://github.com/OS2sofd/issues/issues/71) | 175 dage / 5.7 mdr. | Afventer løsningsbeskrivelse | Lav | Kalundborg |
-| [#66 – Mulighed for at redigere allerede oprettet arbejdssted](https://github.com/OS2sofd/issues/issues/66) | 175 dage / 5.7 mdr. | Afventer løsningsbeskrivelse | Lav | Kalundborg |
-| [#65 – NexusSync - automatisk luk af konti udenfor "nexus organisationen"](https://github.com/OS2sofd/issues/issues/65) | 175 dage / 5.7 mdr. | Bestilt hos leverandør | Høj | Kalundborg |
-| [#67 – Kommunikationsmodul - Udviklingsønsker til email og log](https://github.com/OS2sofd/issues/issues/67) | 175 dage / 5.7 mdr. | Afventer løsningsbeskrivelse | Lav | Kalundborg |
-| [#73 – OS2sofd Kommunikationsmodul - Ønsker til forbedringer](https://github.com/OS2sofd/issues/issues/73) | 167 dage / 5.5 mdr. | Klar til prioritering | Mellem | Favrskov |
-| [#74 – funktionelle forbedringer](https://github.com/OS2sofd/issues/issues/74) | 167 dage / 5.5 mdr. | Screening | – | Tønder |
-| [#75 – Kommunikationsmodul i OS2sofd SMS/Email](https://github.com/OS2sofd/issues/issues/75) | 167 dage / 5.5 mdr. | Afventer løsningsbeskrivelse | Lav | Tønder |
-| [#76 – Ny pladsholder og pladsholder funktion til mailskabelonen ”Digital post til medarbejder ved oprettelse af AD konto”](https://github.com/OS2sofd/issues/issues/76) | 163 dage / 5.4 mdr. | Klar til prioritering | Mellem | Vallensbæk |
-| [#78 – Bjælke for oven og i venstre side, skal fryses fast](https://github.com/OS2sofd/issues/issues/78) | 159 dage / 5.2 mdr. | Klar til prioritering | Lav | Tønder |
-| [#90 – At kunde (kommune) selv kan konfigurere i UI, i Brugertjek, hvilke data attributter der skal være synlige ved opslag i brugertjek](https://github.com/OS2sofd/issues/issues/90) | 153 dage / 5 mdr. | Bestilt hos leverandør | Lav | Lyngby-Taarbæk |
-| [#91 – Opslag i MitID Erhverv ved for at se om bruger har et aktivt tildelt MitID Erhverv](https://github.com/OS2sofd/issues/issues/91) | 153 dage / 5 mdr. | Bestilt hos leverandør | Lav | Lyngby-Taarbæk |
-| [#95 – Mulighed for at deaktivere en konto med udskudt dato](https://github.com/OS2sofd/issues/issues/95) | 146 dage / 4.8 mdr. | Screening | Mellem | Tønder |
-| [#96 – Vis detaljer om hvem der har bestilt/oprettet en konto undrer ordre-detaljer](https://github.com/OS2sofd/issues/issues/96) | 139 dage / 4.6 mdr. | Klar til prioritering | Lav | Allerød |
+| [#64 – Brugertjek : oplysninger om sidste kodeordsskifte og kodeordsløb i OS2faktor fanen](https://github.com/OS2sofd/issues/issues/64) | 176 dage / 5.8 mdr. | Klar til prioritering | Lav | Kalundborg |
+| [#72 – Ekstra data på skoleelever](https://github.com/OS2sofd/issues/issues/72) | 176 dage / 5.8 mdr. | Screening | Lav | Kalundborg |
+| [#70 – Mulighed for at redigere og flytte kolonner i oversigtsbillederne](https://github.com/OS2sofd/issues/issues/70) | 176 dage / 5.8 mdr. | Afventer løsningsbeskrivelse | Lav | Kalundborg |
+| [#69 – Mulighed for at fravælge advis ved kontooprettelse](https://github.com/OS2sofd/issues/issues/69) | 176 dage / 5.8 mdr. | Afventer løsningsbeskrivelse | Lav | Kalundborg |
+| [#68 – API-udvidelse til undtagelse/pausemarkering](https://github.com/OS2sofd/issues/issues/68) | 176 dage / 5.8 mdr. | Screening | – | Kalundborg |
+| [#71 – Videreudvikling af SMS modul](https://github.com/OS2sofd/issues/issues/71) | 176 dage / 5.8 mdr. | Afventer løsningsbeskrivelse | Lav | Kalundborg |
+| [#66 – Mulighed for at redigere allerede oprettet arbejdssted](https://github.com/OS2sofd/issues/issues/66) | 176 dage / 5.8 mdr. | Afventer løsningsbeskrivelse | Lav | Kalundborg |
+| [#65 – NexusSync - automatisk luk af konti udenfor "nexus organisationen"](https://github.com/OS2sofd/issues/issues/65) | 176 dage / 5.8 mdr. | Bestilt hos leverandør | Høj | Kalundborg |
+| [#67 – Kommunikationsmodul - Udviklingsønsker til email og log](https://github.com/OS2sofd/issues/issues/67) | 176 dage / 5.8 mdr. | Afventer løsningsbeskrivelse | Lav | Kalundborg |
+| [#73 – OS2sofd Kommunikationsmodul - Ønsker til forbedringer](https://github.com/OS2sofd/issues/issues/73) | 168 dage / 5.5 mdr. | Klar til prioritering | Mellem | Favrskov |
+| [#74 – funktionelle forbedringer](https://github.com/OS2sofd/issues/issues/74) | 168 dage / 5.5 mdr. | Screening | – | Tønder |
+| [#75 – Kommunikationsmodul i OS2sofd SMS/Email](https://github.com/OS2sofd/issues/issues/75) | 168 dage / 5.5 mdr. | Afventer løsningsbeskrivelse | Lav | Tønder |
+| [#76 – Ny pladsholder og pladsholder funktion til mailskabelonen ”Digital post til medarbejder ved oprettelse af AD konto”](https://github.com/OS2sofd/issues/issues/76) | 164 dage / 5.4 mdr. | Klar til prioritering | Mellem | Vallensbæk |
+| [#78 – Bjælke for oven og i venstre side, skal fryses fast](https://github.com/OS2sofd/issues/issues/78) | 160 dage / 5.3 mdr. | Klar til prioritering | Lav | Tønder |
+| [#90 – At kunde (kommune) selv kan konfigurere i UI, i Brugertjek, hvilke data attributter der skal være synlige ved opslag i brugertjek](https://github.com/OS2sofd/issues/issues/90) | 154 dage / 5.1 mdr. | Bestilt hos leverandør | Lav | Lyngby-Taarbæk |
+| [#91 – Opslag i MitID Erhverv ved for at se om bruger har et aktivt tildelt MitID Erhverv](https://github.com/OS2sofd/issues/issues/91) | 154 dage / 5.1 mdr. | Bestilt hos leverandør | Lav | Lyngby-Taarbæk |
+| [#95 – Mulighed for at deaktivere en konto med udskudt dato](https://github.com/OS2sofd/issues/issues/95) | 147 dage / 4.8 mdr. | Screening | Mellem | Tønder |
+| [#96 – Vis detaljer om hvem der har bestilt/oprettet en konto undrer ordre-detaljer](https://github.com/OS2sofd/issues/issues/96) | 140 dage / 4.6 mdr. | Klar til prioritering | Lav | Allerød |
 
 </details>
 
@@ -280,16 +279,16 @@ Alt nedenfor er fortsat tilgængeligt, men er foldet sammen som standard.
 
 | Signal | Issue | Alder | Status | Prioritet | Senest opdateret |
 | --- | --- | ---: | --- | --- | ---: |
-| 🔴 | [#17 – SOFD GUI: Udvidet overblik over tilhørsforhold og typer](https://github.com/OS2sofd/issues/issues/17) | 257 dage / 8.4 mdr. | Løsninger i test | Mellem | 5 dage siden |
-| 🔴 | [#23 – Samlet overblik over diverse opmærkninger/fravalg af enheder](https://github.com/OS2sofd/issues/issues/23) | 257 dage / 8.4 mdr. | Screening | Mellem | 68 dage siden |
-| 🔴 | [#22 – Brug af AD konto ved opsætning af 'manuelt valgt' leder på enhed](https://github.com/OS2sofd/issues/issues/22) | 257 dage / 8.4 mdr. | Screening | Mellem | 72 dage siden |
-| 🔴 | [#16 – Navne- og adressebeskyttelse:](https://github.com/OS2sofd/issues/issues/16) | 257 dage / 8.4 mdr. | Screening | – | 56 dage siden |
-| 🔴 | [#10 – Udvid SOFDCoreADWritebackAgent til at understøtte forsk. OU'er](https://github.com/OS2sofd/issues/issues/10) | 257 dage / 8.4 mdr. | Screening | Mellem | 90 dage siden |
-| 🔴 | [#15 – Behov for at kunne vise forskelligt displaynavn på ansatte med flere tilhørsforhold/AD-konti](https://github.com/OS2sofd/issues/issues/15) | 257 dage / 8.4 mdr. | Klar til prioritering | Lav | 71 dage siden |
-| 🔴 | [#24 – Prefix i AD Event Dispatcher](https://github.com/OS2sofd/issues/issues/24) | 257 dage / 8.4 mdr. | Klar til prioritering | Lav | 71 dage siden |
-| 🔴 | [#21 – SOFD indlæsning fra lønsystem: Mulighed for selv at administrere indlæsningsfiltre](https://github.com/OS2sofd/issues/issues/21) | 257 dage / 8.4 mdr. | Løsninger i test | Mellem | 65 dage siden |
-| 🔴 | [#19 – SOFD GUI: Bloker oprettelse af manuelle tilhørsforhold af typen "Medarbejder" når man kører med sync fra et lønsystem](https://github.com/OS2sofd/issues/issues/19) | 257 dage / 8.4 mdr. | Løsninger i test | Mellem | 68 dage siden |
-| 🔴 | [#11 – Tilføj information om en AD konto er i brug + understøtte LocalExtensions i Mail skabeloner](https://github.com/OS2sofd/issues/issues/11) | 257 dage / 8.4 mdr. | Bestilt hos leverandør | Mellem | 6 dage siden |
+| 🔴 | [#17 – SOFD GUI: Udvidet overblik over tilhørsforhold og typer](https://github.com/OS2sofd/issues/issues/17) | 258 dage / 8.5 mdr. | Løsninger i test | Mellem | 6 dage siden |
+| 🔴 | [#23 – Samlet overblik over diverse opmærkninger/fravalg af enheder](https://github.com/OS2sofd/issues/issues/23) | 258 dage / 8.5 mdr. | Screening | Mellem | 69 dage siden |
+| 🔴 | [#22 – Brug af AD konto ved opsætning af 'manuelt valgt' leder på enhed](https://github.com/OS2sofd/issues/issues/22) | 258 dage / 8.5 mdr. | Screening | Mellem | 73 dage siden |
+| 🔴 | [#16 – Navne- og adressebeskyttelse:](https://github.com/OS2sofd/issues/issues/16) | 258 dage / 8.5 mdr. | Screening | – | 57 dage siden |
+| 🔴 | [#10 – Udvid SOFDCoreADWritebackAgent til at understøtte forsk. OU'er](https://github.com/OS2sofd/issues/issues/10) | 258 dage / 8.5 mdr. | Screening | Mellem | 91 dage siden |
+| 🔴 | [#15 – Behov for at kunne vise forskelligt displaynavn på ansatte med flere tilhørsforhold/AD-konti](https://github.com/OS2sofd/issues/issues/15) | 258 dage / 8.5 mdr. | Klar til prioritering | Lav | 72 dage siden |
+| 🔴 | [#24 – Prefix i AD Event Dispatcher](https://github.com/OS2sofd/issues/issues/24) | 258 dage / 8.5 mdr. | Klar til prioritering | Lav | 72 dage siden |
+| 🔴 | [#21 – SOFD indlæsning fra lønsystem: Mulighed for selv at administrere indlæsningsfiltre](https://github.com/OS2sofd/issues/issues/21) | 258 dage / 8.5 mdr. | Løsninger i test | Mellem | 66 dage siden |
+| 🔴 | [#19 – SOFD GUI: Bloker oprettelse af manuelle tilhørsforhold af typen "Medarbejder" når man kører med sync fra et lønsystem](https://github.com/OS2sofd/issues/issues/19) | 258 dage / 8.5 mdr. | Løsninger i test | Mellem | 69 dage siden |
+| 🔴 | [#11 – Tilføj information om en AD konto er i brug + understøtte LocalExtensions i Mail skabeloner](https://github.com/OS2sofd/issues/issues/11) | 258 dage / 8.5 mdr. | Bestilt hos leverandør | Mellem | 7 dage siden |
 
 </details>
 
@@ -298,17 +297,16 @@ Alt nedenfor er fortsat tilgængeligt, men er foldet sammen som standard.
 
 ## 3. Flow og flaskehalse
 
-> Største aktuelle kø er **Afventer løsningsbeskrivelse** med 35 issues (36.5 % af de aktive).
+> Største aktuelle kø er **Afventer løsningsbeskrivelse** med 37 issues (38.1 % af de aktive).
 
 | Status | Antal | Andel af aktive | Median GitHub-alder | Median observeret tid i status | Ældste observerede tid i status | 4,5–6 mdr. GitHub-alder | >6 mdr. GitHub-alder |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Nye ændringsønsker | 1 | 1 % | 1 dage / 0 mdr. | 0 dage / 0 mdr. | 0 dage / 0 mdr. | 0 | 0 |
-| Screening | 15 | 15.6 % | 175 dage / 5.7 mdr. | 72 dage / 2.4 mdr. | 89 dage / 2.9 mdr. | 4 | 7 |
-| Afventer løsningsbeskrivelse | 35 | 36.5 % | 62 dage / 2 mdr. | 53 dage / 1.7 mdr. | 89 dage / 2.9 mdr. | 6 | 5 |
-| Klar til prioritering | 23 | 24 % | 159 dage / 5.2 mdr. | 67 dage / 2.2 mdr. | 89 dage / 2.9 mdr. | 5 | 8 |
-| Bestilt hos leverandør | 13 | 13.5 % | 153 dage / 5 mdr. | 12 dage / 0.4 mdr. | 56 dage / 1.8 mdr. | 3 | 4 |
-| Igangværende opgaver | 2 | 2.1 % | 164 dage / 5.4 mdr. | 54 dage / 1.8 mdr. | 68 dage / 2.2 mdr. | 0 | 1 |
-| Løsninger i test | 7 | 7.3 % | 257 dage / 8.4 mdr. | 6 dage / 0.2 mdr. | 40 dage / 1.3 mdr. | 1 | 5 |
+| Screening | 15 | 15.5 % | 176 dage / 5.8 mdr. | 73 dage / 2.4 mdr. | 90 dage / 3 mdr. | 4 | 7 |
+| Afventer løsningsbeskrivelse | 37 | 38.1 % | 50 dage / 1.6 mdr. | 2 dage / 0.1 mdr. | 90 dage / 3 mdr. | 6 | 5 |
+| Klar til prioritering | 23 | 23.7 % | 160 dage / 5.3 mdr. | 68 dage / 2.2 mdr. | 90 dage / 3 mdr. | 5 | 8 |
+| Bestilt hos leverandør | 13 | 13.4 % | 154 dage / 5.1 mdr. | 13 dage / 0.4 mdr. | 57 dage / 1.9 mdr. | 3 | 4 |
+| Igangværende opgaver | 2 | 2.1 % | 165 dage / 5.4 mdr. | 55 dage / 1.8 mdr. | 69 dage / 2.3 mdr. | 0 | 1 |
+| Løsninger i test | 7 | 7.2 % | 258 dage / 8.5 mdr. | 7 dage / 0.2 mdr. | 41 dage / 1.3 mdr. | 0 | 6 |
 
 _Observeret tid i status tælles fra første registrering i historikfilen. For baseline-issues kan den reelle tid i status være længere._
 
@@ -321,29 +319,29 @@ _Observeret tid i status tælles fra første registrering i historikfilen. For b
 
 | Prioritet | Issue | Alder | Tid i status | Labels | Kommune | Estimat | Størrelse | Release |
 | --- | --- | ---: | ---: | --- | --- | ---: | --- | --- |
-| Mellem | [#73 – OS2sofd Kommunikationsmodul - Ønsker til forbedringer](https://github.com/OS2sofd/issues/issues/73) | 167 dage / 5.5 mdr. | 72 dage / 2.4 mdr. | middleware, funktionelle forbedringer | Favrskov | 27.500kr | – | – |
-| Mellem | [#76 – Ny pladsholder og pladsholder funktion til mailskabelonen ”Digital post til medarbejder ved oprettelse af AD konto”](https://github.com/OS2sofd/issues/issues/76) | 163 dage / 5.4 mdr. | 67 dage / 2.2 mdr. | mailskabelon/advis, funktionelle forbedringer | Vallensbæk | 15.500kr | – | – |
-| Mellem | [#97 – Vedligehold/rettidige opdateringer af Autorisationskoder](https://github.com/OS2sofd/issues/issues/97) | 135 dage / 4.4 mdr. | 78 dage / 2.6 mdr. | stamdata, drift og vedligehold | Bornholm | 6.500kr | – | – |
-| Mellem | [#121 – Ændringsønske - Udfordring ved flere mobilnumre til samme person](https://github.com/OS2sofd/issues/issues/121) | 76 dage / 2.5 mdr. | 73 dage / 2.4 mdr. | middleware, AD | Esbjerg | 12.500kr | – | – |
-| Mellem | [#122 – Mulighed for at angive leder på institutioner](https://github.com/OS2sofd/issues/issues/122) | 72 dage / 2.4 mdr. | 67 dage / 2.2 mdr. | – | Hjørring | 10.000kr | – | – |
-| Mellem | [#144 – OS2vikar: direkte KMD Nexus integration](https://github.com/OS2sofd/issues/issues/144) | 30 dage / 1 mdr. | ≥ 29 dage / 1 mdr. | vikar, middleware | Norddjurs | 19.500kr | – | – |
-| Mellem | [#155 – OS2vikar - mulighed for at opmærke lokale arbejdstitler med OS2rollekatalog roller](https://github.com/OS2sofd/issues/issues/155) | 1 dage / 0 mdr. | ≥ 1 dage / 0 mdr. | vikar | Egedal | 5.500kr | – | – |
-| Lav | [#24 – Prefix i AD Event Dispatcher](https://github.com/OS2sofd/issues/issues/24) | 257 dage / 8.4 mdr. | 77 dage / 2.5 mdr. | stamdata, middleware, datamodel og tilhørsforhold | Bornholm | 4.500kr | – | – |
-| Lav | [#15 – Behov for at kunne vise forskelligt displaynavn på ansatte med flere tilhørsforhold/AD-konti](https://github.com/OS2sofd/issues/issues/15) | 257 dage / 8.4 mdr. | 77 dage / 2.5 mdr. | brugere og konti, datamodel og tilhørsforhold | Sønderborg | 17.500kr | – | – |
-| Lav | [#18 – Brugertjek: Uddybelse af Entra licenser](https://github.com/OS2sofd/issues/issues/18) | 257 dage / 8.4 mdr. | 2 dage / 0.1 mdr. | ui, brugertjek | Bornholm | 6.000kr | – | – |
-| Lav | [#26 – Brugertjek: Robot-flag for robotter](https://github.com/OS2sofd/issues/issues/26) | 256 dage / 8.4 mdr. | 2 dage / 0.1 mdr. | ui, brugertjek | Bornholm | 3.500kr | – | – |
-| Lav | [#28 – Brugertjek: Kontrol af lønsystem konto](https://github.com/OS2sofd/issues/issues/28) | 256 dage / 8.4 mdr. | 2 dage / 0.1 mdr. | idm, brugertjek | Bornholm | 6.500kr | – | – |
-| Lav | [#29 – Brugertjek: Mulighed for genveje og dybe links](https://github.com/OS2sofd/issues/issues/29) | 256 dage / 8.4 mdr. | 2 dage / 0.1 mdr. | ui, brugertjek | Bornholm | 9.000kr | – | – |
-| Lav | [#32 – Import af SOFD enheder til OS2Vikar modulet](https://github.com/OS2sofd/issues/issues/32) | 251 dage / 8.2 mdr. | 67 dage / 2.2 mdr. | vikar, middleware | Hjørring | 5.000kr | – | – |
-| Lav | [#34 – ÆndringsønskeMulighed for at sende sms fra Vikarmodulet](https://github.com/OS2sofd/issues/issues/34) | 251 dage / 8.2 mdr. | 2 dage / 0.1 mdr. | vikar, mailskabelon/advis | Køge | 15.500kr | – | – |
-| Lav | [#64 – Brugertjek : oplysninger om sidste kodeordsskifte og kodeordsløb i OS2faktor fanen](https://github.com/OS2sofd/issues/issues/64) | 175 dage / 5.7 mdr. | 2 dage / 0.1 mdr. | api, brugertjek | Kalundborg | 5.000kr | – | – |
-| Lav | [#78 – Bjælke for oven og i venstre side, skal fryses fast](https://github.com/OS2sofd/issues/issues/78) | 159 dage / 5.2 mdr. | 73 dage / 2.4 mdr. | ui | Tønder | 6.500kr | – | – |
-| Lav | [#96 – Vis detaljer om hvem der har bestilt/oprettet en konto undrer ordre-detaljer](https://github.com/OS2sofd/issues/issues/96) | 139 dage / 4.6 mdr. | 73 dage / 2.4 mdr. | log-data, idm | Allerød | 5.500kr | – | – |
-| Lav | [#113 – Indlæsning af Mit Erhverv status til OS2Sofd](https://github.com/OS2sofd/issues/issues/113) | 90 dage / 3 mdr. | 73 dage / 2.4 mdr. | idm, middleware | Kalundborg | 9.500kr | – | – |
-| Lav | [#119 – Forbedret logning/dokumentation af ordredannelser.](https://github.com/OS2sofd/issues/issues/119) | 78 dage / 2.6 mdr. | 73 dage / 2.4 mdr. | log-data, idm | Bornholm | 6.500kr | – | – |
-| Lav | [#120 – Advarsel omkring bestilling af Brugerkonti når man anvender bindingsmodellen](https://github.com/OS2sofd/issues/issues/120) | 78 dage / 2.6 mdr. | 73 dage / 2.4 mdr. | idm, ui | Bornholm | 6.500kr | – | – |
-| Lav | [#125 – Brugertjek: Fastfrys søg knappen](https://github.com/OS2sofd/issues/issues/125) | 69 dage / 2.3 mdr. | 2 dage / 0.1 mdr. | ui, brugertjek | Syddjurs | 2.000kr | – | – |
-| – | [#105 – OS2sofd ILM: Flytning af ILM-oprettede konsulenter](https://github.com/OS2sofd/issues/issues/105) | 112 dage / 3.7 mdr. | ≥ 89 dage / 2.9 mdr. | ilm | Norddjurs | 2.250kr | – | – |
+| Mellem | [#73 – OS2sofd Kommunikationsmodul - Ønsker til forbedringer](https://github.com/OS2sofd/issues/issues/73) | 168 dage / 5.5 mdr. | 73 dage / 2.4 mdr. | middleware, funktionelle forbedringer | Favrskov | 27.500kr | – | – |
+| Mellem | [#76 – Ny pladsholder og pladsholder funktion til mailskabelonen ”Digital post til medarbejder ved oprettelse af AD konto”](https://github.com/OS2sofd/issues/issues/76) | 164 dage / 5.4 mdr. | 68 dage / 2.2 mdr. | mailskabelon/advis, funktionelle forbedringer | Vallensbæk | 15.500kr | – | – |
+| Mellem | [#97 – Vedligehold/rettidige opdateringer af Autorisationskoder](https://github.com/OS2sofd/issues/issues/97) | 136 dage / 4.5 mdr. | 79 dage / 2.6 mdr. | stamdata, drift og vedligehold | Bornholm | 6.500kr | – | – |
+| Mellem | [#121 – Ændringsønske - Udfordring ved flere mobilnumre til samme person](https://github.com/OS2sofd/issues/issues/121) | 77 dage / 2.5 mdr. | 74 dage / 2.4 mdr. | middleware, AD | Esbjerg | 12.500kr | – | – |
+| Mellem | [#122 – Mulighed for at angive leder på institutioner](https://github.com/OS2sofd/issues/issues/122) | 73 dage / 2.4 mdr. | 68 dage / 2.2 mdr. | – | Hjørring | 10.000kr | – | – |
+| Mellem | [#144 – OS2vikar: direkte KMD Nexus integration](https://github.com/OS2sofd/issues/issues/144) | 31 dage / 1 mdr. | ≥ 30 dage / 1 mdr. | vikar, middleware | Norddjurs | 19.500kr | – | – |
+| Mellem | [#155 – OS2vikar - mulighed for at opmærke lokale arbejdstitler med OS2rollekatalog roller](https://github.com/OS2sofd/issues/issues/155) | 2 dage / 0.1 mdr. | ≥ 2 dage / 0.1 mdr. | vikar | Egedal | 5.500kr | – | – |
+| Lav | [#24 – Prefix i AD Event Dispatcher](https://github.com/OS2sofd/issues/issues/24) | 258 dage / 8.5 mdr. | 78 dage / 2.6 mdr. | stamdata, middleware, datamodel og tilhørsforhold | Bornholm | 4.500kr | – | – |
+| Lav | [#15 – Behov for at kunne vise forskelligt displaynavn på ansatte med flere tilhørsforhold/AD-konti](https://github.com/OS2sofd/issues/issues/15) | 258 dage / 8.5 mdr. | 78 dage / 2.6 mdr. | brugere og konti, datamodel og tilhørsforhold | Sønderborg | 17.500kr | – | – |
+| Lav | [#18 – Brugertjek: Uddybelse af Entra licenser](https://github.com/OS2sofd/issues/issues/18) | 258 dage / 8.5 mdr. | 3 dage / 0.1 mdr. | ui, brugertjek | Bornholm | 6.000kr | – | – |
+| Lav | [#26 – Brugertjek: Robot-flag for robotter](https://github.com/OS2sofd/issues/issues/26) | 257 dage / 8.4 mdr. | 3 dage / 0.1 mdr. | ui, brugertjek | Bornholm | 3.500kr | – | – |
+| Lav | [#28 – Brugertjek: Kontrol af lønsystem konto](https://github.com/OS2sofd/issues/issues/28) | 257 dage / 8.4 mdr. | 3 dage / 0.1 mdr. | idm, brugertjek | Bornholm | 6.500kr | – | – |
+| Lav | [#29 – Brugertjek: Mulighed for genveje og dybe links](https://github.com/OS2sofd/issues/issues/29) | 257 dage / 8.4 mdr. | 3 dage / 0.1 mdr. | ui, brugertjek | Bornholm | 9.000kr | – | – |
+| Lav | [#32 – Import af SOFD enheder til OS2Vikar modulet](https://github.com/OS2sofd/issues/issues/32) | 252 dage / 8.3 mdr. | 68 dage / 2.2 mdr. | vikar, middleware | Hjørring | 5.000kr | – | – |
+| Lav | [#34 – ÆndringsønskeMulighed for at sende sms fra Vikarmodulet](https://github.com/OS2sofd/issues/issues/34) | 252 dage / 8.3 mdr. | 3 dage / 0.1 mdr. | vikar, mailskabelon/advis | Køge | 15.500kr | – | – |
+| Lav | [#64 – Brugertjek : oplysninger om sidste kodeordsskifte og kodeordsløb i OS2faktor fanen](https://github.com/OS2sofd/issues/issues/64) | 176 dage / 5.8 mdr. | 3 dage / 0.1 mdr. | api, brugertjek | Kalundborg | 5.000kr | – | – |
+| Lav | [#78 – Bjælke for oven og i venstre side, skal fryses fast](https://github.com/OS2sofd/issues/issues/78) | 160 dage / 5.3 mdr. | 74 dage / 2.4 mdr. | ui | Tønder | 6.500kr | – | – |
+| Lav | [#96 – Vis detaljer om hvem der har bestilt/oprettet en konto undrer ordre-detaljer](https://github.com/OS2sofd/issues/issues/96) | 140 dage / 4.6 mdr. | 74 dage / 2.4 mdr. | log-data, idm | Allerød | 5.500kr | – | – |
+| Lav | [#113 – Indlæsning af Mit Erhverv status til OS2Sofd](https://github.com/OS2sofd/issues/issues/113) | 91 dage / 3 mdr. | 74 dage / 2.4 mdr. | idm, middleware | Kalundborg | 9.500kr | – | – |
+| Lav | [#119 – Forbedret logning/dokumentation af ordredannelser.](https://github.com/OS2sofd/issues/issues/119) | 79 dage / 2.6 mdr. | 74 dage / 2.4 mdr. | log-data, idm | Bornholm | 6.500kr | – | – |
+| Lav | [#120 – Advarsel omkring bestilling af Brugerkonti når man anvender bindingsmodellen](https://github.com/OS2sofd/issues/issues/120) | 79 dage / 2.6 mdr. | 74 dage / 2.4 mdr. | idm, ui | Bornholm | 6.500kr | – | – |
+| Lav | [#125 – Brugertjek: Fastfrys søg knappen](https://github.com/OS2sofd/issues/issues/125) | 70 dage / 2.3 mdr. | 3 dage / 0.1 mdr. | ui, brugertjek | Syddjurs | 2.000kr | – | – |
+| – | [#105 – OS2sofd ILM: Flytning af ILM-oprettede konsulenter](https://github.com/OS2sofd/issues/issues/105) | 113 dage / 3.7 mdr. | ≥ 90 dage / 3 mdr. | ilm | Norddjurs | 2.250kr | – | – |
 
 </details>
 
@@ -407,28 +405,28 @@ _Observeret tid i status tælles fra første registrering i historikfilen. For b
 
 | Prioritet | Issue | Alder | Status | Estimat | Assignee |
 | --- | --- | ---: | --- | ---: | --- |
-| Kritisk | [#51 – Migrér CVR-integration fra Datafordeler REST til GraphQL](https://github.com/OS2sofd/issues/issues/51) | 216 dage / 7.1 mdr. | Igangværende opgaver | 25.000kr | pso-digital-identity |
-| Høj | [#62 – Udvidelse af Opus-integrationen med mulighed for at overføre flere brugerkontotyper](https://github.com/OS2sofd/issues/issues/62) | 183 dage / 6 mdr. | Løsninger i test | 2.500kr | – |
-| Høj | [#65 – NexusSync - automatisk luk af konti udenfor "nexus organisationen"](https://github.com/OS2sofd/issues/issues/65) | 175 dage / 5.7 mdr. | Bestilt hos leverandør | 6.000kr | dibgraversen |
-| Høj | [#108 – Ændringsønske: Fremtidige ændringer: Organisationsændringer og- håndtering fødes i OS2sofd og matches efterfølgende med LOSid i KMD LOS integration mod sofd.](https://github.com/OS2sofd/issues/issues/108) | 111 dage / 3.6 mdr. | Løsninger i test | 50.000kr | pso-digital-identity |
-| Høj | [#109 – Dobbelt hierarki: Lønhierarki og den administrative organisation. Oprettelse af det administrative hierarki foretages pba. LOS-koblinger og strukturerede valideringer.Ændringsønske](https://github.com/OS2sofd/issues/issues/109) | 111 dage / 3.6 mdr. | Bestilt hos leverandør | 85.000kr | pso-digital-identity |
-| Høj | [#123 – OS2sofd ILM - Tilknytning af allerede oprettede brugere](https://github.com/OS2sofd/issues/issues/123) | 72 dage / 2.4 mdr. | Afsluttede løsninger | 21.500kr | – |
-| Høj | [#126 – OS2sofd ILM: mulighed for at oprette tilhørsforhold via ILM på eksisterende bruger](https://github.com/OS2sofd/issues/issues/126) | 65 dage / 2.1 mdr. | Afsluttede løsninger | 4.250kr | – |
-| Mellem | [#21 – SOFD indlæsning fra lønsystem: Mulighed for selv at administrere indlæsningsfiltre](https://github.com/OS2sofd/issues/issues/21) | 257 dage / 8.4 mdr. | Løsninger i test | 12.000kr | – |
-| Mellem | [#19 – SOFD GUI: Bloker oprettelse af manuelle tilhørsforhold af typen "Medarbejder" når man kører med sync fra et lønsystem](https://github.com/OS2sofd/issues/issues/19) | 257 dage / 8.4 mdr. | Løsninger i test | 7.500kr | – |
-| Mellem | [#9 – Person tilhørsforhold - Tilføj markering af primært tilhørsforhold](https://github.com/OS2sofd/issues/issues/9) | 257 dage / 8.4 mdr. | Løsninger i test | 2.500kr | – |
-| Mellem | [#17 – SOFD GUI: Udvidet overblik over tilhørsforhold og typer](https://github.com/OS2sofd/issues/issues/17) | 257 dage / 8.4 mdr. | Løsninger i test | 12.500kr | pso-digital-identity |
-| Mellem | [#11 – Tilføj information om en AD konto er i brug + understøtte LocalExtensions i Mail skabeloner](https://github.com/OS2sofd/issues/issues/11) | 257 dage / 8.4 mdr. | Bestilt hos leverandør | 65.000kr | pso-digital-identity |
-| Mellem | [#13 – SofdCoreADReplicator - Handlinger ved grupper](https://github.com/OS2sofd/issues/issues/13) | 257 dage / 8.4 mdr. | Bestilt hos leverandør | 19.500kr | pso-digital-identity |
-| Mellem | [#27 – Oprettelse af KSP/CICS konti på baggrund af rolletildelinger](https://github.com/OS2sofd/issues/issues/27) | 256 dage / 8.4 mdr. | Bestilt hos leverandør | 8.500kr | dibgraversen |
-| Mellem | [#25 – Brugertjek: Udvidelse af informationer i tilhørforholdstabellen](https://github.com/OS2sofd/issues/issues/25) | 256 dage / 8.4 mdr. | Løsninger i test | 2.500kr | pso-digital-identity |
-| Mellem | [#124 – OS2sofd ILM - Ændring til CMS, mailskabeloner](https://github.com/OS2sofd/issues/issues/124) | 70 dage / 2.3 mdr. | Afsluttede løsninger | 10.750kr | – |
-| Lav | [#91 – Opslag i MitID Erhverv ved for at se om bruger har et aktivt tildelt MitID Erhverv](https://github.com/OS2sofd/issues/issues/91) | 153 dage / 5 mdr. | Bestilt hos leverandør | 9.500kr | dibgraversen |
-| Lav | [#90 – At kunde (kommune) selv kan konfigurere i UI, i Brugertjek, hvilke data attributter der skal være synlige ved opslag i brugertjek](https://github.com/OS2sofd/issues/issues/90) | 153 dage / 5 mdr. | Bestilt hos leverandør | 7.500kr | dibgraversen |
-| – | [#101 – OS2sofd ILM: Tildeling af leder via Virksomhed](https://github.com/OS2sofd/issues/issues/101) | 112 dage / 3.7 mdr. | Igangværende opgaver | 3.250kr | – |
-| – | [#131 – Omlægge til nye webservices på OPUS Medarbejderservice](https://github.com/OS2sofd/issues/issues/131) | 57 dage / 1.9 mdr. | Bestilt hos leverandør | 40.000kr | dibgraversen |
-| – | [#146 – ILM - Opsætte stop dato som ikke obligatorisk](https://github.com/OS2sofd/issues/issues/146) | 23 dage / 0.8 mdr. | Bestilt hos leverandør | 4.750kr | – |
-| – | [#153 – Ændringsønske OS2sofd, at kunne have en bruger deaktiveret mellem ansættelser der ikke er sammenhængende](https://github.com/OS2sofd/issues/issues/153) | 6 dage / 0.2 mdr. | Bestilt hos leverandør | 32.000kr | pso-digital-identity |
+| Kritisk | [#51 – Migrér CVR-integration fra Datafordeler REST til GraphQL](https://github.com/OS2sofd/issues/issues/51) | 217 dage / 7.1 mdr. | Igangværende opgaver | 25.000kr | pso-digital-identity |
+| Høj | [#62 – Udvidelse af Opus-integrationen med mulighed for at overføre flere brugerkontotyper](https://github.com/OS2sofd/issues/issues/62) | 184 dage / 6 mdr. | Løsninger i test | 2.500kr | – |
+| Høj | [#65 – NexusSync - automatisk luk af konti udenfor "nexus organisationen"](https://github.com/OS2sofd/issues/issues/65) | 176 dage / 5.8 mdr. | Bestilt hos leverandør | 6.000kr | dibgraversen |
+| Høj | [#108 – Ændringsønske: Fremtidige ændringer: Organisationsændringer og- håndtering fødes i OS2sofd og matches efterfølgende med LOSid i KMD LOS integration mod sofd.](https://github.com/OS2sofd/issues/issues/108) | 112 dage / 3.7 mdr. | Løsninger i test | 50.000kr | pso-digital-identity |
+| Høj | [#109 – Dobbelt hierarki: Lønhierarki og den administrative organisation. Oprettelse af det administrative hierarki foretages pba. LOS-koblinger og strukturerede valideringer.Ændringsønske](https://github.com/OS2sofd/issues/issues/109) | 112 dage / 3.7 mdr. | Bestilt hos leverandør | 85.000kr | pso-digital-identity |
+| Høj | [#123 – OS2sofd ILM - Tilknytning af allerede oprettede brugere](https://github.com/OS2sofd/issues/issues/123) | 73 dage / 2.4 mdr. | Afsluttede løsninger | 21.500kr | – |
+| Høj | [#126 – OS2sofd ILM: mulighed for at oprette tilhørsforhold via ILM på eksisterende bruger](https://github.com/OS2sofd/issues/issues/126) | 66 dage / 2.2 mdr. | Afsluttede løsninger | 4.250kr | – |
+| Mellem | [#21 – SOFD indlæsning fra lønsystem: Mulighed for selv at administrere indlæsningsfiltre](https://github.com/OS2sofd/issues/issues/21) | 258 dage / 8.5 mdr. | Løsninger i test | 12.000kr | – |
+| Mellem | [#19 – SOFD GUI: Bloker oprettelse af manuelle tilhørsforhold af typen "Medarbejder" når man kører med sync fra et lønsystem](https://github.com/OS2sofd/issues/issues/19) | 258 dage / 8.5 mdr. | Løsninger i test | 7.500kr | – |
+| Mellem | [#9 – Person tilhørsforhold - Tilføj markering af primært tilhørsforhold](https://github.com/OS2sofd/issues/issues/9) | 258 dage / 8.5 mdr. | Løsninger i test | 2.500kr | – |
+| Mellem | [#17 – SOFD GUI: Udvidet overblik over tilhørsforhold og typer](https://github.com/OS2sofd/issues/issues/17) | 258 dage / 8.5 mdr. | Løsninger i test | 12.500kr | pso-digital-identity |
+| Mellem | [#11 – Tilføj information om en AD konto er i brug + understøtte LocalExtensions i Mail skabeloner](https://github.com/OS2sofd/issues/issues/11) | 258 dage / 8.5 mdr. | Bestilt hos leverandør | 65.000kr | pso-digital-identity |
+| Mellem | [#13 – SofdCoreADReplicator - Handlinger ved grupper](https://github.com/OS2sofd/issues/issues/13) | 258 dage / 8.5 mdr. | Bestilt hos leverandør | 19.500kr | pso-digital-identity |
+| Mellem | [#27 – Oprettelse af KSP/CICS konti på baggrund af rolletildelinger](https://github.com/OS2sofd/issues/issues/27) | 257 dage / 8.4 mdr. | Bestilt hos leverandør | 8.500kr | dibgraversen |
+| Mellem | [#25 – Brugertjek: Udvidelse af informationer i tilhørforholdstabellen](https://github.com/OS2sofd/issues/issues/25) | 257 dage / 8.4 mdr. | Løsninger i test | 2.500kr | pso-digital-identity |
+| Mellem | [#124 – OS2sofd ILM - Ændring til CMS, mailskabeloner](https://github.com/OS2sofd/issues/issues/124) | 71 dage / 2.3 mdr. | Afsluttede løsninger | 10.750kr | – |
+| Lav | [#91 – Opslag i MitID Erhverv ved for at se om bruger har et aktivt tildelt MitID Erhverv](https://github.com/OS2sofd/issues/issues/91) | 154 dage / 5.1 mdr. | Bestilt hos leverandør | 9.500kr | dibgraversen |
+| Lav | [#90 – At kunde (kommune) selv kan konfigurere i UI, i Brugertjek, hvilke data attributter der skal være synlige ved opslag i brugertjek](https://github.com/OS2sofd/issues/issues/90) | 154 dage / 5.1 mdr. | Bestilt hos leverandør | 7.500kr | dibgraversen |
+| – | [#101 – OS2sofd ILM: Tildeling af leder via Virksomhed](https://github.com/OS2sofd/issues/issues/101) | 113 dage / 3.7 mdr. | Igangværende opgaver | 3.250kr | – |
+| – | [#131 – Omlægge til nye webservices på OPUS Medarbejderservice](https://github.com/OS2sofd/issues/issues/131) | 58 dage / 1.9 mdr. | Bestilt hos leverandør | 40.000kr | dibgraversen |
+| – | [#146 – ILM - Opsætte stop dato som ikke obligatorisk](https://github.com/OS2sofd/issues/issues/146) | 24 dage / 0.8 mdr. | Bestilt hos leverandør | 4.750kr | – |
+| – | [#153 – Ændringsønske OS2sofd, at kunne have en bruger deaktiveret mellem ansættelser der ikke er sammenhængende](https://github.com/OS2sofd/issues/issues/153) | 7 dage / 0.2 mdr. | Bestilt hos leverandør | 32.000kr | pso-digital-identity |
 
 ### Release-efterslæb
 
@@ -438,29 +436,29 @@ Ingen aktive issues har en udløbet planlagt release.
 
 | Prioritet | Issue | Alder | Status | Estimat | Assignee |
 | --- | --- | ---: | --- | ---: | --- |
-| Mellem | [#73 – OS2sofd Kommunikationsmodul - Ønsker til forbedringer](https://github.com/OS2sofd/issues/issues/73) | 167 dage / 5.5 mdr. | Klar til prioritering | 27.500kr | – |
-| Mellem | [#76 – Ny pladsholder og pladsholder funktion til mailskabelonen ”Digital post til medarbejder ved oprettelse af AD konto”](https://github.com/OS2sofd/issues/issues/76) | 163 dage / 5.4 mdr. | Klar til prioritering | 15.500kr | – |
-| Mellem | [#97 – Vedligehold/rettidige opdateringer af Autorisationskoder](https://github.com/OS2sofd/issues/issues/97) | 135 dage / 4.4 mdr. | Klar til prioritering | 6.500kr | – |
-| Mellem | [#121 – Ændringsønske - Udfordring ved flere mobilnumre til samme person](https://github.com/OS2sofd/issues/issues/121) | 76 dage / 2.5 mdr. | Klar til prioritering | 12.500kr | – |
-| Mellem | [#122 – Mulighed for at angive leder på institutioner](https://github.com/OS2sofd/issues/issues/122) | 72 dage / 2.4 mdr. | Klar til prioritering | 10.000kr | – |
-| Mellem | [#144 – OS2vikar: direkte KMD Nexus integration](https://github.com/OS2sofd/issues/issues/144) | 30 dage / 1 mdr. | Klar til prioritering | 19.500kr | – |
-| Mellem | [#155 – OS2vikar - mulighed for at opmærke lokale arbejdstitler med OS2rollekatalog roller](https://github.com/OS2sofd/issues/issues/155) | 1 dage / 0 mdr. | Klar til prioritering | 5.500kr | – |
-| Lav | [#24 – Prefix i AD Event Dispatcher](https://github.com/OS2sofd/issues/issues/24) | 257 dage / 8.4 mdr. | Klar til prioritering | 4.500kr | – |
-| Lav | [#15 – Behov for at kunne vise forskelligt displaynavn på ansatte med flere tilhørsforhold/AD-konti](https://github.com/OS2sofd/issues/issues/15) | 257 dage / 8.4 mdr. | Klar til prioritering | 17.500kr | – |
-| Lav | [#18 – Brugertjek: Uddybelse af Entra licenser](https://github.com/OS2sofd/issues/issues/18) | 257 dage / 8.4 mdr. | Klar til prioritering | 6.000kr | – |
-| Lav | [#26 – Brugertjek: Robot-flag for robotter](https://github.com/OS2sofd/issues/issues/26) | 256 dage / 8.4 mdr. | Klar til prioritering | 3.500kr | – |
-| Lav | [#28 – Brugertjek: Kontrol af lønsystem konto](https://github.com/OS2sofd/issues/issues/28) | 256 dage / 8.4 mdr. | Klar til prioritering | 6.500kr | – |
-| Lav | [#29 – Brugertjek: Mulighed for genveje og dybe links](https://github.com/OS2sofd/issues/issues/29) | 256 dage / 8.4 mdr. | Klar til prioritering | 9.000kr | – |
-| Lav | [#32 – Import af SOFD enheder til OS2Vikar modulet](https://github.com/OS2sofd/issues/issues/32) | 251 dage / 8.2 mdr. | Klar til prioritering | 5.000kr | – |
-| Lav | [#34 – ÆndringsønskeMulighed for at sende sms fra Vikarmodulet](https://github.com/OS2sofd/issues/issues/34) | 251 dage / 8.2 mdr. | Klar til prioritering | 15.500kr | – |
-| Lav | [#64 – Brugertjek : oplysninger om sidste kodeordsskifte og kodeordsløb i OS2faktor fanen](https://github.com/OS2sofd/issues/issues/64) | 175 dage / 5.7 mdr. | Klar til prioritering | 5.000kr | – |
-| Lav | [#78 – Bjælke for oven og i venstre side, skal fryses fast](https://github.com/OS2sofd/issues/issues/78) | 159 dage / 5.2 mdr. | Klar til prioritering | 6.500kr | – |
-| Lav | [#96 – Vis detaljer om hvem der har bestilt/oprettet en konto undrer ordre-detaljer](https://github.com/OS2sofd/issues/issues/96) | 139 dage / 4.6 mdr. | Klar til prioritering | 5.500kr | – |
-| Lav | [#113 – Indlæsning af Mit Erhverv status til OS2Sofd](https://github.com/OS2sofd/issues/issues/113) | 90 dage / 3 mdr. | Klar til prioritering | 9.500kr | – |
-| Lav | [#119 – Forbedret logning/dokumentation af ordredannelser.](https://github.com/OS2sofd/issues/issues/119) | 78 dage / 2.6 mdr. | Klar til prioritering | 6.500kr | – |
-| Lav | [#120 – Advarsel omkring bestilling af Brugerkonti når man anvender bindingsmodellen](https://github.com/OS2sofd/issues/issues/120) | 78 dage / 2.6 mdr. | Klar til prioritering | 6.500kr | – |
-| Lav | [#125 – Brugertjek: Fastfrys søg knappen](https://github.com/OS2sofd/issues/issues/125) | 69 dage / 2.3 mdr. | Klar til prioritering | 2.000kr | – |
-| – | [#105 – OS2sofd ILM: Flytning af ILM-oprettede konsulenter](https://github.com/OS2sofd/issues/issues/105) | 112 dage / 3.7 mdr. | Klar til prioritering | 2.250kr | – |
+| Mellem | [#73 – OS2sofd Kommunikationsmodul - Ønsker til forbedringer](https://github.com/OS2sofd/issues/issues/73) | 168 dage / 5.5 mdr. | Klar til prioritering | 27.500kr | – |
+| Mellem | [#76 – Ny pladsholder og pladsholder funktion til mailskabelonen ”Digital post til medarbejder ved oprettelse af AD konto”](https://github.com/OS2sofd/issues/issues/76) | 164 dage / 5.4 mdr. | Klar til prioritering | 15.500kr | – |
+| Mellem | [#97 – Vedligehold/rettidige opdateringer af Autorisationskoder](https://github.com/OS2sofd/issues/issues/97) | 136 dage / 4.5 mdr. | Klar til prioritering | 6.500kr | – |
+| Mellem | [#121 – Ændringsønske - Udfordring ved flere mobilnumre til samme person](https://github.com/OS2sofd/issues/issues/121) | 77 dage / 2.5 mdr. | Klar til prioritering | 12.500kr | – |
+| Mellem | [#122 – Mulighed for at angive leder på institutioner](https://github.com/OS2sofd/issues/issues/122) | 73 dage / 2.4 mdr. | Klar til prioritering | 10.000kr | – |
+| Mellem | [#144 – OS2vikar: direkte KMD Nexus integration](https://github.com/OS2sofd/issues/issues/144) | 31 dage / 1 mdr. | Klar til prioritering | 19.500kr | – |
+| Mellem | [#155 – OS2vikar - mulighed for at opmærke lokale arbejdstitler med OS2rollekatalog roller](https://github.com/OS2sofd/issues/issues/155) | 2 dage / 0.1 mdr. | Klar til prioritering | 5.500kr | – |
+| Lav | [#24 – Prefix i AD Event Dispatcher](https://github.com/OS2sofd/issues/issues/24) | 258 dage / 8.5 mdr. | Klar til prioritering | 4.500kr | – |
+| Lav | [#15 – Behov for at kunne vise forskelligt displaynavn på ansatte med flere tilhørsforhold/AD-konti](https://github.com/OS2sofd/issues/issues/15) | 258 dage / 8.5 mdr. | Klar til prioritering | 17.500kr | – |
+| Lav | [#18 – Brugertjek: Uddybelse af Entra licenser](https://github.com/OS2sofd/issues/issues/18) | 258 dage / 8.5 mdr. | Klar til prioritering | 6.000kr | – |
+| Lav | [#26 – Brugertjek: Robot-flag for robotter](https://github.com/OS2sofd/issues/issues/26) | 257 dage / 8.4 mdr. | Klar til prioritering | 3.500kr | – |
+| Lav | [#28 – Brugertjek: Kontrol af lønsystem konto](https://github.com/OS2sofd/issues/issues/28) | 257 dage / 8.4 mdr. | Klar til prioritering | 6.500kr | – |
+| Lav | [#29 – Brugertjek: Mulighed for genveje og dybe links](https://github.com/OS2sofd/issues/issues/29) | 257 dage / 8.4 mdr. | Klar til prioritering | 9.000kr | – |
+| Lav | [#32 – Import af SOFD enheder til OS2Vikar modulet](https://github.com/OS2sofd/issues/issues/32) | 252 dage / 8.3 mdr. | Klar til prioritering | 5.000kr | – |
+| Lav | [#34 – ÆndringsønskeMulighed for at sende sms fra Vikarmodulet](https://github.com/OS2sofd/issues/issues/34) | 252 dage / 8.3 mdr. | Klar til prioritering | 15.500kr | – |
+| Lav | [#64 – Brugertjek : oplysninger om sidste kodeordsskifte og kodeordsløb i OS2faktor fanen](https://github.com/OS2sofd/issues/issues/64) | 176 dage / 5.8 mdr. | Klar til prioritering | 5.000kr | – |
+| Lav | [#78 – Bjælke for oven og i venstre side, skal fryses fast](https://github.com/OS2sofd/issues/issues/78) | 160 dage / 5.3 mdr. | Klar til prioritering | 6.500kr | – |
+| Lav | [#96 – Vis detaljer om hvem der har bestilt/oprettet en konto undrer ordre-detaljer](https://github.com/OS2sofd/issues/issues/96) | 140 dage / 4.6 mdr. | Klar til prioritering | 5.500kr | – |
+| Lav | [#113 – Indlæsning af Mit Erhverv status til OS2Sofd](https://github.com/OS2sofd/issues/issues/113) | 91 dage / 3 mdr. | Klar til prioritering | 9.500kr | – |
+| Lav | [#119 – Forbedret logning/dokumentation af ordredannelser.](https://github.com/OS2sofd/issues/issues/119) | 79 dage / 2.6 mdr. | Klar til prioritering | 6.500kr | – |
+| Lav | [#120 – Advarsel omkring bestilling af Brugerkonti når man anvender bindingsmodellen](https://github.com/OS2sofd/issues/issues/120) | 79 dage / 2.6 mdr. | Klar til prioritering | 6.500kr | – |
+| Lav | [#125 – Brugertjek: Fastfrys søg knappen](https://github.com/OS2sofd/issues/issues/125) | 70 dage / 2.3 mdr. | Klar til prioritering | 2.000kr | – |
+| – | [#105 – OS2sofd ILM: Flytning af ILM-oprettede konsulenter](https://github.com/OS2sofd/issues/issues/105) | 113 dage / 3.7 mdr. | Klar til prioritering | 2.250kr | – |
 
 </details>
 
@@ -471,9 +469,9 @@ Ingen aktive issues har en udløbet planlagt release.
 
 | Status | Antal |
 | --- | ---: |
-| Nye ændringsønsker | 1 |
+| Nye ændringsønsker | 0 |
 | Screening | 15 |
-| Afventer løsningsbeskrivelse | 35 |
+| Afventer løsningsbeskrivelse | 37 |
 | Klar til prioritering | 23 |
 | Bestilt hos leverandør | 13 |
 | Igangværende opgaver | 2 |
@@ -482,17 +480,6 @@ Ingen aktive issues har en udløbet planlagt release.
 | Afsluttede løsninger | 34 |
 | Won't fix | 16 |
 
-### Nye ændringsønsker
-
-<details>
-<summary>Vis 1 issue(s)</summary>
-
-| Prioritet | Issue | Alder | Kommune | Labels | Senest opdateret |
-| --- | --- | ---: | --- | --- | ---: |
-| – | [#156 – Brugertjek: Adgang til OS2Skoledata](https://github.com/OS2sofd/issues/issues/156) | 1 dage / 0 mdr. | – | ændringsønske | 1 dage siden |
-
-</details>
-
 ### Screening
 
 <details>
@@ -500,66 +487,68 @@ Ingen aktive issues har en udløbet planlagt release.
 
 | Prioritet | Issue | Alder | Kommune | Labels | Senest opdateret |
 | --- | --- | ---: | --- | --- | ---: |
-| Mellem | [#10 – Udvid SOFDCoreADWritebackAgent til at understøtte forsk. OU'er](https://github.com/OS2sofd/issues/issues/10) | 257 dage / 8.4 mdr. | Favrskov | middleware, brugere og konti | 90 dage siden |
-| Mellem | [#22 – Brug af AD konto ved opsætning af 'manuelt valgt' leder på enhed](https://github.com/OS2sofd/issues/issues/22) | 257 dage / 8.4 mdr. | Favrskov | ui, brugere og konti | 72 dage siden |
-| Mellem | [#23 – Samlet overblik over diverse opmærkninger/fravalg af enheder](https://github.com/OS2sofd/issues/issues/23) | 257 dage / 8.4 mdr. | Favrskov | rapporter, ui, brugere og konti | 68 dage siden |
-| Mellem | [#54 – Udvidet stillingskatalog og kodebaseret regelgrundlag i SOFD (og OS2Rollekatalog)](https://github.com/OS2sofd/issues/issues/54) | 203 dage / 6.7 mdr. | Hjørring | idm, datamodel og tilhørsforhold | 79 dage siden |
-| Mellem | [#95 – Mulighed for at deaktivere en konto med udskudt dato](https://github.com/OS2sofd/issues/issues/95) | 146 dage / 4.8 mdr. | Tønder | idm, brugere og konti | 61 dage siden |
-| Mellem | [#104 – OS2ILM: Placering af medarbejdere i OU](https://github.com/OS2sofd/issues/issues/104) | 112 dage / 3.7 mdr. | Norddjurs | idm, ilm | 68 dage siden |
-| Mellem | [#102 – OS2ILM: Mere specifik log](https://github.com/OS2sofd/issues/issues/102) | 112 dage / 3.7 mdr. | Norddjurs | log-data, ilm | 71 dage siden |
-| Lav | [#30 – OS2sofd - ILM: Vedligeholdelse af Fortrolighedsaftale](https://github.com/OS2sofd/issues/issues/30) | 256 dage / 8.4 mdr. | Bornholm | idm, ilm | 44 dage siden |
-| Lav | [#37 – Tilknytning af stillinger til enheder i Vikar modulet](https://github.com/OS2sofd/issues/issues/37) | 250 dage / 8.2 mdr. | Tårnby | vikar, ui | 57 dage siden |
-| Lav | [#72 – Ekstra data på skoleelever](https://github.com/OS2sofd/issues/issues/72) | 175 dage / 5.7 mdr. | Kalundborg | stamdata, middleware | 74 dage siden |
-| Lav | [#103 – OS2ILM: Visning af firma og navn](https://github.com/OS2sofd/issues/issues/103) | 112 dage / 3.7 mdr. | Norddjurs | ui, ilm | 71 dage siden |
-| – | [#16 – Navne- og adressebeskyttelse:](https://github.com/OS2sofd/issues/issues/16) | 257 dage / 8.4 mdr. | Odsherred | stamdata, ui | 56 dage siden |
-| – | [#68 – API-udvidelse til undtagelse/pausemarkering](https://github.com/OS2sofd/issues/issues/68) | 175 dage / 5.7 mdr. | Kalundborg | idm, api | 71 dage siden |
-| – | [#74 – funktionelle forbedringer](https://github.com/OS2sofd/issues/issues/74) | 167 dage / 5.5 mdr. | Tønder | idm, middleware | 90 dage siden |
-| – | [#148 – Automatisk fjern tilknytning mellem konto og tilhørsforhold når tilhørsforhold stopper](https://github.com/OS2sofd/issues/issues/148) | 21 dage / 0.7 mdr. | Ishøj | brugere og konti, datamodel og tilhørsforhold | 1 dage siden |
+| Mellem | [#10 – Udvid SOFDCoreADWritebackAgent til at understøtte forsk. OU'er](https://github.com/OS2sofd/issues/issues/10) | 258 dage / 8.5 mdr. | Favrskov | middleware, brugere og konti | 91 dage siden |
+| Mellem | [#22 – Brug af AD konto ved opsætning af 'manuelt valgt' leder på enhed](https://github.com/OS2sofd/issues/issues/22) | 258 dage / 8.5 mdr. | Favrskov | ui, brugere og konti | 73 dage siden |
+| Mellem | [#23 – Samlet overblik over diverse opmærkninger/fravalg af enheder](https://github.com/OS2sofd/issues/issues/23) | 258 dage / 8.5 mdr. | Favrskov | rapporter, ui, brugere og konti | 69 dage siden |
+| Mellem | [#54 – Udvidet stillingskatalog og kodebaseret regelgrundlag i SOFD (og OS2Rollekatalog)](https://github.com/OS2sofd/issues/issues/54) | 204 dage / 6.7 mdr. | Hjørring | idm, datamodel og tilhørsforhold | 80 dage siden |
+| Mellem | [#95 – Mulighed for at deaktivere en konto med udskudt dato](https://github.com/OS2sofd/issues/issues/95) | 147 dage / 4.8 mdr. | Tønder | idm, brugere og konti | 62 dage siden |
+| Mellem | [#104 – OS2ILM: Placering af medarbejdere i OU](https://github.com/OS2sofd/issues/issues/104) | 113 dage / 3.7 mdr. | Norddjurs | idm, ilm | 69 dage siden |
+| Mellem | [#102 – OS2ILM: Mere specifik log](https://github.com/OS2sofd/issues/issues/102) | 113 dage / 3.7 mdr. | Norddjurs | log-data, ilm | 72 dage siden |
+| Lav | [#30 – OS2sofd - ILM: Vedligeholdelse af Fortrolighedsaftale](https://github.com/OS2sofd/issues/issues/30) | 257 dage / 8.4 mdr. | Bornholm | idm, ilm | 45 dage siden |
+| Lav | [#37 – Tilknytning af stillinger til enheder i Vikar modulet](https://github.com/OS2sofd/issues/issues/37) | 251 dage / 8.2 mdr. | Tårnby | vikar, ui | 58 dage siden |
+| Lav | [#72 – Ekstra data på skoleelever](https://github.com/OS2sofd/issues/issues/72) | 176 dage / 5.8 mdr. | Kalundborg | stamdata, middleware | 75 dage siden |
+| Lav | [#103 – OS2ILM: Visning af firma og navn](https://github.com/OS2sofd/issues/issues/103) | 113 dage / 3.7 mdr. | Norddjurs | ui, ilm | 72 dage siden |
+| – | [#16 – Navne- og adressebeskyttelse:](https://github.com/OS2sofd/issues/issues/16) | 258 dage / 8.5 mdr. | Odsherred | stamdata, ui | 57 dage siden |
+| – | [#68 – API-udvidelse til undtagelse/pausemarkering](https://github.com/OS2sofd/issues/issues/68) | 176 dage / 5.8 mdr. | Kalundborg | idm, api | 72 dage siden |
+| – | [#74 – funktionelle forbedringer](https://github.com/OS2sofd/issues/issues/74) | 168 dage / 5.5 mdr. | Tønder | idm, middleware | 91 dage siden |
+| – | [#148 – Automatisk fjern tilknytning mellem konto og tilhørsforhold når tilhørsforhold stopper](https://github.com/OS2sofd/issues/issues/148) | 22 dage / 0.7 mdr. | Ishøj | brugere og konti, datamodel og tilhørsforhold | 2 dage siden |
 
 </details>
 
 ### Afventer løsningsbeskrivelse
 
 <details>
-<summary>Vis 35 issue(s)</summary>
+<summary>Vis 37 issue(s)</summary>
 
 | Prioritet | Issue | Alder | Labels | Kommune | Assignee | Senest opdateret |
 | --- | --- | ---: | --- | --- | --- | ---: |
-| Høj | [#134 – Person fra WS17 skal have auto-oprettet et tilhørsforhold i SOFD](https://github.com/OS2sofd/issues/issues/134) | 48 dage / 1.6 mdr. | middleware, datamodel og tilhørsforhold | Glostrup | – | 1 dage siden |
-| Høj | [#152 – Begrænsning af CPR-opslag pr. bruger i OS2sofd og OS2vikar](https://github.com/OS2sofd/issues/issues/152) | 13 dage / 0.4 mdr. | stamdata, vikar | Ikke kommune | – | 1 dage siden |
-| Mellem | [#35 – Forslag til rettelser i OS2SOFD Ledermodul](https://github.com/OS2sofd/issues/issues/35) | 251 dage / 8.2 mdr. | idm, lederside | Sønderborg | – | 90 dage siden |
-| Mellem | [#55 – Lederside - Forbedring af GUI for Pausemarkering ift. endusers](https://github.com/OS2sofd/issues/issues/55) | 203 dage / 6.7 mdr. | ui, lederside | Favrskov | – | 90 dage siden |
-| Mellem | [#98 – OS2sofd Telefoni-modul - Ønsker til forbedringer](https://github.com/OS2sofd/issues/issues/98) | 134 dage / 4.4 mdr. | ui, funktionelle forbedringer | Favrskov | – | 90 dage siden |
-| Mellem | [#130 – Krav til kode for lokale SOFD brugerkonti](https://github.com/OS2sofd/issues/issues/130) | 62 dage / 2 mdr. | brugere og konti | Favrskov | – | 54 dage siden |
-| Mellem | [#135 – DTR-ID oprettes i SOFD og synkroniseres med FK-Org](https://github.com/OS2sofd/issues/issues/135) | 48 dage / 1.6 mdr. | stamdata, middleware | Glostrup | – | 1 dage siden |
-| Mellem | [#136 – OS2sofd ILM - Implementering af flere systemroller](https://github.com/OS2sofd/issues/issues/136) | 44 dage / 1.4 mdr. | ilm, brugere og konti | Bornholm | – | 1 dage siden |
-| Mellem | [#138 – Automatisk sætte "nedarv ikke rettigheder" på ansættelser af typen 99](https://github.com/OS2sofd/issues/issues/138) | 40 dage / 1.3 mdr. | idm, datamodel og tilhørsforhold | Lejre | – | 1 dage siden |
-| Mellem | [#140 – Udvidelse af integrationen mellem OS2sofd og OS2faktor](https://github.com/OS2sofd/issues/issues/140) | 37 dage / 1.2 mdr. | stamdata, middleware | Egedal | – | 1 dage siden |
-| Mellem | [#139 – SofdCoreADReplicator - Group Scope](https://github.com/OS2sofd/issues/issues/139) | 37 dage / 1.2 mdr. | middleware, AD | Favrskov | – | 1 dage siden |
-| Mellem | [#141 – OS2sofd ILM - Begrænsning af tilmelding til virksomhed på mail-domæne, samt løbende bekræftelse af adgang til mail](https://github.com/OS2sofd/issues/issues/141) | 36 dage / 1.2 mdr. | ilm, brugere og konti | Bornholm | – | 1 dage siden |
-| Mellem | [#142 – OS2Sofd ændringsønske til SD integration / enheds-visning](https://github.com/OS2sofd/issues/issues/142) | 35 dage / 1.1 mdr. | middleware, datamodel og tilhørsforhold | Høje-Taastrup | – | 1 dage siden |
-| Mellem | [#143 – Ændringsønske advis og rapport når OS2sofd synk til FK Org fejler](https://github.com/OS2sofd/issues/issues/143) | 34 dage / 1.1 mdr. | mailskabelon/advis, middleware | Langeland | – | 1 dage siden |
-| Mellem | [#149 – SofdCoreADReplicator - Gruppe til nye brugere uden aktivt tilhørsforhold](https://github.com/OS2sofd/issues/issues/149) | 19 dage / 0.6 mdr. | middleware, AD | Favrskov | – | 1 dage siden |
-| Lav | [#48 – Stoppet medarbejder slettes i Lederportalen/Tillidserhverv](https://github.com/OS2sofd/issues/issues/48) | 233 dage / 7.7 mdr. | lederside, brugere og konti | Odsherred | – | 90 dage siden |
-| Lav | [#52 – Automatisk dannede flow-diagrammer til OS2sofd](https://github.com/OS2sofd/issues/issues/52) | 211 dage / 6.9 mdr. | dokumentation, log-data | Ikke kommune | – | 90 dage siden |
-| Lav | [#60 – SMS/Kodeordspåmindelse: understøttelse af flere kodeordspolitikker](https://github.com/OS2sofd/issues/issues/60) | 190 dage / 6.2 mdr. | mailskabelon/advis, middleware | Bornholm | – | 90 dage siden |
-| Lav | [#66 – Mulighed for at redigere allerede oprettet arbejdssted](https://github.com/OS2sofd/issues/issues/66) | 175 dage / 5.7 mdr. | ui, funktionelle forbedringer | Kalundborg | – | 90 dage siden |
-| Lav | [#67 – Kommunikationsmodul - Udviklingsønsker til email og log](https://github.com/OS2sofd/issues/issues/67) | 175 dage / 5.7 mdr. | log-data, mailskabelon/advis | Kalundborg | – | 90 dage siden |
-| Lav | [#71 – Videreudvikling af SMS modul](https://github.com/OS2sofd/issues/issues/71) | 175 dage / 5.7 mdr. | mailskabelon/advis, middleware | Kalundborg | – | 90 dage siden |
-| Lav | [#70 – Mulighed for at redigere og flytte kolonner i oversigtsbillederne](https://github.com/OS2sofd/issues/issues/70) | 175 dage / 5.7 mdr. | ui | Kalundborg | – | 90 dage siden |
-| Lav | [#69 – Mulighed for at fravælge advis ved kontooprettelse](https://github.com/OS2sofd/issues/issues/69) | 175 dage / 5.7 mdr. | idm, mailskabelon/advis | Kalundborg | – | 90 dage siden |
-| Lav | [#75 – Kommunikationsmodul i OS2sofd SMS/Email](https://github.com/OS2sofd/issues/issues/75) | 167 dage / 5.5 mdr. | stamdata, mailskabelon/advis | Tønder | – | 90 dage siden |
-| Lav | [#99 – Understøtte ny Skole/SFO opmærkning til KOMBIT](https://github.com/OS2sofd/issues/issues/99) | 126 dage / 4.1 mdr. | stamdata, middleware | Ikke kommune | – | 90 dage siden |
-| Lav | [#111 – UI forbedringer til stillingskatalog](https://github.com/OS2sofd/issues/issues/111) | 107 dage / 3.5 mdr. | ui, funktionelle forbedringer | Allerød | – | 90 dage siden |
-| Lav | [#127 – Overførsel af autorisationskode til FK Organisation](https://github.com/OS2sofd/issues/issues/127) | 65 dage / 2.1 mdr. | stamdata, middleware | Vallensbæk | – | 54 dage siden |
-| Lav | [#128 – Mulighed for at komponere egen tekst som kan vises ved henholdsvis oprettelse af ny bruger og ny enhed i SOFD](https://github.com/OS2sofd/issues/issues/128) | 63 dage / 2.1 mdr. | ui | Sønderborg | – | 54 dage siden |
-| Lav | [#129 – Muligt at ændre arbejdssted](https://github.com/OS2sofd/issues/issues/129) | 62 dage / 2 mdr. | ui, datamodel og tilhørsforhold | Odsherred | – | 54 dage siden |
-| Lav | [#133 – OS2sofd ILM - Understøttelse af OU som basis for indlæsning af AD-grupper](https://github.com/OS2sofd/issues/issues/133) | 49 dage / 1.6 mdr. | ilm, AD | Bornholm | – | 1 dage siden |
-| Lav | [#137 – OS2sofd ILM - Stamdata på konsulenter i OS2sofd / AD](https://github.com/OS2sofd/issues/issues/137) | 42 dage / 1.4 mdr. | stamdata, ilm | Bornholm | – | 1 dage siden |
-| Lav | [#145 – Tidsbegrænsning på stedfortrædere + mailskabelon](https://github.com/OS2sofd/issues/issues/145) | 27 dage / 0.9 mdr. | mailskabelon/advis, lederside | Fredericia | – | 1 dage siden |
-| Lav | [#147 – OS2Sofd API til PauseMarkering](https://github.com/OS2sofd/issues/issues/147) | 23 dage / 0.8 mdr. | idm, api | Næstved | – | 1 dage siden |
-| Lav | [#151 – Pause-markeirng - Gør redigering muligt + Tilføj detaljer til rapport](https://github.com/OS2sofd/issues/issues/151) | 14 dage / 0.5 mdr. | rapporter, ui | Favrskov | – | 1 dage siden |
-| Lav | [#154 – Ændringsønske](https://github.com/OS2sofd/issues/issues/154) | 1 dage / 0 mdr. | rapporter, AD | Tårnby | – | 1 dage siden |
+| Høj | [#134 – Person fra WS17 skal have auto-oprettet et tilhørsforhold i SOFD](https://github.com/OS2sofd/issues/issues/134) | 49 dage / 1.6 mdr. | middleware, datamodel og tilhørsforhold | Glostrup | – | 2 dage siden |
+| Høj | [#152 – Begrænsning af CPR-opslag pr. bruger i OS2sofd og OS2vikar](https://github.com/OS2sofd/issues/issues/152) | 14 dage / 0.5 mdr. | stamdata, vikar | Ikke kommune | – | 2 dage siden |
+| Mellem | [#35 – Forslag til rettelser i OS2SOFD Ledermodul](https://github.com/OS2sofd/issues/issues/35) | 252 dage / 8.3 mdr. | idm, lederside | Sønderborg | – | 91 dage siden |
+| Mellem | [#55 – Lederside - Forbedring af GUI for Pausemarkering ift. endusers](https://github.com/OS2sofd/issues/issues/55) | 204 dage / 6.7 mdr. | ui, lederside | Favrskov | – | 91 dage siden |
+| Mellem | [#98 – OS2sofd Telefoni-modul - Ønsker til forbedringer](https://github.com/OS2sofd/issues/issues/98) | 135 dage / 4.4 mdr. | ui, funktionelle forbedringer | Favrskov | – | 91 dage siden |
+| Mellem | [#130 – Krav til kode for lokale SOFD brugerkonti](https://github.com/OS2sofd/issues/issues/130) | 63 dage / 2.1 mdr. | brugere og konti | Favrskov | – | 55 dage siden |
+| Mellem | [#135 – DTR-ID oprettes i SOFD og synkroniseres med FK-Org](https://github.com/OS2sofd/issues/issues/135) | 49 dage / 1.6 mdr. | stamdata, middleware | Glostrup | – | 2 dage siden |
+| Mellem | [#136 – OS2sofd ILM - Implementering af flere systemroller](https://github.com/OS2sofd/issues/issues/136) | 45 dage / 1.5 mdr. | ilm, brugere og konti | Bornholm | – | 2 dage siden |
+| Mellem | [#138 – Automatisk sætte "nedarv ikke rettigheder" på ansættelser af typen 99](https://github.com/OS2sofd/issues/issues/138) | 42 dage / 1.4 mdr. | idm, datamodel og tilhørsforhold | Lejre | – | 2 dage siden |
+| Mellem | [#140 – Udvidelse af integrationen mellem OS2sofd og OS2faktor](https://github.com/OS2sofd/issues/issues/140) | 38 dage / 1.2 mdr. | stamdata, middleware | Egedal | – | 2 dage siden |
+| Mellem | [#139 – SofdCoreADReplicator - Group Scope](https://github.com/OS2sofd/issues/issues/139) | 38 dage / 1.2 mdr. | middleware, AD | Favrskov | – | 2 dage siden |
+| Mellem | [#141 – OS2sofd ILM - Begrænsning af tilmelding til virksomhed på mail-domæne, samt løbende bekræftelse af adgang til mail](https://github.com/OS2sofd/issues/issues/141) | 37 dage / 1.2 mdr. | ilm, brugere og konti | Bornholm | – | 2 dage siden |
+| Mellem | [#142 – OS2Sofd ændringsønske til SD integration / enheds-visning](https://github.com/OS2sofd/issues/issues/142) | 36 dage / 1.2 mdr. | middleware, datamodel og tilhørsforhold | Høje-Taastrup | – | 2 dage siden |
+| Mellem | [#143 – Ændringsønske advis og rapport når OS2sofd synk til FK Org fejler](https://github.com/OS2sofd/issues/issues/143) | 35 dage / 1.1 mdr. | mailskabelon/advis, middleware | Langeland | – | 2 dage siden |
+| Mellem | [#149 – SofdCoreADReplicator - Gruppe til nye brugere uden aktivt tilhørsforhold](https://github.com/OS2sofd/issues/issues/149) | 20 dage / 0.7 mdr. | middleware, AD | Favrskov | – | 2 dage siden |
+| Mellem | [#158 – Medarbejdernummer skal synkroniseres til FKO](https://github.com/OS2sofd/issues/issues/158) | 0 dage / 0 mdr. | stamdata, middleware | Skanderborg | – | 0 dage siden |
+| Lav | [#48 – Stoppet medarbejder slettes i Lederportalen/Tillidserhverv](https://github.com/OS2sofd/issues/issues/48) | 234 dage / 7.7 mdr. | lederside, brugere og konti | Odsherred | – | 91 dage siden |
+| Lav | [#52 – Automatisk dannede flow-diagrammer til OS2sofd](https://github.com/OS2sofd/issues/issues/52) | 212 dage / 7 mdr. | dokumentation, log-data | Ikke kommune | – | 91 dage siden |
+| Lav | [#60 – SMS/Kodeordspåmindelse: understøttelse af flere kodeordspolitikker](https://github.com/OS2sofd/issues/issues/60) | 191 dage / 6.3 mdr. | mailskabelon/advis, middleware | Bornholm | – | 91 dage siden |
+| Lav | [#67 – Kommunikationsmodul - Udviklingsønsker til email og log](https://github.com/OS2sofd/issues/issues/67) | 176 dage / 5.8 mdr. | log-data, mailskabelon/advis | Kalundborg | – | 91 dage siden |
+| Lav | [#71 – Videreudvikling af SMS modul](https://github.com/OS2sofd/issues/issues/71) | 176 dage / 5.8 mdr. | mailskabelon/advis, middleware | Kalundborg | – | 91 dage siden |
+| Lav | [#70 – Mulighed for at redigere og flytte kolonner i oversigtsbillederne](https://github.com/OS2sofd/issues/issues/70) | 176 dage / 5.8 mdr. | ui | Kalundborg | – | 91 dage siden |
+| Lav | [#69 – Mulighed for at fravælge advis ved kontooprettelse](https://github.com/OS2sofd/issues/issues/69) | 176 dage / 5.8 mdr. | idm, mailskabelon/advis | Kalundborg | – | 91 dage siden |
+| Lav | [#66 – Mulighed for at redigere allerede oprettet arbejdssted](https://github.com/OS2sofd/issues/issues/66) | 176 dage / 5.8 mdr. | ui, funktionelle forbedringer | Kalundborg | – | 91 dage siden |
+| Lav | [#75 – Kommunikationsmodul i OS2sofd SMS/Email](https://github.com/OS2sofd/issues/issues/75) | 168 dage / 5.5 mdr. | stamdata, mailskabelon/advis | Tønder | – | 91 dage siden |
+| Lav | [#99 – Understøtte ny Skole/SFO opmærkning til KOMBIT](https://github.com/OS2sofd/issues/issues/99) | 127 dage / 4.2 mdr. | stamdata, middleware | Ikke kommune | – | 91 dage siden |
+| Lav | [#111 – UI forbedringer til stillingskatalog](https://github.com/OS2sofd/issues/issues/111) | 108 dage / 3.5 mdr. | ui, funktionelle forbedringer | Allerød | – | 91 dage siden |
+| Lav | [#127 – Overførsel af autorisationskode til FK Organisation](https://github.com/OS2sofd/issues/issues/127) | 66 dage / 2.2 mdr. | stamdata, middleware | Vallensbæk | – | 55 dage siden |
+| Lav | [#128 – Mulighed for at komponere egen tekst som kan vises ved henholdsvis oprettelse af ny bruger og ny enhed i SOFD](https://github.com/OS2sofd/issues/issues/128) | 64 dage / 2.1 mdr. | ui | Sønderborg | – | 55 dage siden |
+| Lav | [#129 – Muligt at ændre arbejdssted](https://github.com/OS2sofd/issues/issues/129) | 63 dage / 2.1 mdr. | ui, datamodel og tilhørsforhold | Odsherred | – | 55 dage siden |
+| Lav | [#133 – OS2sofd ILM - Understøttelse af OU som basis for indlæsning af AD-grupper](https://github.com/OS2sofd/issues/issues/133) | 50 dage / 1.6 mdr. | ilm, AD | Bornholm | – | 2 dage siden |
+| Lav | [#137 – OS2sofd ILM - Stamdata på konsulenter i OS2sofd / AD](https://github.com/OS2sofd/issues/issues/137) | 43 dage / 1.4 mdr. | stamdata, ilm | Bornholm | – | 2 dage siden |
+| Lav | [#145 – Tidsbegrænsning på stedfortrædere + mailskabelon](https://github.com/OS2sofd/issues/issues/145) | 28 dage / 0.9 mdr. | mailskabelon/advis, lederside | Fredericia | – | 2 dage siden |
+| Lav | [#147 – OS2Sofd API til PauseMarkering](https://github.com/OS2sofd/issues/issues/147) | 24 dage / 0.8 mdr. | idm, api | Næstved | – | 2 dage siden |
+| Lav | [#151 – Pause-markeirng - Gør redigering muligt + Tilføj detaljer til rapport](https://github.com/OS2sofd/issues/issues/151) | 15 dage / 0.5 mdr. | rapporter, ui | Favrskov | – | 2 dage siden |
+| Lav | [#156 – Brugertjek: Adgang til OS2Skoledata](https://github.com/OS2sofd/issues/issues/156) | 2 dage / 0.1 mdr. | brugertjek, middleware | Kalundborg | – | 0 dage siden |
+| Lav | [#154 – Ændringsønske](https://github.com/OS2sofd/issues/issues/154) | 2 dage / 0.1 mdr. | rapporter, AD | Tårnby | – | 2 dage siden |
 
 </details>
 
@@ -567,29 +556,29 @@ Ingen aktive issues har en udløbet planlagt release.
 
 | Prioritet | Issue | Alder | Estimat | Størrelse | Release | Kommune |
 | --- | --- | ---: | ---: | --- | --- | --- |
-| Mellem | [#73 – OS2sofd Kommunikationsmodul - Ønsker til forbedringer](https://github.com/OS2sofd/issues/issues/73) | 167 dage / 5.5 mdr. | 27.500kr | – | – | Favrskov |
-| Mellem | [#76 – Ny pladsholder og pladsholder funktion til mailskabelonen ”Digital post til medarbejder ved oprettelse af AD konto”](https://github.com/OS2sofd/issues/issues/76) | 163 dage / 5.4 mdr. | 15.500kr | – | – | Vallensbæk |
-| Mellem | [#97 – Vedligehold/rettidige opdateringer af Autorisationskoder](https://github.com/OS2sofd/issues/issues/97) | 135 dage / 4.4 mdr. | 6.500kr | – | – | Bornholm |
-| Mellem | [#121 – Ændringsønske - Udfordring ved flere mobilnumre til samme person](https://github.com/OS2sofd/issues/issues/121) | 76 dage / 2.5 mdr. | 12.500kr | – | – | Esbjerg |
-| Mellem | [#122 – Mulighed for at angive leder på institutioner](https://github.com/OS2sofd/issues/issues/122) | 72 dage / 2.4 mdr. | 10.000kr | – | – | Hjørring |
-| Mellem | [#144 – OS2vikar: direkte KMD Nexus integration](https://github.com/OS2sofd/issues/issues/144) | 30 dage / 1 mdr. | 19.500kr | – | – | Norddjurs |
-| Mellem | [#155 – OS2vikar - mulighed for at opmærke lokale arbejdstitler med OS2rollekatalog roller](https://github.com/OS2sofd/issues/issues/155) | 1 dage / 0 mdr. | 5.500kr | – | – | Egedal |
-| Lav | [#24 – Prefix i AD Event Dispatcher](https://github.com/OS2sofd/issues/issues/24) | 257 dage / 8.4 mdr. | 4.500kr | – | – | Bornholm |
-| Lav | [#15 – Behov for at kunne vise forskelligt displaynavn på ansatte med flere tilhørsforhold/AD-konti](https://github.com/OS2sofd/issues/issues/15) | 257 dage / 8.4 mdr. | 17.500kr | – | – | Sønderborg |
-| Lav | [#18 – Brugertjek: Uddybelse af Entra licenser](https://github.com/OS2sofd/issues/issues/18) | 257 dage / 8.4 mdr. | 6.000kr | – | – | Bornholm |
-| Lav | [#26 – Brugertjek: Robot-flag for robotter](https://github.com/OS2sofd/issues/issues/26) | 256 dage / 8.4 mdr. | 3.500kr | – | – | Bornholm |
-| Lav | [#28 – Brugertjek: Kontrol af lønsystem konto](https://github.com/OS2sofd/issues/issues/28) | 256 dage / 8.4 mdr. | 6.500kr | – | – | Bornholm |
-| Lav | [#29 – Brugertjek: Mulighed for genveje og dybe links](https://github.com/OS2sofd/issues/issues/29) | 256 dage / 8.4 mdr. | 9.000kr | – | – | Bornholm |
-| Lav | [#32 – Import af SOFD enheder til OS2Vikar modulet](https://github.com/OS2sofd/issues/issues/32) | 251 dage / 8.2 mdr. | 5.000kr | – | – | Hjørring |
-| Lav | [#34 – ÆndringsønskeMulighed for at sende sms fra Vikarmodulet](https://github.com/OS2sofd/issues/issues/34) | 251 dage / 8.2 mdr. | 15.500kr | – | – | Køge |
-| Lav | [#64 – Brugertjek : oplysninger om sidste kodeordsskifte og kodeordsløb i OS2faktor fanen](https://github.com/OS2sofd/issues/issues/64) | 175 dage / 5.7 mdr. | 5.000kr | – | – | Kalundborg |
-| Lav | [#78 – Bjælke for oven og i venstre side, skal fryses fast](https://github.com/OS2sofd/issues/issues/78) | 159 dage / 5.2 mdr. | 6.500kr | – | – | Tønder |
-| Lav | [#96 – Vis detaljer om hvem der har bestilt/oprettet en konto undrer ordre-detaljer](https://github.com/OS2sofd/issues/issues/96) | 139 dage / 4.6 mdr. | 5.500kr | – | – | Allerød |
-| Lav | [#113 – Indlæsning af Mit Erhverv status til OS2Sofd](https://github.com/OS2sofd/issues/issues/113) | 90 dage / 3 mdr. | 9.500kr | – | – | Kalundborg |
-| Lav | [#119 – Forbedret logning/dokumentation af ordredannelser.](https://github.com/OS2sofd/issues/issues/119) | 78 dage / 2.6 mdr. | 6.500kr | – | – | Bornholm |
-| Lav | [#120 – Advarsel omkring bestilling af Brugerkonti når man anvender bindingsmodellen](https://github.com/OS2sofd/issues/issues/120) | 78 dage / 2.6 mdr. | 6.500kr | – | – | Bornholm |
-| Lav | [#125 – Brugertjek: Fastfrys søg knappen](https://github.com/OS2sofd/issues/issues/125) | 69 dage / 2.3 mdr. | 2.000kr | – | – | Syddjurs |
-| – | [#105 – OS2sofd ILM: Flytning af ILM-oprettede konsulenter](https://github.com/OS2sofd/issues/issues/105) | 112 dage / 3.7 mdr. | 2.250kr | – | – | Norddjurs |
+| Mellem | [#73 – OS2sofd Kommunikationsmodul - Ønsker til forbedringer](https://github.com/OS2sofd/issues/issues/73) | 168 dage / 5.5 mdr. | 27.500kr | – | – | Favrskov |
+| Mellem | [#76 – Ny pladsholder og pladsholder funktion til mailskabelonen ”Digital post til medarbejder ved oprettelse af AD konto”](https://github.com/OS2sofd/issues/issues/76) | 164 dage / 5.4 mdr. | 15.500kr | – | – | Vallensbæk |
+| Mellem | [#97 – Vedligehold/rettidige opdateringer af Autorisationskoder](https://github.com/OS2sofd/issues/issues/97) | 136 dage / 4.5 mdr. | 6.500kr | – | – | Bornholm |
+| Mellem | [#121 – Ændringsønske - Udfordring ved flere mobilnumre til samme person](https://github.com/OS2sofd/issues/issues/121) | 77 dage / 2.5 mdr. | 12.500kr | – | – | Esbjerg |
+| Mellem | [#122 – Mulighed for at angive leder på institutioner](https://github.com/OS2sofd/issues/issues/122) | 73 dage / 2.4 mdr. | 10.000kr | – | – | Hjørring |
+| Mellem | [#144 – OS2vikar: direkte KMD Nexus integration](https://github.com/OS2sofd/issues/issues/144) | 31 dage / 1 mdr. | 19.500kr | – | – | Norddjurs |
+| Mellem | [#155 – OS2vikar - mulighed for at opmærke lokale arbejdstitler med OS2rollekatalog roller](https://github.com/OS2sofd/issues/issues/155) | 2 dage / 0.1 mdr. | 5.500kr | – | – | Egedal |
+| Lav | [#24 – Prefix i AD Event Dispatcher](https://github.com/OS2sofd/issues/issues/24) | 258 dage / 8.5 mdr. | 4.500kr | – | – | Bornholm |
+| Lav | [#15 – Behov for at kunne vise forskelligt displaynavn på ansatte med flere tilhørsforhold/AD-konti](https://github.com/OS2sofd/issues/issues/15) | 258 dage / 8.5 mdr. | 17.500kr | – | – | Sønderborg |
+| Lav | [#18 – Brugertjek: Uddybelse af Entra licenser](https://github.com/OS2sofd/issues/issues/18) | 258 dage / 8.5 mdr. | 6.000kr | – | – | Bornholm |
+| Lav | [#26 – Brugertjek: Robot-flag for robotter](https://github.com/OS2sofd/issues/issues/26) | 257 dage / 8.4 mdr. | 3.500kr | – | – | Bornholm |
+| Lav | [#28 – Brugertjek: Kontrol af lønsystem konto](https://github.com/OS2sofd/issues/issues/28) | 257 dage / 8.4 mdr. | 6.500kr | – | – | Bornholm |
+| Lav | [#29 – Brugertjek: Mulighed for genveje og dybe links](https://github.com/OS2sofd/issues/issues/29) | 257 dage / 8.4 mdr. | 9.000kr | – | – | Bornholm |
+| Lav | [#32 – Import af SOFD enheder til OS2Vikar modulet](https://github.com/OS2sofd/issues/issues/32) | 252 dage / 8.3 mdr. | 5.000kr | – | – | Hjørring |
+| Lav | [#34 – ÆndringsønskeMulighed for at sende sms fra Vikarmodulet](https://github.com/OS2sofd/issues/issues/34) | 252 dage / 8.3 mdr. | 15.500kr | – | – | Køge |
+| Lav | [#64 – Brugertjek : oplysninger om sidste kodeordsskifte og kodeordsløb i OS2faktor fanen](https://github.com/OS2sofd/issues/issues/64) | 176 dage / 5.8 mdr. | 5.000kr | – | – | Kalundborg |
+| Lav | [#78 – Bjælke for oven og i venstre side, skal fryses fast](https://github.com/OS2sofd/issues/issues/78) | 160 dage / 5.3 mdr. | 6.500kr | – | – | Tønder |
+| Lav | [#96 – Vis detaljer om hvem der har bestilt/oprettet en konto undrer ordre-detaljer](https://github.com/OS2sofd/issues/issues/96) | 140 dage / 4.6 mdr. | 5.500kr | – | – | Allerød |
+| Lav | [#113 – Indlæsning af Mit Erhverv status til OS2Sofd](https://github.com/OS2sofd/issues/issues/113) | 91 dage / 3 mdr. | 9.500kr | – | – | Kalundborg |
+| Lav | [#119 – Forbedret logning/dokumentation af ordredannelser.](https://github.com/OS2sofd/issues/issues/119) | 79 dage / 2.6 mdr. | 6.500kr | – | – | Bornholm |
+| Lav | [#120 – Advarsel omkring bestilling af Brugerkonti når man anvender bindingsmodellen](https://github.com/OS2sofd/issues/issues/120) | 79 dage / 2.6 mdr. | 6.500kr | – | – | Bornholm |
+| Lav | [#125 – Brugertjek: Fastfrys søg knappen](https://github.com/OS2sofd/issues/issues/125) | 70 dage / 2.3 mdr. | 2.000kr | – | – | Syddjurs |
+| – | [#105 – OS2sofd ILM: Flytning af ILM-oprettede konsulenter](https://github.com/OS2sofd/issues/issues/105) | 113 dage / 3.7 mdr. | 2.250kr | – | – | Norddjurs |
 
 ### Bestilt hos leverandør
 
@@ -598,19 +587,19 @@ Ingen aktive issues har en udløbet planlagt release.
 
 | Prioritet | Issue | Alder | Assignee | Estimat | Release | Senest opdateret |
 | --- | --- | ---: | --- | ---: | --- | ---: |
-| Høj | [#65 – NexusSync - automatisk luk af konti udenfor "nexus organisationen"](https://github.com/OS2sofd/issues/issues/65) | 175 dage / 5.7 mdr. | dibgraversen | 6.000kr | 4. kvartal 2026 | 6 dage siden |
-| Høj | [#109 – Dobbelt hierarki: Lønhierarki og den administrative organisation. Oprettelse af det administrative hierarki foretages pba. LOS-koblinger og strukturerede valideringer.Ændringsønske](https://github.com/OS2sofd/issues/issues/109) | 111 dage / 3.6 mdr. | pso-digital-identity | 85.000kr | 4. kvartal 2026 | 6 dage siden |
-| Høj | [#112 – Migrering til Datafordeleren til CPR opslag](https://github.com/OS2sofd/issues/issues/112) | 104 dage / 3.4 mdr. | – | 55.000kr | 1. kvartal 2027 | 68 dage siden |
-| Mellem | [#13 – SofdCoreADReplicator - Handlinger ved grupper](https://github.com/OS2sofd/issues/issues/13) | 257 dage / 8.4 mdr. | pso-digital-identity | 19.500kr | 4. kvartal 2026 | 6 dage siden |
-| Mellem | [#11 – Tilføj information om en AD konto er i brug + understøtte LocalExtensions i Mail skabeloner](https://github.com/OS2sofd/issues/issues/11) | 257 dage / 8.4 mdr. | pso-digital-identity | 65.000kr | 4. kvartal 2026 | 6 dage siden |
-| Mellem | [#27 – Oprettelse af KSP/CICS konti på baggrund af rolletildelinger](https://github.com/OS2sofd/issues/issues/27) | 256 dage / 8.4 mdr. | dibgraversen | 8.500kr | 4. kvartal 2026 | 6 dage siden |
-| Mellem | [#36 – Auto-opdatere enheder i FK Organisation ved nye KLE emner](https://github.com/OS2sofd/issues/issues/36) | 251 dage / 8.2 mdr. | – | 4.500kr | 1. kvartal 2027 | 71 dage siden |
-| Lav | [#91 – Opslag i MitID Erhverv ved for at se om bruger har et aktivt tildelt MitID Erhverv](https://github.com/OS2sofd/issues/issues/91) | 153 dage / 5 mdr. | dibgraversen | 9.500kr | 4. kvartal 2026 | 1 dage siden |
-| Lav | [#90 – At kunde (kommune) selv kan konfigurere i UI, i Brugertjek, hvilke data attributter der skal være synlige ved opslag i brugertjek](https://github.com/OS2sofd/issues/issues/90) | 153 dage / 5 mdr. | dibgraversen | 7.500kr | 4. kvartal 2026 | 1 dage siden |
-| – | [#131 – Omlægge til nye webservices på OPUS Medarbejderservice](https://github.com/OS2sofd/issues/issues/131) | 57 dage / 1.9 mdr. | dibgraversen | 40.000kr | 4. kvartal 2026 | 6 dage siden |
-| – | [#146 – ILM - Opsætte stop dato som ikke obligatorisk](https://github.com/OS2sofd/issues/issues/146) | 23 dage / 0.8 mdr. | – | 4.750kr | 4. kvartal 2026 | 23 dage siden |
-| – | [#153 – Ændringsønske OS2sofd, at kunne have en bruger deaktiveret mellem ansættelser der ikke er sammenhængende](https://github.com/OS2sofd/issues/issues/153) | 6 dage / 0.2 mdr. | pso-digital-identity | 32.000kr | 4. kvartal 2026 | 0 dage siden |
-| – | [#157 – Opdatering til Spring Boot 4.2 (årlig frameworkopdatering)](https://github.com/OS2sofd/issues/issues/157) | 1 dage / 0 mdr. | – | 44.000kr | 1. kvartal 2027 | 1 dage siden |
+| Høj | [#65 – NexusSync - automatisk luk af konti udenfor "nexus organisationen"](https://github.com/OS2sofd/issues/issues/65) | 176 dage / 5.8 mdr. | dibgraversen | 6.000kr | 4. kvartal 2026 | 7 dage siden |
+| Høj | [#109 – Dobbelt hierarki: Lønhierarki og den administrative organisation. Oprettelse af det administrative hierarki foretages pba. LOS-koblinger og strukturerede valideringer.Ændringsønske](https://github.com/OS2sofd/issues/issues/109) | 112 dage / 3.7 mdr. | pso-digital-identity | 85.000kr | 4. kvartal 2026 | 7 dage siden |
+| Høj | [#112 – Migrering til Datafordeleren til CPR opslag](https://github.com/OS2sofd/issues/issues/112) | 105 dage / 3.4 mdr. | – | 55.000kr | 1. kvartal 2027 | 69 dage siden |
+| Mellem | [#13 – SofdCoreADReplicator - Handlinger ved grupper](https://github.com/OS2sofd/issues/issues/13) | 258 dage / 8.5 mdr. | pso-digital-identity | 19.500kr | 4. kvartal 2026 | 7 dage siden |
+| Mellem | [#11 – Tilføj information om en AD konto er i brug + understøtte LocalExtensions i Mail skabeloner](https://github.com/OS2sofd/issues/issues/11) | 258 dage / 8.5 mdr. | pso-digital-identity | 65.000kr | 4. kvartal 2026 | 7 dage siden |
+| Mellem | [#27 – Oprettelse af KSP/CICS konti på baggrund af rolletildelinger](https://github.com/OS2sofd/issues/issues/27) | 257 dage / 8.4 mdr. | dibgraversen | 8.500kr | 4. kvartal 2026 | 7 dage siden |
+| Mellem | [#36 – Auto-opdatere enheder i FK Organisation ved nye KLE emner](https://github.com/OS2sofd/issues/issues/36) | 252 dage / 8.3 mdr. | – | 4.500kr | 1. kvartal 2027 | 72 dage siden |
+| Lav | [#91 – Opslag i MitID Erhverv ved for at se om bruger har et aktivt tildelt MitID Erhverv](https://github.com/OS2sofd/issues/issues/91) | 154 dage / 5.1 mdr. | dibgraversen | 9.500kr | 4. kvartal 2026 | 2 dage siden |
+| Lav | [#90 – At kunde (kommune) selv kan konfigurere i UI, i Brugertjek, hvilke data attributter der skal være synlige ved opslag i brugertjek](https://github.com/OS2sofd/issues/issues/90) | 154 dage / 5.1 mdr. | dibgraversen | 7.500kr | 4. kvartal 2026 | 2 dage siden |
+| – | [#131 – Omlægge til nye webservices på OPUS Medarbejderservice](https://github.com/OS2sofd/issues/issues/131) | 58 dage / 1.9 mdr. | dibgraversen | 40.000kr | 4. kvartal 2026 | 7 dage siden |
+| – | [#146 – ILM - Opsætte stop dato som ikke obligatorisk](https://github.com/OS2sofd/issues/issues/146) | 24 dage / 0.8 mdr. | – | 4.750kr | 4. kvartal 2026 | 24 dage siden |
+| – | [#153 – Ændringsønske OS2sofd, at kunne have en bruger deaktiveret mellem ansættelser der ikke er sammenhængende](https://github.com/OS2sofd/issues/issues/153) | 7 dage / 0.2 mdr. | pso-digital-identity | 32.000kr | 4. kvartal 2026 | 1 dage siden |
+| – | [#157 – Opdatering til Spring Boot 4.2 (årlig frameworkopdatering)](https://github.com/OS2sofd/issues/issues/157) | 2 dage / 0.1 mdr. | – | 44.000kr | 1. kvartal 2027 | 2 dage siden |
 
 </details>
 
@@ -621,8 +610,8 @@ Ingen aktive issues har en udløbet planlagt release.
 
 | Prioritet | Issue | Alder | Assignee | Estimat | Release | Senest opdateret |
 | --- | --- | ---: | --- | ---: | --- | ---: |
-| Kritisk | [#51 – Migrér CVR-integration fra Datafordeler REST til GraphQL](https://github.com/OS2sofd/issues/issues/51) | 216 dage / 7.1 mdr. | pso-digital-identity | 25.000kr | 4. kvartal 2026 | 83 dage siden |
-| – | [#101 – OS2sofd ILM: Tildeling af leder via Virksomhed](https://github.com/OS2sofd/issues/issues/101) | 112 dage / 3.7 mdr. | – | 3.250kr | 4. kvartal 2026 | 43 dage siden |
+| Kritisk | [#51 – Migrér CVR-integration fra Datafordeler REST til GraphQL](https://github.com/OS2sofd/issues/issues/51) | 217 dage / 7.1 mdr. | pso-digital-identity | 25.000kr | 4. kvartal 2026 | 84 dage siden |
+| – | [#101 – OS2sofd ILM: Tildeling af leder via Virksomhed](https://github.com/OS2sofd/issues/issues/101) | 113 dage / 3.7 mdr. | – | 3.250kr | 4. kvartal 2026 | 44 dage siden |
 
 </details>
 
@@ -633,13 +622,13 @@ Ingen aktive issues har en udløbet planlagt release.
 
 | Issue | Alder | Release | Assignee | Senest opdateret |
 | --- | ---: | --- | --- | ---: |
-| [#62 – Udvidelse af Opus-integrationen med mulighed for at overføre flere brugerkontotyper](https://github.com/OS2sofd/issues/issues/62) | 183 dage / 6 mdr. | 4. kvartal 2026 | – | 41 dage siden |
-| [#108 – Ændringsønske: Fremtidige ændringer: Organisationsændringer og- håndtering fødes i OS2sofd og matches efterfølgende med LOSid i KMD LOS integration mod sofd.](https://github.com/OS2sofd/issues/issues/108) | 111 dage / 3.6 mdr. | 4. kvartal 2026 | pso-digital-identity | 30 dage siden |
-| [#17 – SOFD GUI: Udvidet overblik over tilhørsforhold og typer](https://github.com/OS2sofd/issues/issues/17) | 257 dage / 8.4 mdr. | 4. kvartal 2026 | pso-digital-identity | 5 dage siden |
-| [#9 – Person tilhørsforhold - Tilføj markering af primært tilhørsforhold](https://github.com/OS2sofd/issues/issues/9) | 257 dage / 8.4 mdr. | 4. kvartal 2026 | – | 41 dage siden |
-| [#19 – SOFD GUI: Bloker oprettelse af manuelle tilhørsforhold af typen "Medarbejder" når man kører med sync fra et lønsystem](https://github.com/OS2sofd/issues/issues/19) | 257 dage / 8.4 mdr. | 4. kvartal 2026 | – | 68 dage siden |
-| [#21 – SOFD indlæsning fra lønsystem: Mulighed for selv at administrere indlæsningsfiltre](https://github.com/OS2sofd/issues/issues/21) | 257 dage / 8.4 mdr. | 4. kvartal 2026 | – | 65 dage siden |
-| [#25 – Brugertjek: Udvidelse af informationer i tilhørforholdstabellen](https://github.com/OS2sofd/issues/issues/25) | 256 dage / 8.4 mdr. | 4. kvartal 2026 | pso-digital-identity | 6 dage siden |
+| [#62 – Udvidelse af Opus-integrationen med mulighed for at overføre flere brugerkontotyper](https://github.com/OS2sofd/issues/issues/62) | 184 dage / 6 mdr. | 4. kvartal 2026 | – | 42 dage siden |
+| [#108 – Ændringsønske: Fremtidige ændringer: Organisationsændringer og- håndtering fødes i OS2sofd og matches efterfølgende med LOSid i KMD LOS integration mod sofd.](https://github.com/OS2sofd/issues/issues/108) | 112 dage / 3.7 mdr. | 4. kvartal 2026 | pso-digital-identity | 31 dage siden |
+| [#17 – SOFD GUI: Udvidet overblik over tilhørsforhold og typer](https://github.com/OS2sofd/issues/issues/17) | 258 dage / 8.5 mdr. | 4. kvartal 2026 | pso-digital-identity | 6 dage siden |
+| [#9 – Person tilhørsforhold - Tilføj markering af primært tilhørsforhold](https://github.com/OS2sofd/issues/issues/9) | 258 dage / 8.5 mdr. | 4. kvartal 2026 | – | 42 dage siden |
+| [#19 – SOFD GUI: Bloker oprettelse af manuelle tilhørsforhold af typen "Medarbejder" når man kører med sync fra et lønsystem](https://github.com/OS2sofd/issues/issues/19) | 258 dage / 8.5 mdr. | 4. kvartal 2026 | – | 69 dage siden |
+| [#21 – SOFD indlæsning fra lønsystem: Mulighed for selv at administrere indlæsningsfiltre](https://github.com/OS2sofd/issues/issues/21) | 258 dage / 8.5 mdr. | 4. kvartal 2026 | – | 66 dage siden |
+| [#25 – Brugertjek: Udvidelse af informationer i tilhørforholdstabellen](https://github.com/OS2sofd/issues/issues/25) | 257 dage / 8.4 mdr. | 4. kvartal 2026 | pso-digital-identity | 7 dage siden |
 
 </details>
 
@@ -696,22 +685,22 @@ Ingen aktive issues har en udløbet planlagt release.
 
 | Issue | Alder | Kommune | Senest opdateret |
 | --- | ---: | --- | --- |
-| [#12 – Forstå forskel på Ansatte, Eksterne, Byrødder, Konsulenter, Vikarer, m.m. typer af AD konti](https://github.com/OS2sofd/issues/issues/12) | 257 dage / 8.4 mdr. | Sønderborg | 29-09-2026 |
-| [#49 – Ændring af synkronisering af data ind i Nexus](https://github.com/OS2sofd/issues/issues/49) | 229 dage / 7.5 mdr. | Tønder | 15-09-2026 |
-| [#79 – Flere steps i godkendelsesflow i OS2Rollekatalog Anmod/Godkend](https://github.com/OS2sofd/issues/issues/79) | 155 dage / 5.1 mdr. | Lyngby-Taarbæk | 22-09-2026 |
-| [#110 – Frigørelse af kobling mellem it-brugerkonto og tilhørsforhold fra løndata. Tilhørsforhold skal afspejle den administrative organisation i OS2sofd.Ændringsønske](https://github.com/OS2sofd/issues/issues/110) | 111 dage / 3.6 mdr. | Horsens | 25-09-2026 |
-| [#80 – ÆndringsønskeUdvidet information ved anmodning om rolle i OS2Rolekatalog Anmod/Godkend](https://github.com/OS2sofd/issues/issues/80) | 155 dage / 5.1 mdr. | Lyngby-Taarbæk | 22-09-2026 |
-| [#81 – At kunne ændre afsendernavn på mails fra Rollekatalog](https://github.com/OS2sofd/issues/issues/81) | 154 dage / 5.1 mdr. | Lyngby-Taarbæk | 22-09-2026 |
-| [#88 – Ny kolonne i rapporten 'Historiske rolleanmodninger', så man kan se hvilket IT-System de forskellige roller er tilknyttet](https://github.com/OS2sofd/issues/issues/88) | 153 dage / 5 mdr. | Lyngby-Taarbæk | 22-09-2026 |
-| [#89 – Udvide 'Status' typer for tildeling af rettigheder med 'Tildelt ved godkendt anmodning'.](https://github.com/OS2sofd/issues/issues/89) | 153 dage / 5 mdr. | Lyngby-Taarbæk | 22-09-2026 |
-| [#92 – Konfigurationsindstilling: Jobfunktionsroller og Rollebuketter listes samlet](https://github.com/OS2sofd/issues/issues/92) | 153 dage / 5 mdr. | Lyngby-Taarbæk | 22-09-2026 |
-| [#93 – Berigelse af titelfelt for skoleelever med klassetrin](https://github.com/OS2sofd/issues/issues/93) | 153 dage / 5 mdr. | Kalundborg | 07-10-2026 |
-| [#6 – Visning af mailadresse i listevisning/SOFD](https://github.com/OS2sofd/issues/issues/6) | 475 dage / 15.6 mdr. | – | 18-08-2025 |
-| [#14 – Nye hændelse til IDM proces: Reaktivering - Oprydning](https://github.com/OS2sofd/issues/issues/14) | 257 dage / 8.4 mdr. | Sønderborg | 19-05-2026 |
-| [#33 – Foretræk kendte spærrede konti fremfor at danne et nyt brugernavn](https://github.com/OS2sofd/issues/issues/33) | 251 dage / 8.2 mdr. | Sønderborg | 19-05-2026 |
-| [#84 – At kunne skrive data attribut værdier fra OS2Vikar oprettelse til Data attribut i Active Directory](https://github.com/OS2sofd/issues/issues/84) | 153 dage / 5 mdr. | Lyngby-Taarbæk | 17-09-2026 |
-| [#87 – Begrænse en systemansvarlig's view af it-systemer i OS2Rollekatalog](https://github.com/OS2sofd/issues/issues/87) | 153 dage / 5 mdr. | Lyngby-Taarbæk | 22-09-2026 |
-| [#150 – Tildele NemLog-IN roller til flere konti](https://github.com/OS2sofd/issues/issues/150) | 16 dage / 0.5 mdr. | – | 01-12-2026 |
+| [#12 – Forstå forskel på Ansatte, Eksterne, Byrødder, Konsulenter, Vikarer, m.m. typer af AD konti](https://github.com/OS2sofd/issues/issues/12) | 258 dage / 8.5 mdr. | Sønderborg | 29-09-2026 |
+| [#49 – Ændring af synkronisering af data ind i Nexus](https://github.com/OS2sofd/issues/issues/49) | 230 dage / 7.6 mdr. | Tønder | 15-09-2026 |
+| [#79 – Flere steps i godkendelsesflow i OS2Rollekatalog Anmod/Godkend](https://github.com/OS2sofd/issues/issues/79) | 156 dage / 5.1 mdr. | Lyngby-Taarbæk | 22-09-2026 |
+| [#110 – Frigørelse af kobling mellem it-brugerkonto og tilhørsforhold fra løndata. Tilhørsforhold skal afspejle den administrative organisation i OS2sofd.Ændringsønske](https://github.com/OS2sofd/issues/issues/110) | 112 dage / 3.7 mdr. | Horsens | 25-09-2026 |
+| [#80 – ÆndringsønskeUdvidet information ved anmodning om rolle i OS2Rolekatalog Anmod/Godkend](https://github.com/OS2sofd/issues/issues/80) | 156 dage / 5.1 mdr. | Lyngby-Taarbæk | 22-09-2026 |
+| [#81 – At kunne ændre afsendernavn på mails fra Rollekatalog](https://github.com/OS2sofd/issues/issues/81) | 155 dage / 5.1 mdr. | Lyngby-Taarbæk | 22-09-2026 |
+| [#88 – Ny kolonne i rapporten 'Historiske rolleanmodninger', så man kan se hvilket IT-System de forskellige roller er tilknyttet](https://github.com/OS2sofd/issues/issues/88) | 154 dage / 5.1 mdr. | Lyngby-Taarbæk | 22-09-2026 |
+| [#89 – Udvide 'Status' typer for tildeling af rettigheder med 'Tildelt ved godkendt anmodning'.](https://github.com/OS2sofd/issues/issues/89) | 154 dage / 5.1 mdr. | Lyngby-Taarbæk | 22-09-2026 |
+| [#92 – Konfigurationsindstilling: Jobfunktionsroller og Rollebuketter listes samlet](https://github.com/OS2sofd/issues/issues/92) | 154 dage / 5.1 mdr. | Lyngby-Taarbæk | 22-09-2026 |
+| [#93 – Berigelse af titelfelt for skoleelever med klassetrin](https://github.com/OS2sofd/issues/issues/93) | 154 dage / 5.1 mdr. | Kalundborg | 07-10-2026 |
+| [#6 – Visning af mailadresse i listevisning/SOFD](https://github.com/OS2sofd/issues/issues/6) | 476 dage / 15.6 mdr. | – | 18-08-2025 |
+| [#14 – Nye hændelse til IDM proces: Reaktivering - Oprydning](https://github.com/OS2sofd/issues/issues/14) | 258 dage / 8.5 mdr. | Sønderborg | 19-05-2026 |
+| [#33 – Foretræk kendte spærrede konti fremfor at danne et nyt brugernavn](https://github.com/OS2sofd/issues/issues/33) | 252 dage / 8.3 mdr. | Sønderborg | 19-05-2026 |
+| [#84 – At kunne skrive data attribut værdier fra OS2Vikar oprettelse til Data attribut i Active Directory](https://github.com/OS2sofd/issues/issues/84) | 154 dage / 5.1 mdr. | Lyngby-Taarbæk | 17-09-2026 |
+| [#87 – Begrænse en systemansvarlig's view af it-systemer i OS2Rollekatalog](https://github.com/OS2sofd/issues/issues/87) | 154 dage / 5.1 mdr. | Lyngby-Taarbæk | 22-09-2026 |
+| [#150 – Tildele NemLog-IN roller til flere konti](https://github.com/OS2sofd/issues/issues/150) | 17 dage / 0.6 mdr. | – | 01-12-2026 |
 
 </details>
 
@@ -724,24 +713,24 @@ Ingen aktive issues har en udløbet planlagt release.
 
 | Issue | Status | Alder | Problem |
 | --- | --- | ---: | --- |
-| [#18 – Brugertjek: Uddybelse af Entra licenser](https://github.com/OS2sofd/issues/issues/18) | Klar til prioritering | 257 dage / 8.4 mdr. | Mangler PO-review af løsningsbeskrivelsen |
-| [#29 – Brugertjek: Mulighed for genveje og dybe links](https://github.com/OS2sofd/issues/issues/29) | Klar til prioritering | 256 dage / 8.4 mdr. | Mangler PO-review af løsningsbeskrivelsen |
-| [#28 – Brugertjek: Kontrol af lønsystem konto](https://github.com/OS2sofd/issues/issues/28) | Klar til prioritering | 256 dage / 8.4 mdr. | Mangler PO-review af løsningsbeskrivelsen |
-| [#26 – Brugertjek: Robot-flag for robotter](https://github.com/OS2sofd/issues/issues/26) | Klar til prioritering | 256 dage / 8.4 mdr. | Mangler PO-review af løsningsbeskrivelsen |
-| [#34 – ÆndringsønskeMulighed for at sende sms fra Vikarmodulet](https://github.com/OS2sofd/issues/issues/34) | Klar til prioritering | 251 dage / 8.2 mdr. | Mangler PO-review af løsningsbeskrivelsen |
-| [#32 – Import af SOFD enheder til OS2Vikar modulet](https://github.com/OS2sofd/issues/issues/32) | Klar til prioritering | 251 dage / 8.2 mdr. | Mangler PO-review af løsningsbeskrivelsen |
-| [#64 – Brugertjek : oplysninger om sidste kodeordsskifte og kodeordsløb i OS2faktor fanen](https://github.com/OS2sofd/issues/issues/64) | Klar til prioritering | 175 dage / 5.7 mdr. | Mangler PO-review af løsningsbeskrivelsen |
-| [#76 – Ny pladsholder og pladsholder funktion til mailskabelonen ”Digital post til medarbejder ved oprettelse af AD konto”](https://github.com/OS2sofd/issues/issues/76) | Klar til prioritering | 163 dage / 5.4 mdr. | Mangler PO-review af løsningsbeskrivelsen |
-| [#105 – OS2sofd ILM: Flytning af ILM-oprettede konsulenter](https://github.com/OS2sofd/issues/issues/105) | Klar til prioritering | 112 dage / 3.7 mdr. | Mangler prioritet |
-| [#101 – OS2sofd ILM: Tildeling af leder via Virksomhed](https://github.com/OS2sofd/issues/issues/101) | Igangværende opgaver | 112 dage / 3.7 mdr. | Mangler prioritet |
-| [#122 – Mulighed for at angive leder på institutioner](https://github.com/OS2sofd/issues/issues/122) | Klar til prioritering | 72 dage / 2.4 mdr. | Mangler faglig label; Mangler PO-review af løsningsbeskrivelsen |
-| [#125 – Brugertjek: Fastfrys søg knappen](https://github.com/OS2sofd/issues/issues/125) | Klar til prioritering | 69 dage / 2.3 mdr. | Mangler PO-review af løsningsbeskrivelsen |
-| [#131 – Omlægge til nye webservices på OPUS Medarbejderservice](https://github.com/OS2sofd/issues/issues/131) | Bestilt hos leverandør | 57 dage / 1.9 mdr. | Mangler prioritet; Mangler faglig label |
-| [#144 – OS2vikar: direkte KMD Nexus integration](https://github.com/OS2sofd/issues/issues/144) | Klar til prioritering | 30 dage / 1 mdr. | Mangler PO-review af løsningsbeskrivelsen |
-| [#146 – ILM - Opsætte stop dato som ikke obligatorisk](https://github.com/OS2sofd/issues/issues/146) | Bestilt hos leverandør | 23 dage / 0.8 mdr. | Mangler prioritet |
-| [#153 – Ændringsønske OS2sofd, at kunne have en bruger deaktiveret mellem ansættelser der ikke er sammenhængende](https://github.com/OS2sofd/issues/issues/153) | Bestilt hos leverandør | 6 dage / 0.2 mdr. | Mangler prioritet |
-| [#155 – OS2vikar - mulighed for at opmærke lokale arbejdstitler med OS2rollekatalog roller](https://github.com/OS2sofd/issues/issues/155) | Klar til prioritering | 1 dage / 0 mdr. | Mangler PO-review af løsningsbeskrivelsen |
-| [#157 – Opdatering til Spring Boot 4.2 (årlig frameworkopdatering)](https://github.com/OS2sofd/issues/issues/157) | Bestilt hos leverandør | 1 dage / 0 mdr. | Mangler prioritet |
+| [#18 – Brugertjek: Uddybelse af Entra licenser](https://github.com/OS2sofd/issues/issues/18) | Klar til prioritering | 258 dage / 8.5 mdr. | Mangler PO-review af løsningsbeskrivelsen |
+| [#29 – Brugertjek: Mulighed for genveje og dybe links](https://github.com/OS2sofd/issues/issues/29) | Klar til prioritering | 257 dage / 8.4 mdr. | Mangler PO-review af løsningsbeskrivelsen |
+| [#28 – Brugertjek: Kontrol af lønsystem konto](https://github.com/OS2sofd/issues/issues/28) | Klar til prioritering | 257 dage / 8.4 mdr. | Mangler PO-review af løsningsbeskrivelsen |
+| [#26 – Brugertjek: Robot-flag for robotter](https://github.com/OS2sofd/issues/issues/26) | Klar til prioritering | 257 dage / 8.4 mdr. | Mangler PO-review af løsningsbeskrivelsen |
+| [#34 – ÆndringsønskeMulighed for at sende sms fra Vikarmodulet](https://github.com/OS2sofd/issues/issues/34) | Klar til prioritering | 252 dage / 8.3 mdr. | Mangler PO-review af løsningsbeskrivelsen |
+| [#32 – Import af SOFD enheder til OS2Vikar modulet](https://github.com/OS2sofd/issues/issues/32) | Klar til prioritering | 252 dage / 8.3 mdr. | Mangler PO-review af løsningsbeskrivelsen |
+| [#64 – Brugertjek : oplysninger om sidste kodeordsskifte og kodeordsløb i OS2faktor fanen](https://github.com/OS2sofd/issues/issues/64) | Klar til prioritering | 176 dage / 5.8 mdr. | Mangler PO-review af løsningsbeskrivelsen |
+| [#76 – Ny pladsholder og pladsholder funktion til mailskabelonen ”Digital post til medarbejder ved oprettelse af AD konto”](https://github.com/OS2sofd/issues/issues/76) | Klar til prioritering | 164 dage / 5.4 mdr. | Mangler PO-review af løsningsbeskrivelsen |
+| [#105 – OS2sofd ILM: Flytning af ILM-oprettede konsulenter](https://github.com/OS2sofd/issues/issues/105) | Klar til prioritering | 113 dage / 3.7 mdr. | Mangler prioritet |
+| [#101 – OS2sofd ILM: Tildeling af leder via Virksomhed](https://github.com/OS2sofd/issues/issues/101) | Igangværende opgaver | 113 dage / 3.7 mdr. | Mangler prioritet |
+| [#122 – Mulighed for at angive leder på institutioner](https://github.com/OS2sofd/issues/issues/122) | Klar til prioritering | 73 dage / 2.4 mdr. | Mangler faglig label; Mangler PO-review af løsningsbeskrivelsen |
+| [#125 – Brugertjek: Fastfrys søg knappen](https://github.com/OS2sofd/issues/issues/125) | Klar til prioritering | 70 dage / 2.3 mdr. | Mangler PO-review af løsningsbeskrivelsen |
+| [#131 – Omlægge til nye webservices på OPUS Medarbejderservice](https://github.com/OS2sofd/issues/issues/131) | Bestilt hos leverandør | 58 dage / 1.9 mdr. | Mangler prioritet; Mangler faglig label |
+| [#144 – OS2vikar: direkte KMD Nexus integration](https://github.com/OS2sofd/issues/issues/144) | Klar til prioritering | 31 dage / 1 mdr. | Mangler PO-review af løsningsbeskrivelsen |
+| [#146 – ILM - Opsætte stop dato som ikke obligatorisk](https://github.com/OS2sofd/issues/issues/146) | Bestilt hos leverandør | 24 dage / 0.8 mdr. | Mangler prioritet |
+| [#153 – Ændringsønske OS2sofd, at kunne have en bruger deaktiveret mellem ansættelser der ikke er sammenhængende](https://github.com/OS2sofd/issues/issues/153) | Bestilt hos leverandør | 7 dage / 0.2 mdr. | Mangler prioritet |
+| [#155 – OS2vikar - mulighed for at opmærke lokale arbejdstitler med OS2rollekatalog roller](https://github.com/OS2sofd/issues/issues/155) | Klar til prioritering | 2 dage / 0.1 mdr. | Mangler PO-review af løsningsbeskrivelsen |
+| [#157 – Opdatering til Spring Boot 4.2 (årlig frameworkopdatering)](https://github.com/OS2sofd/issues/issues/157) | Bestilt hos leverandør | 2 dage / 0.1 mdr. | Mangler prioritet |
 
 </details>
 
