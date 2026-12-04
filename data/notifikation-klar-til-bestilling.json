@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "initialized": true,
-  "updatedAt": "2026-12-02T04:25:25.7058486+00:00",
+  "updatedAt": "2026-12-04T06:57:49.1066814+00:00",
   "issues": {
     "issue-53": {
       "number": 53,
@@ -1213,10 +1213,10 @@
       "number": 156,
       "title": "Brugertjek: Adgang til OS2Skoledata",
       "url": "https://github.com/OS2sofd/issues/issues/156",
-      "status": "Nye ændringsønsker",
+      "status": "Afventer løsningsbeskrivelse",
       "notificationSent": false,
       "notificationSentAt": null,
-      "lastObserved": "2026-12-02T04:25:21.3557793+00:00"
+      "lastObserved": "2026-12-04T06:57:45.1254261+00:00"
     },
     "issue-157": {
       "number": 157,
@@ -1226,6 +1226,15 @@
       "notificationSent": false,
       "notificationSentAt": null,
       "lastObserved": "2026-12-02T04:25:21.3557793+00:00"
+    },
+    "issue-158": {
+      "number": 158,
+      "title": "Medarbejdernummer skal synkroniseres til FKO",
+      "url": "https://github.com/OS2sofd/issues/issues/158",
+      "status": "Afventer løsningsbeskrivelse",
+      "notificationSent": false,
+      "notificationSentAt": null,
+      "lastObserved": "2026-12-04T06:57:45.1254261+00:00"
     }
   }
 }
