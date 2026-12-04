@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "initialized": true,
-  "updatedAt": "2026-12-04T06:57:49.1066814+00:00",
+  "updatedAt": "2026-12-04T15:54:53.3851767+00:00",
   "issues": {
     "issue-53": {
       "number": 53,
@@ -864,10 +864,10 @@
       "number": 112,
       "title": "Migrering til Datafordeleren til CPR opslag",
       "url": "https://github.com/OS2sofd/issues/issues/112",
-      "status": "Bestilt hos leverandør",
+      "status": "Klar til prioritering",
       "notificationSent": true,
       "notificationSentAt": "existing-comment",
-      "lastObserved": "2026-12-02T04:25:21.3557793+00:00"
+      "lastObserved": "2026-12-04T15:54:49.9078857+00:00"
     },
     "issue-113": {
       "number": 113,
@@ -1235,6 +1235,15 @@
       "notificationSent": false,
       "notificationSentAt": null,
       "lastObserved": "2026-12-04T06:57:45.1254261+00:00"
+    },
+    "issue-159": {
+      "number": 159,
+      "title": "Mulighed for at fravælge nedarvning af roller til vikarkonti",
+      "url": "https://github.com/OS2sofd/issues/issues/159",
+      "status": "Nye ændringsønsker",
+      "notificationSent": false,
+      "notificationSentAt": null,
+      "lastObserved": "2026-12-04T15:54:49.9078857+00:00"
     }
   }
 }
