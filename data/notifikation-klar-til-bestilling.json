@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "initialized": true,
-  "updatedAt": "2026-12-04T15:54:53.3851767+00:00",
+  "updatedAt": "2026-12-07T20:44:23.4163637+00:00",
   "issues": {
     "issue-53": {
       "number": 53,
@@ -1244,6 +1244,15 @@
       "notificationSent": false,
       "notificationSentAt": null,
       "lastObserved": "2026-12-04T15:54:49.9078857+00:00"
+    },
+    "issue-160": {
+      "number": 160,
+      "title": "Registrere og udstille medarbejdernumre i Fælleskommunalt Organisationssystem (FK-ORG) via SOFD",
+      "url": "https://github.com/OS2sofd/issues/issues/160",
+      "status": "Nye ændringsønsker",
+      "notificationSent": false,
+      "notificationSentAt": null,
+      "lastObserved": "2026-12-07T20:44:20.1654477+00:00"
     }
   }
 }
