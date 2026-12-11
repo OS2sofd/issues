@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "initialized": true,
-  "updatedAt": "2026-12-10T07:53:52.3958055+00:00",
+  "updatedAt": "2026-12-11T00:04:51.9349869+00:00",
   "issues": {
     "issue-53": {
       "number": 53,
@@ -393,19 +393,19 @@
       "number": 32,
       "title": "Import af SOFD enheder til OS2Vikar modulet",
       "url": "https://github.com/OS2sofd/issues/issues/32",
-      "status": "Klar til prioritering",
+      "status": "Bestilt hos leverandør",
       "notificationSent": true,
       "notificationSentAt": "2026-12-10T07:53:41.4949227+00:00",
-      "lastObserved": "2026-12-10T07:53:41.4949227+00:00"
+      "lastObserved": "2026-12-11T00:04:51.3374537+00:00"
     },
     "issue-34": {
       "number": 34,
       "title": "ÆndringsønskeMulighed for at sende sms fra Vikarmodulet",
       "url": "https://github.com/OS2sofd/issues/issues/34",
-      "status": "Klar til prioritering",
+      "status": "Afventer løsningsbeskrivelse",
       "notificationSent": false,
       "notificationSentAt": null,
-      "lastObserved": "2026-11-30T08:49:57.1445182+00:00"
+      "lastObserved": "2026-12-11T00:04:51.3374537+00:00"
     },
     "issue-35": {
       "number": 35,
@@ -581,10 +581,10 @@
       "number": 73,
       "title": "OS2sofd Kommunikationsmodul - Ønsker til forbedringer",
       "url": "https://github.com/OS2sofd/issues/issues/73",
-      "status": "Klar til prioritering",
+      "status": "Bestilt hos leverandør",
       "notificationSent": true,
       "notificationSentAt": "existing-comment",
-      "lastObserved": "2026-09-21T13:42:34.2529436+00:00"
+      "lastObserved": "2026-12-11T00:04:51.3374537+00:00"
     },
     "issue-74": {
       "number": 74,
@@ -604,10 +604,10 @@
       "number": 76,
       "title": "Ny pladsholder og pladsholder funktion til mailskabelonen ”Digital post til medarbejder ved oprettelse af AD konto”",
       "url": "https://github.com/OS2sofd/issues/issues/76",
-      "status": "Klar til prioritering",
+      "status": "Bestilt hos leverandør",
       "notificationSent": true,
       "notificationSentAt": "2026-12-10T07:53:41.4949227+00:00",
-      "lastObserved": "2026-12-10T07:53:41.4949227+00:00"
+      "lastObserved": "2026-12-11T00:04:51.3374537+00:00"
     },
     "issue-78": {
       "number": 78,
@@ -771,10 +771,10 @@
       "number": 97,
       "title": "Vedligehold/rettidige opdateringer af Autorisationskoder",
       "url": "https://github.com/OS2sofd/issues/issues/97",
-      "status": "Klar til prioritering",
+      "status": "Bestilt hos leverandør",
       "notificationSent": true,
       "notificationSentAt": "existing-comment",
-      "lastObserved": "2026-09-21T13:42:34.2529436+00:00"
+      "lastObserved": "2026-12-11T00:04:51.3374537+00:00"
     },
     "issue-98": {
       "number": 98,
@@ -907,10 +907,10 @@
       "number": 121,
       "title": "Ændringsønske - Udfordring ved flere mobilnumre til samme person",
       "url": "https://github.com/OS2sofd/issues/issues/121",
-      "status": "Klar til prioritering",
+      "status": "Afventer løsningsbeskrivelse",
       "notificationSent": true,
       "notificationSentAt": "existing-comment",
-      "lastObserved": "2026-09-21T13:42:34.2529436+00:00"
+      "lastObserved": "2026-12-11T00:04:51.3374537+00:00"
     },
     "issue-122": {
       "number": 122,
@@ -1105,10 +1105,10 @@
       "number": 144,
       "title": "OS2vikar: direkte KMD Nexus integration",
       "url": "https://github.com/OS2sofd/issues/issues/144",
-      "status": "Klar til prioritering",
+      "status": "Bestilt hos leverandør",
       "notificationSent": false,
       "notificationSentAt": null,
-      "lastObserved": "2026-11-02T17:01:46.070402+00:00"
+      "lastObserved": "2026-12-11T00:04:51.3374537+00:00"
     },
     "issue-145": {
       "number": 145,
@@ -1204,10 +1204,10 @@
       "number": 155,
       "title": "OS2vikar - mulighed for at opmærke lokale arbejdstitler med OS2rollekatalog roller",
       "url": "https://github.com/OS2sofd/issues/issues/155",
-      "status": "Klar til prioritering",
+      "status": "Bestilt hos leverandør",
       "notificationSent": true,
       "notificationSentAt": "2026-12-10T07:53:41.4949227+00:00",
-      "lastObserved": "2026-12-10T07:53:41.4949227+00:00"
+      "lastObserved": "2026-12-11T00:04:51.3374537+00:00"
     },
     "issue-156": {
       "number": 156,
