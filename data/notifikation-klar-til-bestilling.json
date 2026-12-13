@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "initialized": true,
-  "updatedAt": "2026-12-11T00:04:51.9349869+00:00",
+  "updatedAt": "2026-12-13T22:49:33.4156874+00:00",
   "issues": {
     "issue-53": {
       "number": 53,
@@ -357,10 +357,10 @@
       "number": 27,
       "title": "Oprettelse af KSP/CICS konti på baggrund af rolletildelinger",
       "url": "https://github.com/OS2sofd/issues/issues/27",
-      "status": "Bestilt hos leverandør",
+      "status": "Igangværende opgaver",
       "notificationSent": true,
       "notificationSentAt": "existing-comment",
-      "lastObserved": "2026-11-19T16:31:51.8049528+00:00"
+      "lastObserved": "2026-12-13T22:49:32.7809252+00:00"
     },
     "issue-28": {
       "number": 28,
@@ -523,10 +523,10 @@
       "number": 65,
       "title": "NexusSync - automatisk luk af konti udenfor \"nexus organisationen\"",
       "url": "https://github.com/OS2sofd/issues/issues/65",
-      "status": "Bestilt hos leverandør",
+      "status": "Igangværende opgaver",
       "notificationSent": true,
       "notificationSentAt": "existing-comment",
-      "lastObserved": "2026-10-06T13:16:09.9946497+00:00"
+      "lastObserved": "2026-12-13T22:49:32.7809252+00:00"
     },
     "issue-66": {
       "number": 66,
@@ -719,19 +719,19 @@
       "number": 90,
       "title": "At kunde (kommune) selv kan konfigurere i UI, i Brugertjek, hvilke data attributter der skal være synlige ved opslag i brugertjek",
       "url": "https://github.com/OS2sofd/issues/issues/90",
-      "status": "Bestilt hos leverandør",
+      "status": "Igangværende opgaver",
       "notificationSent": false,
       "notificationSentAt": null,
-      "lastObserved": "2026-12-02T04:25:21.3557793+00:00"
+      "lastObserved": "2026-12-13T22:49:32.7809252+00:00"
     },
     "issue-91": {
       "number": 91,
       "title": "Opslag i MitID Erhverv ved for at se om bruger har et aktivt tildelt MitID Erhverv",
       "url": "https://github.com/OS2sofd/issues/issues/91",
-      "status": "Bestilt hos leverandør",
+      "status": "Igangværende opgaver",
       "notificationSent": true,
       "notificationSentAt": "existing-comment",
-      "lastObserved": "2026-12-02T04:25:21.3557793+00:00"
+      "lastObserved": "2026-12-13T22:49:32.7809252+00:00"
     },
     "issue-92": {
       "number": 92,
@@ -997,10 +997,10 @@
       "number": 131,
       "title": "Omlægge til nye webservices på OPUS Medarbejderservice",
       "url": "https://github.com/OS2sofd/issues/issues/131",
-      "status": "Bestilt hos leverandør",
+      "status": "Igangværende opgaver",
       "notificationSent": false,
       "notificationSentAt": null,
-      "lastObserved": "2026-10-06T13:16:09.9946497+00:00"
+      "lastObserved": "2026-12-13T22:49:32.7809252+00:00"
     },
     "issue-133": {
       "number": 133,
