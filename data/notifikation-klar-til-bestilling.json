@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "initialized": true,
-  "updatedAt": "2026-12-13T22:49:33.4156874+00:00",
+  "updatedAt": "2026-12-15T03:33:49.8331349+00:00",
   "issues": {
     "issue-53": {
       "number": 53,
@@ -839,10 +839,10 @@
       "number": 109,
       "title": "Dobbelt hierarki: Lønhierarki og den administrative organisation. Oprettelse af det administrative hierarki foretages pba. LOS-koblinger og strukturerede valideringer.Ændringsønske",
       "url": "https://github.com/OS2sofd/issues/issues/109",
-      "status": "Bestilt hos leverandør",
+      "status": "Igangværende opgaver",
       "notificationSent": false,
       "notificationSentAt": null,
-      "lastObserved": "2026-11-09T17:27:05.4976341+00:00"
+      "lastObserved": "2026-12-15T03:33:49.1897091+00:00"
     },
     "issue-110": {
       "number": 110,
@@ -1186,10 +1186,10 @@
       "number": 153,
       "title": "Ændringsønske OS2sofd, at kunne have en bruger deaktiveret mellem ansættelser der ikke er sammenhængende",
       "url": "https://github.com/OS2sofd/issues/issues/153",
-      "status": "Bestilt hos leverandør",
+      "status": "Løsninger i test",
       "notificationSent": false,
       "notificationSentAt": null,
-      "lastObserved": "2026-12-02T04:25:21.3557793+00:00"
+      "lastObserved": "2026-12-15T03:33:49.1897091+00:00"
     },
     "issue-154": {
       "number": 154,
@@ -1253,6 +1253,15 @@
       "notificationSent": false,
       "notificationSentAt": null,
       "lastObserved": "2026-12-10T07:53:41.4949227+00:00"
+    },
+    "issue-161": {
+      "number": 161,
+      "title": "OS2ILM - Oprettelse af bruger/tilhørsforhold",
+      "url": "https://github.com/OS2sofd/issues/issues/161",
+      "status": "Nye ændringsønsker",
+      "notificationSent": false,
+      "notificationSentAt": null,
+      "lastObserved": "2026-12-15T03:33:49.1897091+00:00"
     }
   }
 }
