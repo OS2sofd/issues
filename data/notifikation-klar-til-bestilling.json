@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "initialized": true,
-  "updatedAt": "2026-12-15T03:33:49.8331349+00:00",
+  "updatedAt": "2026-12-16T02:55:47.7073784+00:00",
   "issues": {
     "issue-53": {
       "number": 53,
@@ -357,10 +357,10 @@
       "number": 27,
       "title": "Oprettelse af KSP/CICS konti på baggrund af rolletildelinger",
       "url": "https://github.com/OS2sofd/issues/issues/27",
-      "status": "Igangværende opgaver",
+      "status": "Løsninger i test",
       "notificationSent": true,
       "notificationSentAt": "existing-comment",
-      "lastObserved": "2026-12-13T22:49:32.7809252+00:00"
+      "lastObserved": "2026-12-16T02:55:47.1813515+00:00"
     },
     "issue-28": {
       "number": 28,
@@ -839,10 +839,10 @@
       "number": 109,
       "title": "Dobbelt hierarki: Lønhierarki og den administrative organisation. Oprettelse af det administrative hierarki foretages pba. LOS-koblinger og strukturerede valideringer.Ændringsønske",
       "url": "https://github.com/OS2sofd/issues/issues/109",
-      "status": "Igangværende opgaver",
+      "status": "Løsninger i test",
       "notificationSent": false,
       "notificationSentAt": null,
-      "lastObserved": "2026-12-15T03:33:49.1897091+00:00"
+      "lastObserved": "2026-12-16T02:55:47.1813515+00:00"
     },
     "issue-110": {
       "number": 110,
@@ -997,10 +997,10 @@
       "number": 131,
       "title": "Omlægge til nye webservices på OPUS Medarbejderservice",
       "url": "https://github.com/OS2sofd/issues/issues/131",
-      "status": "Igangværende opgaver",
+      "status": "Løsninger i test",
       "notificationSent": false,
       "notificationSentAt": null,
-      "lastObserved": "2026-12-13T22:49:32.7809252+00:00"
+      "lastObserved": "2026-12-16T02:55:47.1813515+00:00"
     },
     "issue-133": {
       "number": 133,
@@ -1262,6 +1262,33 @@
       "notificationSent": false,
       "notificationSentAt": null,
       "lastObserved": "2026-12-15T03:33:49.1897091+00:00"
+    },
+    "issue-162": {
+      "number": 162,
+      "title": "ILM: Rettighedsstyring via Rollekatalog fremfor arketyper",
+      "url": "https://github.com/OS2sofd/issues/issues/162",
+      "status": "Nye ændringsønsker",
+      "notificationSent": false,
+      "notificationSentAt": null,
+      "lastObserved": "2026-12-16T02:55:47.1813515+00:00"
+    },
+    "issue-163": {
+      "number": 163,
+      "title": "ILM: At kunne uddelegere ansvar og godkendelser i ILM",
+      "url": "https://github.com/OS2sofd/issues/issues/163",
+      "status": "Nye ændringsønsker",
+      "notificationSent": false,
+      "notificationSentAt": null,
+      "lastObserved": "2026-12-16T02:55:47.1813515+00:00"
+    },
+    "issue-164": {
+      "number": 164,
+      "title": "ILM: Udvidelse af funktionalitet fx ved flow for oprettelse af ny ekstern medarbejder og ny virksomhed",
+      "url": "https://github.com/OS2sofd/issues/issues/164",
+      "status": "Nye ændringsønsker",
+      "notificationSent": false,
+      "notificationSentAt": null,
+      "lastObserved": "2026-12-16T02:55:47.1813515+00:00"
     }
   }
 }
