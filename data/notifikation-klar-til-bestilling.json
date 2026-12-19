@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "initialized": true,
-  "updatedAt": "2026-12-16T02:55:47.7073784+00:00",
+  "updatedAt": "2026-12-19T17:37:03.2548166+00:00",
   "issues": {
     "issue-53": {
       "number": 53,
@@ -235,10 +235,10 @@
       "number": 11,
       "title": "Tilføj information om en AD konto er i brug + understøtte LocalExtensions i Mail skabeloner",
       "url": "https://github.com/OS2sofd/issues/issues/11",
-      "status": "Bestilt hos leverandør",
+      "status": "Løsninger i test",
       "notificationSent": true,
       "notificationSentAt": "existing-comment",
-      "lastObserved": "2026-11-19T16:31:51.8049528+00:00"
+      "lastObserved": "2026-12-19T17:37:02.9364618+00:00"
     },
     "issue-12": {
       "number": 12,
@@ -604,10 +604,10 @@
       "number": 76,
       "title": "Ny pladsholder og pladsholder funktion til mailskabelonen ”Digital post til medarbejder ved oprettelse af AD konto”",
       "url": "https://github.com/OS2sofd/issues/issues/76",
-      "status": "Bestilt hos leverandør",
+      "status": "Løsninger i test",
       "notificationSent": true,
       "notificationSentAt": "2026-12-10T07:53:41.4949227+00:00",
-      "lastObserved": "2026-12-11T00:04:51.3374537+00:00"
+      "lastObserved": "2026-12-19T17:37:02.9364618+00:00"
     },
     "issue-78": {
       "number": 78,
