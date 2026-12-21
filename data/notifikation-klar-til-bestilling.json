@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "initialized": true,
-  "updatedAt": "2026-12-19T17:37:03.2548166+00:00",
+  "updatedAt": "2026-12-21T16:50:42.4650025+00:00",
   "issues": {
     "issue-53": {
       "number": 53,
@@ -34,10 +34,10 @@
       "number": 51,
       "title": "Migrér CVR-integration fra Datafordeler REST til GraphQL",
       "url": "https://github.com/OS2sofd/issues/issues/51",
-      "status": "Igangværende opgaver",
+      "status": "Løsninger i test",
       "notificationSent": false,
       "notificationSentAt": null,
-      "lastObserved": "2026-10-22T11:48:05.9198606+00:00"
+      "lastObserved": "2026-12-21T16:50:41.9568488+00:00"
     },
     "issue-7": {
       "number": 7,
@@ -253,10 +253,10 @@
       "number": 13,
       "title": "SofdCoreADReplicator - Handlinger ved grupper",
       "url": "https://github.com/OS2sofd/issues/issues/13",
-      "status": "Bestilt hos leverandør",
+      "status": "Løsninger i test",
       "notificationSent": false,
       "notificationSentAt": null,
-      "lastObserved": "2026-11-19T16:31:51.8049528+00:00"
+      "lastObserved": "2026-12-21T16:50:41.9568488+00:00"
     },
     "issue-15": {
       "number": 15,
@@ -523,10 +523,10 @@
       "number": 65,
       "title": "NexusSync - automatisk luk af konti udenfor \"nexus organisationen\"",
       "url": "https://github.com/OS2sofd/issues/issues/65",
-      "status": "Igangværende opgaver",
+      "status": "Løsninger i test",
       "notificationSent": true,
       "notificationSentAt": "existing-comment",
-      "lastObserved": "2026-12-13T22:49:32.7809252+00:00"
+      "lastObserved": "2026-12-21T16:50:41.9568488+00:00"
     },
     "issue-66": {
       "number": 66,
